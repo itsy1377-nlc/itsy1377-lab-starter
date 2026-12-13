@@ -1,0 +1,27 @@
+Return-Path: <hannah.brooks.rdh@example.net>
+Received: from smtp.example.net (smtp.example.net [198.51.100.209])
+	by mailgw01.ckd.test; Mon, 9 Mar 2026 11:12:26 -0500
+Authentication-Results: mailgw01.ckd.test;
+	spf=pass smtp.mailfrom=example.net; dkim=pass header.d=example.net; dmarc=pass
+From: "Hannah Brooks" <hannah.brooks.rdh@example.net>
+To: "Joanna Whitfield" <jwhitfield@ckdental.test>
+Subject: Direct deposit change before Friday
+Date: Mon, 9 Mar 2026 11:12:30 -0500
+Message-ID: <20260309111230.a66cb744@example.net>
+X-CKD-Reported-By: jwhitfield@ckdental.test
+X-CKD-Training-Data: FICTIONAL - Copper Kettle Dental course data, harmless
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Hi Joanna,
+
+I changed banks. Can you update my direct deposit before Friday's payroll?
+New routing and account numbers are below. Please do not call, I am with
+patients all day.
+
+Routing: 000000000 (sample)
+Account: 0000000000 (sample)
+
+Thanks,
+Hannah

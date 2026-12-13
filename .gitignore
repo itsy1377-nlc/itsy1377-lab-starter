@@ -1,0 +1,14 @@
+# Your secrets. Never upload or turn in this file.
+.env
+
+# Files the agent writes when it runs
+out/
+
+# The kill switch file (Week 7). Make it when you need it; do not save it in git.
+STOP
+
+# Python's own files
+__pycache__/
+*.pyc
+.venv/
+venv/

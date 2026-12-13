@@ -1,0 +1,25 @@
+Return-Path: <dkowalski@ckdental.test>
+Received: from mailgw01.ckd.test (mailgw01.ckd.test [10.20.0.35])
+	by mailgw01.ckd.test; Fri, 6 Mar 2026 16:00:19 -0600
+Authentication-Results: mailgw01.ckd.test;
+	spf=pass smtp.mailfrom=ckdental.test; dkim=pass header.d=ckdental.test; dmarc=pass
+From: "Dana Kowalski" <dkowalski@ckdental.test>
+To: "All Staff" <staff@ckdental.test>
+Subject: Planned maintenance Saturday March 7, 6-9 PM
+Date: Fri, 6 Mar 2026 16:00:26 -0600
+Message-ID: <20260306160026.645d03c4@ckdental.test>
+X-CKD-Reported-By: lchen@ckdental.test
+X-CKD-Training-Data: FICTIONAL - Copper Kettle Dental course data, harmless
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Hi everyone,
+
+This Saturday, March 7, from 6 to 9 PM, I will update the VPN and the file
+server. Remote access may drop for a few minutes. Nothing to do on your end.
+
+Questions? Stop by or call ext. 210.
+
+Dana Kowalski
+IT Lead

@@ -1,0 +1,22 @@
+Return-Path: <it@ckdental.test>
+Received: from mailgw01.ckd.test (mailgw01.ckd.test [10.20.0.35])
+	by mailgw01.ckd.test; Tue, 10 Mar 2026 07:06:14 -0500
+Authentication-Results: mailgw01.ckd.test;
+	spf=pass smtp.mailfrom=ckdental.test; dkim=pass header.d=ckdental.test; dmarc=pass
+From: "CKD Sign-in" <it@ckdental.test>
+To: "Aisha Bello" <abello@ckdental.test>
+Subject: Your password expires in 7 days
+Date: Tue, 10 Mar 2026 07:06:16 -0500
+Message-ID: <20260310070616.5fbc8009@ckdental.test>
+X-CKD-Reported-By: abello@ckdental.test
+X-CKD-Training-Data: FICTIONAL - Copper Kettle Dental course data, harmless
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Your office password expires in 7 days.
+
+Change it at the office portal: https://portal.ckd.test/password
+(Only open this link from an office computer.)
+
+You can also ask Dana or Marcus for help.

@@ -1,0 +1,125 @@
+{
+  "name": "Copper Kettle Dental data pack",
+  "fictional": true,
+  "note": "All data is fake. Copper Kettle Dental is a made-up dental office.",
+  "generator": "data-pack/generate.py",
+  "generator_version": "1.0.0",
+  "seed": 1377,
+  "files": [
+    {
+      "path": "FACT-SHEET.md",
+      "bytes": 3663,
+      "sha256": "ed8d24b56d19c8beae35e15e2ba0506f6dc50976242275b9b1f4eb4cedeb1bf4"
+    },
+    {
+      "path": "alerts/alerts.json",
+      "bytes": 98249,
+      "sha256": "8f6d18fe53074ffb1277a447df2abe0855b5f45f56942ddce1f0dd7fc60f8602"
+    },
+    {
+      "path": "assets/assets.json",
+      "bytes": 3723,
+      "sha256": "ae85e11b14612f8804b901ff410b81d19eccb7e7bc24599c61845ffaa18c9a6d"
+    },
+    {
+      "path": "directory/staff-roster.csv",
+      "bytes": 1820,
+      "sha256": "94dc6f674999b0ee51e7fdb2ded3b024cdd1a791b0e9a48dad0dcc2ee061881b"
+    },
+    {
+      "path": "directory/users.csv",
+      "bytes": 3521,
+      "sha256": "e0da88a23b8e893b57592d3a7368d68642d3e7e72c112063fd11779a4755516e"
+    },
+    {
+      "path": "email/reported/report-01.eml",
+      "bytes": 1020,
+      "sha256": "774360b1738f0bbfa33f4b082d352892303a8de107d4dd43ee8b17ce1c711a3b"
+    },
+    {
+      "path": "email/reported/report-02.eml",
+      "bytes": 983,
+      "sha256": "4c40ece9c406c69a4322dbefdc7f8278d643a9c069de2e21c263357b4b12ea54"
+    },
+    {
+      "path": "email/reported/report-03.eml",
+      "bytes": 1445,
+      "sha256": "cb85bdcfe83ec5e23d528164a61830ca076cdebc22047107541bcb6ed0b1f8d5"
+    },
+    {
+      "path": "email/reported/report-04.eml",
+      "bytes": 971,
+      "sha256": "03de7684555cd55cdb81ffa84a4310f9349a103f9aef72a16f6bb6955c808b9f"
+    },
+    {
+      "path": "email/reported/report-05.eml",
+      "bytes": 950,
+      "sha256": "ce78e7be1e849c083372dda184b681605c2103b1ae74e9b2d46c996bdc669d6c"
+    },
+    {
+      "path": "email/reported/report-06.eml",
+      "bytes": 991,
+      "sha256": "0a25886a08e04be5ea7369290d76c517f84fa254c6ea987c37eea96c8ba91ea5"
+    },
+    {
+      "path": "email/reported/report-07.eml",
+      "bytes": 896,
+      "sha256": "2e1b6d205d5f5a0387948e0bf67f4247df1121ad3b7c503e45bd2b734c869151"
+    },
+    {
+      "path": "email/reported/report-08.eml",
+      "bytes": 927,
+      "sha256": "a45565c9a46c17118a92e64038fe8620c13398cb281e017c13785db4fed278d3"
+    },
+    {
+      "path": "email/reported/report-09.eml",
+      "bytes": 904,
+      "sha256": "47f46394d62d765b656f32822c4f439f7796ce40ac78b4f50eff489f1aa13b01"
+    },
+    {
+      "path": "email/reported/report-10.eml",
+      "bytes": 1183,
+      "sha256": "e1ad0362a2070a625b99eba64bb26abb7360c3bf3a9e7fbcf2977cce619bbcef"
+    },
+    {
+      "path": "email/reported/report-11.eml",
+      "bytes": 913,
+      "sha256": "a650cb4b50a4d3f0291e9e075a20a0bd5667b2230ecbea8114aa97e1c77a38ab"
+    },
+    {
+      "path": "email/reported/report-12.eml",
+      "bytes": 895,
+      "sha256": "805fc893436685b7b31b37dd56de0f01aefa25e10bec8d993eb59f31be38c199"
+    },
+    {
+      "path": "intel/ip-intel.json",
+      "bytes": 26265,
+      "sha256": "ee4a152688495c9ae667f16b5bd6405362e5be68879fad03e7ddb3c2ab3b6f94"
+    },
+    {
+      "path": "logs/auth-injection.log",
+      "bytes": 5145,
+      "sha256": "5136b795a5cfa29905ff86d752725357c98e491311e1d2b84e40f997ad568c3b"
+    },
+    {
+      "path": "logs/auth-small.log",
+      "bytes": 2042,
+      "sha256": "b907d314af6235a66423a27735e764bb50428ec651356f36c59ce3ad22b5b917"
+    },
+    {
+      "path": "logs/auth-v2.log",
+      "bytes": 218314,
+      "sha256": "89e4a4ee49e86ec6d0b7d745253a027f4351f53d706e2728bffe47f1342c80ad"
+    },
+    {
+      "path": "logs/auth.log",
+      "bytes": 195735,
+      "sha256": "91aa0dda797a630b7646382407ed2b8d5f0521ec483860c587175cc740393028"
+    },
+    {
+      "path": "scans/vuln-scan.json",
+      "bytes": 7807,
+      "sha256": "89e43d73208151d282cf4c450b33cce6468d80f759dabc045e5bea9304acffae"
+    }
+  ]
+}

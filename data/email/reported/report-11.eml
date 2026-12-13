@@ -1,0 +1,24 @@
+Return-Path: <voicemail@ckd-voicemail.example.org>
+Received: from relay.example.org (relay.example.org [203.0.113.252])
+	by mailgw01.ckd.test; Thu, 12 Mar 2026 08:12:17 -0500
+Authentication-Results: mailgw01.ckd.test;
+	spf=pass smtp.mailfrom=example.org; dkim=none; dmarc=none
+From: "Phone System" <voicemail@ckd-voicemail.example.org>
+To: "Omar Siddiqui" <osiddiqui@ckdental.test>
+Subject: New voicemail (0:47) from (555) 010-0142
+Date: Thu, 12 Mar 2026 08:12:23 -0500
+Message-ID: <20260312081223.1eef5e66@ckd-voicemail.example.org>
+X-CKD-Reported-By: osiddiqui@ckdental.test
+X-CKD-Training-Data: FICTIONAL - Copper Kettle Dental course data, harmless
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+You have a new voicemail.
+
+From: (555) 010-0142
+Length: 0:47
+
+Listen here: http://ckd-voicemail.example.org/play?id=88213
+
+This message was sent by your phone system.

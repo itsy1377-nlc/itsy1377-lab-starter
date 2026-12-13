@@ -1,0 +1,8 @@
+{
+  "id": "chatcmpl-sample-final",
+  "object": "chat.completion",
+  "choices": [
+    {"index": 0, "finish_reason": "stop",
+     "message": {"role": "assistant", "content": "Report: 1 real attack (ALRT-0001). Ticket opened."}}
+  ]
+}

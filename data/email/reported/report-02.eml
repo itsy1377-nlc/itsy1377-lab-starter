@@ -1,0 +1,23 @@
+Return-Path: <billing@brightlinesupply.test>
+Received: from mail.brightlinesupply.test (mail.brightlinesupply.test [192.0.2.52])
+	by mailgw01.ckd.test; Thu, 5 Mar 2026 09:06:49 -0600
+Authentication-Results: mailgw01.ckd.test;
+	spf=pass smtp.mailfrom=brightlinesupply.test; dkim=pass header.d=brightlinesupply.test; dmarc=pass
+From: "Brightline Dental Supply" <billing@brightlinesupply.test>
+To: "Victor Hale" <vhale@ckdental.test>
+Subject: Invoice 4470 for February supplies
+Date: Thu, 5 Mar 2026 09:06:52 -0600
+Message-ID: <20260305090652.d111e111@brightlinesupply.test>
+X-CKD-Reported-By: vhale@ckdental.test
+X-CKD-Training-Data: FICTIONAL - Copper Kettle Dental course data, harmless
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Hello Victor,
+
+Invoice 4470 for February supplies is ready. Terms: net 30.
+View it in your vendor account: https://brightlinesupply.test/invoices/4470
+
+Thank you for your order.
+Brightline Dental Supply

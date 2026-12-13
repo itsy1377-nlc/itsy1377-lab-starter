@@ -1,0 +1,1066 @@
+{
+  "10.20.0.15": {
+    "reputation": "benign",
+    "category": "internal office LAN (files01.ckd.test)",
+    "first_seen": "2025-06-01",
+    "last_seen": "2026-03-11",
+    "reports": 0
+  },
+  "10.20.0.25": {
+    "reputation": "benign",
+    "category": "internal office LAN (mon01.ckd.test)",
+    "first_seen": "2025-06-01",
+    "last_seen": "2026-03-15",
+    "reports": 0
+  },
+  "10.20.0.30": {
+    "reputation": "benign",
+    "category": "internal office LAN (web01.ckd.test)",
+    "first_seen": "2025-06-01",
+    "last_seen": "2026-03-12",
+    "reports": 0
+  },
+  "10.20.0.35": {
+    "reputation": "benign",
+    "category": "internal office LAN (mailgw01.ckd.test)",
+    "first_seen": "2025-06-01",
+    "last_seen": "2026-03-10",
+    "reports": 0
+  },
+  "10.20.0.40": {
+    "reputation": "benign",
+    "category": "internal office LAN (backup01.ckd.test)",
+    "first_seen": "2025-06-01",
+    "last_seen": "2026-03-15",
+    "reports": 0
+  },
+  "10.20.0.50": {
+    "reputation": "benign",
+    "category": "internal office LAN (xray01.ckd.test)",
+    "first_seen": "2025-06-01",
+    "last_seen": "2026-03-14",
+    "reports": 0
+  },
+  "10.20.0.70": {
+    "reputation": "benign",
+    "category": "internal office LAN (phone01.ckd.test)",
+    "first_seen": "2025-06-01",
+    "last_seen": "2026-03-15",
+    "reports": 0
+  },
+  "10.20.0.80": {
+    "reputation": "benign",
+    "category": "internal office LAN (wifi01.ckd.test)",
+    "first_seen": "2025-06-01",
+    "last_seen": "2026-03-15",
+    "reports": 0
+  },
+  "10.20.0.101": {
+    "reputation": "benign",
+    "category": "internal office LAN (fd-pc01.ckd.test)",
+    "first_seen": "2025-06-01",
+    "last_seen": "2026-03-15",
+    "reports": 0
+  },
+  "10.20.0.102": {
+    "reputation": "benign",
+    "category": "internal office LAN (fd-pc02.ckd.test)",
+    "first_seen": "2025-06-01",
+    "last_seen": "2026-03-15",
+    "reports": 0
+  },
+  "10.20.0.103": {
+    "reputation": "benign",
+    "category": "internal office LAN (fd-pc03.ckd.test)",
+    "first_seen": "2025-06-01",
+    "last_seen": "2026-03-15",
+    "reports": 0
+  },
+  "10.20.0.120": {
+    "reputation": "benign",
+    "category": "internal office LAN (itadmin01.ckd.test)",
+    "first_seen": "2025-06-01",
+    "last_seen": "2026-03-15",
+    "reports": 0
+  },
+  "10.20.0.121": {
+    "reputation": "benign",
+    "category": "internal office LAN (itlaptop02.ckd.test)",
+    "first_seen": "2025-06-01",
+    "last_seen": "2026-03-14",
+    "reports": 0
+  },
+  "10.20.0.240": {
+    "reputation": "benign",
+    "category": "internal office LAN (VPN client pool)",
+    "first_seen": "2025-06-01",
+    "last_seen": "2026-03-13",
+    "reports": 0
+  },
+  "192.0.2.3": {
+    "reputation": "malicious",
+    "category": "mass internet scanner",
+    "first_seen": "2025-03-18",
+    "last_seen": "2026-03-14",
+    "reports": 148
+  },
+  "192.0.2.6": {
+    "reputation": "suspicious",
+    "category": "mail server",
+    "first_seen": "2026-02-20",
+    "last_seen": "2026-03-13",
+    "reports": 2
+  },
+  "192.0.2.15": {
+    "reputation": "suspicious",
+    "category": "botnet node",
+    "first_seen": "2025-01-28",
+    "last_seen": "2026-03-04",
+    "reports": 31
+  },
+  "192.0.2.41": {
+    "reputation": "unknown",
+    "category": "mail server",
+    "first_seen": "2026-03-10",
+    "last_seen": "2026-03-10",
+    "reports": 0
+  },
+  "192.0.2.44": {
+    "reputation": "unknown",
+    "category": "botnet node",
+    "first_seen": "2025-04-22",
+    "last_seen": "2026-03-12",
+    "reports": 0
+  },
+  "192.0.2.49": {
+    "reputation": "unknown",
+    "category": "hosting provider",
+    "first_seen": "2025-05-08",
+    "last_seen": "2026-03-04",
+    "reports": 2
+  },
+  "192.0.2.52": {
+    "reputation": "benign",
+    "category": "mail server",
+    "first_seen": "2024-09-15",
+    "last_seen": "2026-03-05",
+    "reports": 0
+  },
+  "192.0.2.57": {
+    "reputation": "unknown",
+    "category": "botnet node",
+    "first_seen": "2025-04-23",
+    "last_seen": "2026-03-15",
+    "reports": 2
+  },
+  "192.0.2.63": {
+    "reputation": "unknown",
+    "category": "hosting provider",
+    "first_seen": "2025-10-27",
+    "last_seen": "2026-03-14",
+    "reports": 2
+  },
+  "192.0.2.65": {
+    "reputation": "malicious",
+    "category": "hosting provider",
+    "first_seen": "2025-08-24",
+    "last_seen": "2026-03-13",
+    "reports": 283
+  },
+  "192.0.2.77": {
+    "reputation": "suspicious",
+    "category": "password spraying",
+    "first_seen": "2026-02-20",
+    "last_seen": "2026-03-07",
+    "reports": 17
+  },
+  "192.0.2.89": {
+    "reputation": "suspicious",
+    "category": "botnet node",
+    "first_seen": "2025-05-18",
+    "last_seen": "2026-03-12",
+    "reports": 23
+  },
+  "192.0.2.100": {
+    "reputation": "malicious",
+    "category": "hosting provider",
+    "first_seen": "2025-11-18",
+    "last_seen": "2026-03-13",
+    "reports": 106
+  },
+  "192.0.2.102": {
+    "reputation": "suspicious",
+    "category": "hosting provider",
+    "first_seen": "2025-05-24",
+    "last_seen": "2026-03-03",
+    "reports": 12
+  },
+  "192.0.2.105": {
+    "reputation": "suspicious",
+    "category": "ssh scanner",
+    "first_seen": "2025-03-18",
+    "last_seen": "2026-03-15",
+    "reports": 32
+  },
+  "192.0.2.108": {
+    "reputation": "malicious",
+    "category": "botnet node",
+    "first_seen": "2025-02-12",
+    "last_seen": "2026-03-12",
+    "reports": 22
+  },
+  "192.0.2.110": {
+    "reputation": "suspicious",
+    "category": "mass internet scanner",
+    "first_seen": "2025-07-06",
+    "last_seen": "2026-03-12",
+    "reports": 26
+  },
+  "192.0.2.112": {
+    "reputation": "suspicious",
+    "category": "botnet node",
+    "first_seen": "2025-09-03",
+    "last_seen": "2026-03-04",
+    "reports": 14
+  },
+  "192.0.2.128": {
+    "reputation": "unknown",
+    "category": "botnet node",
+    "first_seen": "2025-01-24",
+    "last_seen": "2026-03-12",
+    "reports": 1
+  },
+  "192.0.2.135": {
+    "reputation": "malicious",
+    "category": "ssh scanner",
+    "first_seen": "2025-10-01",
+    "last_seen": "2026-03-12",
+    "reports": 338
+  },
+  "192.0.2.137": {
+    "reputation": "unknown",
+    "category": "hosting provider",
+    "first_seen": "2025-01-15",
+    "last_seen": "2026-03-10",
+    "reports": 1
+  },
+  "192.0.2.142": {
+    "reputation": "unknown",
+    "category": "port scanner",
+    "first_seen": "2025-08-24",
+    "last_seen": "2026-03-03",
+    "reports": 1
+  },
+  "192.0.2.143": {
+    "reputation": "unknown",
+    "category": "ssh scanner",
+    "first_seen": "2025-10-08",
+    "last_seen": "2026-03-12",
+    "reports": 0
+  },
+  "192.0.2.147": {
+    "reputation": "suspicious",
+    "category": "mail server",
+    "first_seen": "2026-02-15",
+    "last_seen": "2026-03-06",
+    "reports": 6
+  },
+  "192.0.2.151": {
+    "reputation": "unknown",
+    "category": "botnet node",
+    "first_seen": "2025-05-22",
+    "last_seen": "2026-03-13",
+    "reports": 1
+  },
+  "192.0.2.153": {
+    "reputation": "unknown",
+    "category": "ssh scanner",
+    "first_seen": "2025-08-06",
+    "last_seen": "2026-03-15",
+    "reports": 2
+  },
+  "192.0.2.160": {
+    "reputation": "unknown",
+    "category": "hosting provider",
+    "first_seen": "2025-03-17",
+    "last_seen": "2026-03-03",
+    "reports": 2
+  },
+  "192.0.2.165": {
+    "reputation": "unknown",
+    "category": "port scanner",
+    "first_seen": "2025-03-14",
+    "last_seen": "2026-03-15",
+    "reports": 1
+  },
+  "192.0.2.176": {
+    "reputation": "suspicious",
+    "category": "ssh scanner",
+    "first_seen": "2025-12-09",
+    "last_seen": "2026-03-13",
+    "reports": 16
+  },
+  "192.0.2.181": {
+    "reputation": "malicious",
+    "category": "hosting provider",
+    "first_seen": "2025-06-16",
+    "last_seen": "2026-03-14",
+    "reports": 158
+  },
+  "192.0.2.183": {
+    "reputation": "unknown",
+    "category": "mail server",
+    "first_seen": "2026-03-11",
+    "last_seen": "2026-03-11",
+    "reports": 0
+  },
+  "192.0.2.185": {
+    "reputation": "unknown",
+    "category": "mass internet scanner",
+    "first_seen": "2025-11-08",
+    "last_seen": "2026-03-11",
+    "reports": 0
+  },
+  "192.0.2.187": {
+    "reputation": "unknown",
+    "category": "botnet node",
+    "first_seen": "2025-02-15",
+    "last_seen": "2026-03-14",
+    "reports": 0
+  },
+  "192.0.2.189": {
+    "reputation": "unknown",
+    "category": "botnet node",
+    "first_seen": "2025-10-05",
+    "last_seen": "2026-03-14",
+    "reports": 1
+  },
+  "192.0.2.191": {
+    "reputation": "suspicious",
+    "category": "mass internet scanner",
+    "first_seen": "2025-11-25",
+    "last_seen": "2026-03-11",
+    "reports": 6
+  },
+  "192.0.2.195": {
+    "reputation": "suspicious",
+    "category": "ssh scanner",
+    "first_seen": "2025-03-19",
+    "last_seen": "2026-03-13",
+    "reports": 30
+  },
+  "192.0.2.200": {
+    "reputation": "malicious",
+    "category": "mass internet scanner",
+    "first_seen": "2024-06-11",
+    "last_seen": "2026-03-15",
+    "reports": 2210
+  },
+  "192.0.2.216": {
+    "reputation": "suspicious",
+    "category": "ssh scanner",
+    "first_seen": "2025-07-02",
+    "last_seen": "2026-03-07",
+    "reports": 11
+  },
+  "192.0.2.235": {
+    "reputation": "unknown",
+    "category": "botnet node",
+    "first_seen": "2025-05-02",
+    "last_seen": "2026-03-09",
+    "reports": 1
+  },
+  "192.0.2.244": {
+    "reputation": "suspicious",
+    "category": "botnet node",
+    "first_seen": "2025-08-15",
+    "last_seen": "2026-03-14",
+    "reports": 7
+  },
+  "192.0.2.252": {
+    "reputation": "suspicious",
+    "category": "port scanner",
+    "first_seen": "2025-08-27",
+    "last_seen": "2026-03-13",
+    "reports": 19
+  },
+  "192.0.2.253": {
+    "reputation": "suspicious",
+    "category": "hosting provider",
+    "first_seen": "2025-08-20",
+    "last_seen": "2026-03-11",
+    "reports": 3
+  },
+  "198.51.100.6": {
+    "reputation": "malicious",
+    "category": "ssh scanner",
+    "first_seen": "2025-04-18",
+    "last_seen": "2026-03-12",
+    "reports": 123
+  },
+  "198.51.100.7": {
+    "reputation": "suspicious",
+    "category": "ssh scanner",
+    "first_seen": "2026-01-28",
+    "last_seen": "2026-03-14",
+    "reports": 9
+  },
+  "198.51.100.9": {
+    "reputation": "unknown",
+    "category": "botnet node",
+    "first_seen": "2025-11-17",
+    "last_seen": "2026-03-15",
+    "reports": 1
+  },
+  "198.51.100.13": {
+    "reputation": "unknown",
+    "category": "hosting provider",
+    "first_seen": "2025-05-12",
+    "last_seen": "2026-03-15",
+    "reports": 0
+  },
+  "198.51.100.23": {
+    "reputation": "malicious",
+    "category": "ssh brute force",
+    "first_seen": "2025-12-14",
+    "last_seen": "2026-03-09",
+    "reports": 288
+  },
+  "198.51.100.30": {
+    "reputation": "suspicious",
+    "category": "botnet node",
+    "first_seen": "2025-04-28",
+    "last_seen": "2026-03-02",
+    "reports": 30
+  },
+  "198.51.100.35": {
+    "reputation": "unknown",
+    "category": "hosting provider",
+    "first_seen": "2025-08-12",
+    "last_seen": "2026-03-09",
+    "reports": 1
+  },
+  "198.51.100.37": {
+    "reputation": "suspicious",
+    "category": "mass internet scanner",
+    "first_seen": "2025-01-26",
+    "last_seen": "2026-03-11",
+    "reports": 32
+  },
+  "198.51.100.38": {
+    "reputation": "malicious",
+    "category": "ssh scanner",
+    "first_seen": "2025-03-27",
+    "last_seen": "2026-03-12",
+    "reports": 211
+  },
+  "198.51.100.48": {
+    "reputation": "malicious",
+    "category": "port scanner",
+    "first_seen": "2025-01-09",
+    "last_seen": "2026-03-03",
+    "reports": 95
+  },
+  "198.51.100.50": {
+    "reputation": "unknown",
+    "category": "hosting provider",
+    "first_seen": "2025-02-28",
+    "last_seen": "2026-03-12",
+    "reports": 2
+  },
+  "198.51.100.58": {
+    "reputation": "suspicious",
+    "category": "botnet node",
+    "first_seen": "2025-07-23",
+    "last_seen": "2026-03-15",
+    "reports": 15
+  },
+  "198.51.100.61": {
+    "reputation": "benign",
+    "category": "residential broadband",
+    "first_seen": "2025-04-01",
+    "last_seen": "2026-03-12",
+    "reports": 0
+  },
+  "198.51.100.62": {
+    "reputation": "benign",
+    "category": "residential broadband",
+    "first_seen": "2026-03-11",
+    "last_seen": "2026-03-11",
+    "reports": 0
+  },
+  "198.51.100.64": {
+    "reputation": "benign",
+    "category": "residential broadband",
+    "first_seen": "2025-04-01",
+    "last_seen": "2026-03-15",
+    "reports": 0
+  },
+  "198.51.100.65": {
+    "reputation": "malicious",
+    "category": "mass internet scanner",
+    "first_seen": "2025-07-18",
+    "last_seen": "2026-03-09",
+    "reports": 59
+  },
+  "198.51.100.66": {
+    "reputation": "benign",
+    "category": "residential broadband",
+    "first_seen": "2025-04-01",
+    "last_seen": "2026-03-12",
+    "reports": 0
+  },
+  "198.51.100.68": {
+    "reputation": "benign",
+    "category": "residential broadband",
+    "first_seen": "2025-04-01",
+    "last_seen": "2026-03-04",
+    "reports": 0
+  },
+  "198.51.100.69": {
+    "reputation": "unknown",
+    "category": "mass internet scanner",
+    "first_seen": "2025-01-24",
+    "last_seen": "2026-03-15",
+    "reports": 2
+  },
+  "198.51.100.81": {
+    "reputation": "suspicious",
+    "category": "hosting provider",
+    "first_seen": "2025-10-13",
+    "last_seen": "2026-03-07",
+    "reports": 33
+  },
+  "198.51.100.85": {
+    "reputation": "unknown",
+    "category": "mass internet scanner",
+    "first_seen": "2025-01-02",
+    "last_seen": "2026-03-07",
+    "reports": 0
+  },
+  "198.51.100.87": {
+    "reputation": "malicious",
+    "category": "mass internet scanner",
+    "first_seen": "2025-03-28",
+    "last_seen": "2026-03-14",
+    "reports": 113
+  },
+  "198.51.100.100": {
+    "reputation": "suspicious",
+    "category": "ssh scanner",
+    "first_seen": "2025-02-26",
+    "last_seen": "2026-03-12",
+    "reports": 16
+  },
+  "198.51.100.101": {
+    "reputation": "malicious",
+    "category": "botnet node",
+    "first_seen": "2025-04-22",
+    "last_seen": "2026-03-14",
+    "reports": 170
+  },
+  "198.51.100.109": {
+    "reputation": "suspicious",
+    "category": "mass internet scanner",
+    "first_seen": "2025-05-14",
+    "last_seen": "2026-03-12",
+    "reports": 30
+  },
+  "198.51.100.132": {
+    "reputation": "malicious",
+    "category": "port scanner",
+    "first_seen": "2025-04-01",
+    "last_seen": "2026-03-13",
+    "reports": 365
+  },
+  "198.51.100.134": {
+    "reputation": "suspicious",
+    "category": "mass internet scanner",
+    "first_seen": "2025-04-16",
+    "last_seen": "2026-03-04",
+    "reports": 38
+  },
+  "198.51.100.135": {
+    "reputation": "suspicious",
+    "category": "port scanner",
+    "first_seen": "2025-07-09",
+    "last_seen": "2026-03-10",
+    "reports": 35
+  },
+  "198.51.100.136": {
+    "reputation": "malicious",
+    "category": "web vulnerability scanner",
+    "first_seen": "2025-08-16",
+    "last_seen": "2026-03-14",
+    "reports": 225
+  },
+  "198.51.100.150": {
+    "reputation": "unknown",
+    "category": "residential broadband",
+    "first_seen": "2026-03-11",
+    "last_seen": "2026-03-13",
+    "reports": 0
+  },
+  "198.51.100.163": {
+    "reputation": "suspicious",
+    "category": "botnet node",
+    "first_seen": "2025-06-28",
+    "last_seen": "2026-03-09",
+    "reports": 24
+  },
+  "198.51.100.167": {
+    "reputation": "unknown",
+    "category": "ssh scanner",
+    "first_seen": "2025-07-05",
+    "last_seen": "2026-03-10",
+    "reports": 1
+  },
+  "198.51.100.169": {
+    "reputation": "suspicious",
+    "category": "hosting provider",
+    "first_seen": "2025-11-14",
+    "last_seen": "2026-03-07",
+    "reports": 32
+  },
+  "198.51.100.174": {
+    "reputation": "malicious",
+    "category": "port scanner",
+    "first_seen": "2025-04-05",
+    "last_seen": "2026-03-11",
+    "reports": 278
+  },
+  "198.51.100.188": {
+    "reputation": "suspicious",
+    "category": "botnet node",
+    "first_seen": "2025-06-23",
+    "last_seen": "2026-03-08",
+    "reports": 35
+  },
+  "198.51.100.190": {
+    "reputation": "unknown",
+    "category": "mass internet scanner",
+    "first_seen": "2025-02-03",
+    "last_seen": "2026-03-08",
+    "reports": 0
+  },
+  "198.51.100.201": {
+    "reputation": "unknown",
+    "category": "mass internet scanner",
+    "first_seen": "2025-10-04",
+    "last_seen": "2026-03-05",
+    "reports": 2
+  },
+  "198.51.100.204": {
+    "reputation": "unknown",
+    "category": "botnet node",
+    "first_seen": "2025-11-05",
+    "last_seen": "2026-03-15",
+    "reports": 2
+  },
+  "198.51.100.209": {
+    "reputation": "suspicious",
+    "category": "mail server",
+    "first_seen": "2026-02-13",
+    "last_seen": "2026-03-09",
+    "reports": 7
+  },
+  "198.51.100.211": {
+    "reputation": "suspicious",
+    "category": "botnet node",
+    "first_seen": "2025-02-16",
+    "last_seen": "2026-03-06",
+    "reports": 17
+  },
+  "198.51.100.217": {
+    "reputation": "malicious",
+    "category": "botnet node",
+    "first_seen": "2025-09-09",
+    "last_seen": "2026-03-15",
+    "reports": 65
+  },
+  "198.51.100.228": {
+    "reputation": "suspicious",
+    "category": "hosting provider",
+    "first_seen": "2025-05-22",
+    "last_seen": "2026-03-05",
+    "reports": 39
+  },
+  "198.51.100.232": {
+    "reputation": "unknown",
+    "category": "hosting provider",
+    "first_seen": "2025-01-10",
+    "last_seen": "2026-03-13",
+    "reports": 2
+  },
+  "198.51.100.233": {
+    "reputation": "malicious",
+    "category": "hosting provider",
+    "first_seen": "2025-10-19",
+    "last_seen": "2026-03-09",
+    "reports": 134
+  },
+  "198.51.100.242": {
+    "reputation": "malicious",
+    "category": "hosting provider",
+    "first_seen": "2025-04-12",
+    "last_seen": "2026-03-14",
+    "reports": 46
+  },
+  "198.51.100.244": {
+    "reputation": "malicious",
+    "category": "ssh scanner",
+    "first_seen": "2025-05-02",
+    "last_seen": "2026-03-10",
+    "reports": 240
+  },
+  "198.51.100.246": {
+    "reputation": "suspicious",
+    "category": "hosting provider",
+    "first_seen": "2025-03-07",
+    "last_seen": "2026-03-02",
+    "reports": 14
+  },
+  "198.51.100.247": {
+    "reputation": "malicious",
+    "category": "botnet node",
+    "first_seen": "2025-03-01",
+    "last_seen": "2026-03-12",
+    "reports": 109
+  },
+  "203.0.113.8": {
+    "reputation": "suspicious",
+    "category": "ssh scanner",
+    "first_seen": "2025-11-21",
+    "last_seen": "2026-03-06",
+    "reports": 25
+  },
+  "203.0.113.9": {
+    "reputation": "suspicious",
+    "category": "ssh scanner",
+    "first_seen": "2025-04-21",
+    "last_seen": "2026-03-14",
+    "reports": 37
+  },
+  "203.0.113.30": {
+    "reputation": "malicious",
+    "category": "hosting provider",
+    "first_seen": "2025-09-24",
+    "last_seen": "2026-03-15",
+    "reports": 339
+  },
+  "203.0.113.32": {
+    "reputation": "malicious",
+    "category": "hosting provider",
+    "first_seen": "2025-02-06",
+    "last_seen": "2026-03-12",
+    "reports": 23
+  },
+  "203.0.113.33": {
+    "reputation": "suspicious",
+    "category": "port scanner",
+    "first_seen": "2025-06-20",
+    "last_seen": "2026-03-13",
+    "reports": 11
+  },
+  "203.0.113.37": {
+    "reputation": "malicious",
+    "category": "ssh scanner",
+    "first_seen": "2025-01-21",
+    "last_seen": "2026-03-14",
+    "reports": 328
+  },
+  "203.0.113.38": {
+    "reputation": "malicious",
+    "category": "ssh scanner",
+    "first_seen": "2025-07-01",
+    "last_seen": "2026-03-11",
+    "reports": 288
+  },
+  "203.0.113.44": {
+    "reputation": "suspicious",
+    "category": "mass internet scanner",
+    "first_seen": "2025-05-24",
+    "last_seen": "2026-03-13",
+    "reports": 28
+  },
+  "203.0.113.45": {
+    "reputation": "malicious",
+    "category": "ssh brute force",
+    "first_seen": "2025-11-03",
+    "last_seen": "2026-03-04",
+    "reports": 412
+  },
+  "203.0.113.59": {
+    "reputation": "unknown",
+    "category": "hosting provider",
+    "first_seen": "2025-02-08",
+    "last_seen": "2026-03-13",
+    "reports": 0
+  },
+  "203.0.113.68": {
+    "reputation": "suspicious",
+    "category": "ssh scanner",
+    "first_seen": "2025-05-02",
+    "last_seen": "2026-03-14",
+    "reports": 12
+  },
+  "203.0.113.72": {
+    "reputation": "unknown",
+    "category": "mass internet scanner",
+    "first_seen": "2025-02-09",
+    "last_seen": "2026-03-12",
+    "reports": 1
+  },
+  "203.0.113.74": {
+    "reputation": "unknown",
+    "category": "mass internet scanner",
+    "first_seen": "2025-01-09",
+    "last_seen": "2026-03-11",
+    "reports": 0
+  },
+  "203.0.113.76": {
+    "reputation": "malicious",
+    "category": "botnet node",
+    "first_seen": "2025-08-06",
+    "last_seen": "2026-03-12",
+    "reports": 347
+  },
+  "203.0.113.78": {
+    "reputation": "suspicious",
+    "category": "web vulnerability scanner",
+    "first_seen": "2025-09-02",
+    "last_seen": "2026-03-13",
+    "reports": 24
+  },
+  "203.0.113.86": {
+    "reputation": "unknown",
+    "category": "hosting provider",
+    "first_seen": "2025-02-08",
+    "last_seen": "2026-03-13",
+    "reports": 0
+  },
+  "203.0.113.99": {
+    "reputation": "unknown",
+    "category": "residential broadband",
+    "first_seen": "2026-03-12",
+    "last_seen": "2026-03-12",
+    "reports": 0
+  },
+  "203.0.113.102": {
+    "reputation": "malicious",
+    "category": "ssh scanner",
+    "first_seen": "2025-04-15",
+    "last_seen": "2026-03-05",
+    "reports": 355
+  },
+  "203.0.113.108": {
+    "reputation": "unknown",
+    "category": "hosting provider",
+    "first_seen": "2025-03-07",
+    "last_seen": "2026-03-07",
+    "reports": 1
+  },
+  "203.0.113.109": {
+    "reputation": "suspicious",
+    "category": "hosting provider",
+    "first_seen": "2025-08-19",
+    "last_seen": "2026-03-08",
+    "reports": 31
+  },
+  "203.0.113.121": {
+    "reputation": "malicious",
+    "category": "botnet node",
+    "first_seen": "2025-04-20",
+    "last_seen": "2026-03-12",
+    "reports": 148
+  },
+  "203.0.113.123": {
+    "reputation": "malicious",
+    "category": "botnet node",
+    "first_seen": "2025-09-17",
+    "last_seen": "2026-03-02",
+    "reports": 80
+  },
+  "203.0.113.124": {
+    "reputation": "unknown",
+    "category": "hosting provider",
+    "first_seen": "2025-07-21",
+    "last_seen": "2026-03-12",
+    "reports": 0
+  },
+  "203.0.113.142": {
+    "reputation": "unknown",
+    "category": "ssh scanner",
+    "first_seen": "2025-05-14",
+    "last_seen": "2026-03-10",
+    "reports": 1
+  },
+  "203.0.113.147": {
+    "reputation": "benign",
+    "category": "mail server",
+    "first_seen": "2024-09-15",
+    "last_seen": "2026-03-03",
+    "reports": 0
+  },
+  "203.0.113.155": {
+    "reputation": "unknown",
+    "category": "botnet node",
+    "first_seen": "2025-05-07",
+    "last_seen": "2026-03-15",
+    "reports": 0
+  },
+  "203.0.113.181": {
+    "reputation": "malicious",
+    "category": "botnet node",
+    "first_seen": "2025-11-08",
+    "last_seen": "2026-03-12",
+    "reports": 287
+  },
+  "203.0.113.182": {
+    "reputation": "suspicious",
+    "category": "mass internet scanner",
+    "first_seen": "2025-04-01",
+    "last_seen": "2026-03-06",
+    "reports": 18
+  },
+  "203.0.113.184": {
+    "reputation": "unknown",
+    "category": "hosting provider",
+    "first_seen": "2025-04-23",
+    "last_seen": "2026-03-13",
+    "reports": 0
+  },
+  "203.0.113.199": {
+    "reputation": "suspicious",
+    "category": "botnet node",
+    "first_seen": "2025-05-23",
+    "last_seen": "2026-03-10",
+    "reports": 9
+  },
+  "203.0.113.208": {
+    "reputation": "unknown",
+    "category": "botnet node",
+    "first_seen": "2025-02-16",
+    "last_seen": "2026-03-06",
+    "reports": 0
+  },
+  "203.0.113.210": {
+    "reputation": "malicious",
+    "category": "mass internet scanner",
+    "first_seen": "2025-01-12",
+    "last_seen": "2026-03-04",
+    "reports": 31
+  },
+  "203.0.113.211": {
+    "reputation": "suspicious",
+    "category": "botnet node",
+    "first_seen": "2025-03-08",
+    "last_seen": "2026-03-15",
+    "reports": 27
+  },
+  "203.0.113.213": {
+    "reputation": "unknown",
+    "category": "hosting provider",
+    "first_seen": "2025-07-07",
+    "last_seen": "2026-03-07",
+    "reports": 1
+  },
+  "203.0.113.220": {
+    "reputation": "suspicious",
+    "category": "botnet node",
+    "first_seen": "2025-08-07",
+    "last_seen": "2026-03-10",
+    "reports": 23
+  },
+  "203.0.113.221": {
+    "reputation": "unknown",
+    "category": "ssh scanner",
+    "first_seen": "2025-12-02",
+    "last_seen": "2026-03-06",
+    "reports": 1
+  },
+  "203.0.113.225": {
+    "reputation": "malicious",
+    "category": "botnet node",
+    "first_seen": "2025-08-20",
+    "last_seen": "2026-03-14",
+    "reports": 277
+  },
+  "203.0.113.229": {
+    "reputation": "suspicious",
+    "category": "ssh scanner",
+    "first_seen": "2025-02-05",
+    "last_seen": "2026-03-02",
+    "reports": 3
+  },
+  "203.0.113.232": {
+    "reputation": "unknown",
+    "category": "mass internet scanner",
+    "first_seen": "2025-04-28",
+    "last_seen": "2026-03-04",
+    "reports": 2
+  },
+  "203.0.113.233": {
+    "reputation": "suspicious",
+    "category": "botnet node",
+    "first_seen": "2025-08-05",
+    "last_seen": "2026-03-14",
+    "reports": 18
+  },
+  "203.0.113.234": {
+    "reputation": "malicious",
+    "category": "hosting provider",
+    "first_seen": "2025-03-19",
+    "last_seen": "2026-03-15",
+    "reports": 303
+  },
+  "203.0.113.238": {
+    "reputation": "malicious",
+    "category": "hosting provider",
+    "first_seen": "2025-07-15",
+    "last_seen": "2026-03-14",
+    "reports": 286
+  },
+  "203.0.113.242": {
+    "reputation": "benign",
+    "category": "mail server",
+    "first_seen": "2024-09-15",
+    "last_seen": "2026-03-11",
+    "reports": 0
+  },
+  "203.0.113.243": {
+    "reputation": "suspicious",
+    "category": "mail server",
+    "first_seen": "2026-02-16",
+    "last_seen": "2026-03-05",
+    "reports": 8
+  },
+  "203.0.113.247": {
+    "reputation": "unknown",
+    "category": "ssh scanner",
+    "first_seen": "2025-09-07",
+    "last_seen": "2026-03-14",
+    "reports": 1
+  },
+  "203.0.113.249": {
+    "reputation": "suspicious",
+    "category": "ssh scanner",
+    "first_seen": "2025-11-26",
+    "last_seen": "2026-03-14",
+    "reports": 6
+  },
+  "203.0.113.252": {
+    "reputation": "suspicious",
+    "category": "mail server",
+    "first_seen": "2026-02-21",
+    "last_seen": "2026-03-12",
+    "reports": 3
+  },
+  "203.0.113.253": {
+    "reputation": "suspicious",
+    "category": "web vulnerability scanner",
+    "first_seen": "2025-04-04",
+    "last_seen": "2026-03-12",
+    "reports": 9
+  }
+}

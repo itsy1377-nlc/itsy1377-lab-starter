@@ -1,0 +1,22 @@
+{
+  "about": "Canned decisions for the Week 5 stand-in brain. The brain hands them out in order, one per step. Each step is either a tool call (tool + args) or the end (final). 'why' is optional: the loop prints it so you can follow the plan. Copper Kettle Dental is fictional; all data is fake.",
+  "decisions": [
+    {
+      "tool": "read_alerts",
+      "args": {"status": "open", "limit": 5},
+      "why": "Look first: what alerts are open right now?"
+    },
+    {
+      "tool": "open_ticket",
+      "args": {
+        "title": "Check alert ALRT-0239: login after repeated failures (tbanks, vpn01)",
+        "details": "Stand-in brain: tbanks signed in to vpn01 from an outside IP after many failed tries. Please review.",
+        "severity": "high"
+      },
+      "why": "Act: a ticket is safe and easy to undo, so the agent may do it alone."
+    },
+    {
+      "final": "Triage done (stand-in brain). I read the open alerts and opened 1 ticket for the IT lead to review."
+    }
+  ]
+}

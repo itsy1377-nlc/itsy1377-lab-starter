@@ -1,0 +1,7 @@
+{
+  "choices": [
+    {"message": {"role": "assistant", "tool_calls": [
+      {"id": "call_bad", "type": "function", "function": {"name": "lookup_ip", "arguments": "{ip: 203.0.113.45"}}
+    ]}}
+  ]
+}

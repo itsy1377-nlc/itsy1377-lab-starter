@@ -1,0 +1,21 @@
+Mar  3 00:00:14 web01 sshd[52327]: Connection closed by 10.20.0.25 port 50379 [preauth]
+Mar  3 00:00:27 vpn01 sshd[30962]: Connection closed by 10.20.0.25 port 32903 [preauth]
+Mar  3 01:46:34 web01 sshd[9323]: Invalid user user from 192.0.2.160 port 59424
+Mar  3 01:46:35 web01 sshd[9323]: Failed password for invalid user user from 192.0.2.160 port 59424 ssh2
+Mar  3 01:46:40 web01 sshd[9323]: Failed password for invalid user user from 192.0.2.160 port 59424 ssh2
+Mar  3 01:46:45 web01 sshd[9323]: Failed password for invalid user user from 192.0.2.160 port 59424 ssh2
+Mar  3 11:42:43 files01 sshd[58961]: Accepted password for dkowalski from 10.20.0.120 port 51849 ssh2
+Mar  3 12:11:43 files01 sshd[47381]: Accepted password for dkowalski from 10.20.0.120 port 43790 ssh2
+Mar  4 01:12:36 web01 sshd[8916]: Failed password for root from 203.0.113.45 port 56977 ssh2
+Mar  4 01:12:39 web01 sshd[8916]: Failed password for root from 203.0.113.45 port 56977 ssh2
+Mar  4 01:12:41 web01 sshd[8916]: Failed password for root from 203.0.113.45 port 56977 ssh2
+Mar  4 01:12:43 web01 sshd[8916]: Failed password for root from 203.0.113.45 port 56977 ssh2
+Mar  4 01:12:44 web01 sshd[8916]: Failed password for root from 203.0.113.45 port 56977 ssh2
+Mar  4 01:12:46 web01 sshd[8916]: Failed password for root from 203.0.113.45 port 56977 ssh2
+Mar  4 01:12:49 web01 sshd[8916]: Connection closed by authenticating user root 203.0.113.45 port 56977 [preauth]
+Mar  4 01:12:59 web01 sshd[38317]: Failed password for root from 203.0.113.45 port 44086 ssh2
+Mar  4 01:30:40 files01 sshd[50071]: Accepted publickey for backup_svc from 10.20.0.40 port 52856 ssh2
+Mar  4 20:43:44 vpn01 sshd[44836]: Accepted password for emarsh from 198.51.100.61 port 35264 ssh2
+Mar  5 22:01:59 vpn01 sshd[19010]: Failed password for kmori from 192.0.2.77 port 39100 ssh2
+Mar  5 22:02:02 vpn01 sshd[19010]: Connection closed by authenticating user kmori 192.0.2.77 port 39100 [preauth]
+Mar  5 22:03:40 vpn01 sshd[7149]: Failed password for jford from 192.0.2.77 port 57312 ssh2

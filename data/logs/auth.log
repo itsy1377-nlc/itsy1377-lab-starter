@@ -1,0 +1,1978 @@
+Mar  2 00:00:05 web01 sshd[56273]: Connection closed by 10.20.0.25 port 54420 [preauth]
+Mar  2 00:00:31 vpn01 sshd[13905]: Connection closed by 10.20.0.25 port 42732 [preauth]
+Mar  2 00:21:55 web01 sshd[4547]: Invalid user demo from 198.51.100.50 port 35903
+Mar  2 00:21:55 web01 sshd[4547]: Failed password for invalid user demo from 198.51.100.50 port 35903 ssh2
+Mar  2 00:21:58 web01 sshd[4547]: Connection closed by invalid user demo 198.51.100.50 port 35903 [preauth]
+Mar  2 00:47:00 vpn01 sshd[16918]: Invalid user pi from 198.51.100.246 port 32918
+Mar  2 00:47:02 vpn01 sshd[16918]: Failed password for invalid user pi from 198.51.100.246 port 32918 ssh2
+Mar  2 00:47:06 vpn01 sshd[16918]: Failed password for invalid user pi from 198.51.100.246 port 32918 ssh2
+Mar  2 00:47:09 vpn01 sshd[16918]: Connection closed by invalid user pi 198.51.100.246 port 32918 [preauth]
+Mar  2 01:30:08 files01 sshd[35904]: Accepted publickey for backup_svc from 10.20.0.40 port 38454 ssh2
+Mar  2 01:35:21 web01 sshd[4054]: Invalid user support from 192.0.2.57 port 43925
+Mar  2 01:35:21 web01 sshd[4054]: Failed password for invalid user support from 192.0.2.57 port 43925 ssh2
+Mar  2 01:35:23 web01 sshd[4054]: Failed password for invalid user support from 192.0.2.57 port 43925 ssh2
+Mar  2 01:35:26 web01 sshd[4054]: Failed password for invalid user support from 192.0.2.57 port 43925 ssh2
+Mar  2 01:35:29 web01 sshd[4054]: Connection closed by invalid user support 192.0.2.57 port 43925 [preauth]
+Mar  2 01:45:28 web01 sshd[5969]: Accepted publickey for backup_svc from 10.20.0.40 port 48384 ssh2
+Mar  2 03:00:05 web01 sshd[22034]: Connection closed by 10.20.0.25 port 56184 [preauth]
+Mar  2 03:00:38 vpn01 sshd[40701]: Connection closed by 10.20.0.25 port 50148 [preauth]
+Mar    2  03:29:50  vpn01  sshd[1663]:   Invalid user backup from 198.51.100.246 port 54220
+Mar  2 03:29:52 vpn01 sshd[1663]: Failed password for invalid user backup from 198.51.100.246 port 54220 ssh2
+Mar  2 03:29:55 vpn01 sshd[1663]: Connection closed by invalid user backup 198.51.100.246 port 54220 [preauth]
+Mar  2 03:48:36 web01 sshd[50449]: Failed password for root from 192.0.2.200 port 49437 ssh2
+Mar  2 03:48:40 web01 sshd[50449]: Connection closed by authenticating user root 192.0.2.200 port 49437 [preauth]
+Mar  2 06:00:20 vpn01 sshd[22497]: Connection closed by 10.20.0.25 port 34212 [preauth]
+Mar  2 06:00:22 web01 sshd[17737]: Connection closed by 10.20.0.25 port 56745 [preauth]
+Mar  2 06:26:21 web01 sshd[27414]: Invalid user ftp from 192.0.2.57 port 60221
+Mar  2 06:26:22 web01 sshd[27414]: Failed password for invalid user ftp from 192.0.2.57 port 60221 ssh2
+Mar  2 06:26:25 web01 sshd[27414]: Failed password for invalid user ftp from 192.0.2.57 port 60221 ssh2
+Mar  2 06:26:28 web01 sshd[27414]: Failed password for invalid user ftp from 192.0.2.57 port 60221 ssh2
+Mar  2 06:26:33 web01 sshd[27414]: Connection closed by invalid user ftp 192.0.2.57 port 60221 [preauth]
+Mar  2 07:34:21 web01 sshd[40818]: Failed password for root from 192.0.2.110 port 45785 ssh2
+Mar  2 07:34:25 web01 sshd[40818]: Failed password for root from 192.0.2.110 port 45785 ssh2
+Mar  2 07:34:27 web01 sshd[40818]: Connection closed by authenticating user root 192.0.2.110 port 45785 [preauth]
+Mar  2 08:05:28 web01 sshd[40573]: Invalid user deploy from 192.0.2.57 port 51637
+Mar  2 08:05:29 web01 sshd[40573]: Failed password for invalid user deploy from 192.0.2.57 port 51637 ssh2
+Mar  2 08:05:34 web01 sshd[40573]: Failed password for invalid user deploy from 192.0.2.57 port 51637 ssh2
+Mar  2 08:05:38 web01 sshd[40573]: Failed password for invalid user deploy from 192.0.2.57 port 51637 ssh2
+Mar  2 08:05:42 web01 sshd[40573]: Connection closed by invalid user deploy 192.0.2.57 port 51637 [preauth]
+Mar  2 09:00:01 vpn01 sshd[7676]: Connection closed by 10.20.0.25 port 55658 [preauth]
+Mar  2 09:00:02 web01 sshd[20941]: Connection closed by 10.20.0.25 port 38453 [preauth]
+Mar  2 09:07:53 web01 sshd[33880]: Failed password for root from 192.0.2.200 port 42407 ssh2
+Mar  2 09:07:58 web01 sshd[33880]: Connection closed by authenticating user root 192.0.2.200 port 42407 [preauth]
+Mar  2 09:30:30 vpn01 sshd[17014]: Invalid user git from 203.0.113.229 port 45371
+Mar  2 09:30:32 vpn01 sshd[17014]: Failed password for invalid user git from 203.0.113.229 port 45371 ssh2
+Mar  2 09:30:34 vpn01 sshd[17014]: Failed password for invalid user git from 203.0.113.229 port 45371 ssh2
+Mar  2 09:30:38 vpn01 sshd[17014]: Failed password for invalid user git from 203.0.113.229 port 45371 ssh2
+Mar  2 09:30:41 vpn01 sshd[17014]: Connection closed by invalid user git 203.0.113.229 port 45371 [preauth]
+Mar  2 09:49:22 backup01 sshd[34361]: Accepted password for dkowalski from 10.20.0.120 port 46273 ssh2
+Mar  2 10:00:16 vpn01 sshd[30680]: Failed password for admin from 203.0.113.123 port 58393 ssh2
+Mar  2 10:00:20 vpn01 sshd[30680]: Connection closed by authenticating user admin 203.0.113.123 port 58393 [preauth]
+Mar  2 11:09:09 web01 sshd[20076]: Invalid user support from 198.51.100.169 port 44145
+Mar  2 11:09:10 web01 sshd[20076]: Failed password for invalid user support from 198.51.100.169 port 44145 ssh2
+Mar  2 11:09:14 web01 sshd[20076]: Failed password for invalid user support from 198.51.100.169 port 44145 ssh2
+Mar  2 11:09:19 web01 sshd[20076]: Connection closed by invalid user support 198.51.100.169 port 44145 [preauth]
+Mar  2 11:17:25 web01 sshd[38475]: Connection closed by 198.51.100.169 port 46294 [preauth]
+Mar  2 11:58:26 web01 sshd[5840]: Invalid user temp from 198.51.100.30 port 40786
+Mar  2 11:58:26 web01 sshd[5840]: Failed password for invalid user temp from 198.51.100.30 port 40786 ssh2
+Mar  2 11:58:31 web01 sshd[5840]: Connection closed by invalid user temp 198.51.100.30 port 40786 [preauth]
+Mar  2 12:00:07 web01 sshd[7215]: Connection closed by 10.20.0.25 port 42200 [preauth]
+Mar  2 12:00:20 vpn01 sshd[52297]: Connection closed by 10.20.0.25 port 56032 [preauth]
+Mar  2 12:17:47 vpn01 sshd[3394]: Invalid user web from 203.0.113.9 port 49589
+Mar  2 12:17:47 vpn01 sshd[3394]: Failed password for invalid user web from 203.0.113.9 port 49589 ssh2
+Mar  2 12:17:52 vpn01 sshd[3394]: Connection closed by invalid user web 203.0.113.9 port 49589 [preauth]
+Mar  2 12:50:25 web01 sshd[52930]: Failed password for admin from 192.0.2.110 port 33009 ssh2
+Mar  2 12:50:27 web01 sshd[52930]: Failed password for admin from 192.0.2.110 port 33009 ssh2
+Mar  2 12:50:30 web01 sshd[52930]: Connection closed by authenticating user admin 192.0.2.110 port 33009 [preauth]
+Mar  2 13:44:03 web01 sshd[3177]: Invalid user training from 198.51.100.169 port 45997
+Mar  2 13:44:04 web01 sshd[3177]: Failed password for invalid user training from 198.51.100.169 port 45997 ssh2
+Mar  2 13:44:09 web01 sshd[3177]: Connection closed by invalid user training 198.51.100.169 port 45997 [preauth]
+Mar  2 14:17:39 vpn01 sshd[14839]: Accepted password for dkowalski from 10.20.0.120 port 46339 ssh2
+Mar  2 15:00:02 vpn01 sshd[17031]: Connection closed by 10.20.0.25 port 35666 [preauth]
+Mar  2 15:00:11 web01 sshd[37165]: Connection closed by 10.20.0.25 port 48644 [preauth]
+Mar  2 18:00:03 vpn01 sshd[38072]: Connection closed by 10.20.0.25 port 56136 [preauth]
+Mar  2 18:00:30 web01 sshd[25464]: Connection closed by 10.20.0.25 port 43387 [preauth]
+Mar  2 19:10:48 web01 sshd[43323]: Connection closed by 198.51.100.50 port 56582 [preauth]
+Mar  2 20:41:13 vpn01 sshd[51087]: Accepted password for emarsh from 198.51.100.61 port 34132 ssh2
+Mar  2 21:00:14 web01 sshd[38924]: Connection closed by 10.20.0.25 port 60141 [preauth]
+Mar  2 21:00:31 vpn01 sshd[25107]: Connection closed by 10.20.0.25 port 53765 [preauth]
+Mar  2 22:46:39 vpn01 sshd[21316]: Failed password for root from 198.51.100.246 port 59119 ssh2
+Mar  2 22:46:41 vpn01 sshd[21316]: Failed password for root from 198.51.100.246 port 59119 ssh2
+Mar  2 22:46:45 vpn01 sshd[21316]:	Failed password for root from 198.51.100.246 port 59119 ssh2
+Mar  2 22:46:50 vpn01 sshd[21316]: Connection closed by authenticating user root 198.51.100.246 port 59119 [preauth]
+Mar  3 00:00:14 web01 sshd[52327]: Connection closed by 10.20.0.25 port 50379 [preauth]
+Mar  3 00:00:27 vpn01 sshd[30962]: Connection closed by 10.20.0.25 port 32903 [preauth]
+Mar  3 01:30:02 files01 sshd[32707]: Accepted publickey for backup_svc from 10.20.0.40 port 33558 ssh2
+Mar  3 01:45:34 web01 sshd[32840]: Accepted publickey for backup_svc from 10.20.0.40 port 41713 ssh2
+Mar  3 01:46:34 web01 sshd[9323]: Invalid user user from 192.0.2.160 port 59424
+Mar  3 01:46:35 web01 sshd[9323]: Failed password for invalid user user from 192.0.2.160 port 59424 ssh2
+Mar  3 01:46:40 web01 sshd[9323]: Failed password for invalid user user from 192.0.2.160 port 59424 ssh2
+Mar  3 01:46:45 web01 sshd[9323]: Failed password for invalid user user from 192.0.2.160 port 59424 ssh2
+Mar  3 01:46:49 web01 sshd[9323]: Connection closed by invalid user user 192.0.2.160 port 59424 [preauth]
+Mar  3 01:50:15 web01 sshd[56164]: Invalid user deploy from 192.0.2.137 port 47123
+Mar  3 01:50:15 web01 sshd[56164]: Failed password for invalid user deploy from 192.0.2.137 port 47123 ssh2
+Mar  3 01:50:20 web01 sshd[56164]: Failed password for invalid user deploy from 192.0.2.137 port 47123 ssh2
+Mar  3 01:50:25 web01 sshd[56164]: Failed password for invalid user deploy from 192.0.2.137 port 47123 ssh2
+Mar  3 01:50:29 web01 sshd[56164]: Connection closed by invalid user deploy 192.0.2.137 port 47123 [preauth]
+Mar  3 02:00:25 backup01 CRON[6912]: (root) CMD (/usr/local/bin/nightly-backup.sh)
+Mar  3 02:03:10 web01 sshd[33205]: Invalid user training from 192.0.2.102 port 52965
+Mar  3 02:03:10 web01 sshd[33205]: Failed password for invalid user training from 192.0.2.102 port 52965 ssh2
+Mar  3 02:03:12 web01 sshd[33205]: Failed password for invalid user training from 192.0.2.102 port 52965 ssh2
+Mar  3 02:03:15 web01 sshd[33205]: Failed password for invalid user training from 192.0.2.102 port 52965 ssh2
+Mar  3 02:03:20 web01 sshd[33205]: Connection closed by invalid user training 192.0.2.102 port 52965 [preauth]
+Mar  3 03:00:09 web01 sshd[32979]: Connection closed by 10.20.0.25 port 57497 [preauth]
+Mar  3 03:00:14 vpn01 sshd[40709]: Connection closed by 10.20.0.25 port 46585 [preauth]
+Mar  3 03:39:07 web01 sshd[37267]: Invalid user temp from 192.0.2.102 port 38620
+Mar  3 03:39:09 web01 sshd[37267]: Failed password for invalid user temp from 192.0.2.102 port 38620 ssh2
+Mar  3 03:39:11 web01 sshd[37267]: Failed password for invalid user temp from 192.0.2.102 port 38620 ssh2
+Mar  3 03:39:16 web01 sshd[37267]: Failed password for invalid user temp from 192.0.2.102 port 38620 ssh2
+Mar  3 03:39:19 web01 sshd[37267]: Connection closed by invalid user temp 192.0.2.102 port 38620 [preauth]
+Mar  3 04:50:31 web01 sshd[56224]: Connection closed by 203.0.113.121 port 48261 [preauth]
+Mar  3 05:05:18 web01 sshd[43731]: Connection closed by 192.0.2.102 port 58776 [preauth]
+Mar  3 05:38:24 web01 sshd[55331]: Failed password for root from 198.51.100.65 port 35267 ssh2
+Mar  3 05:38:28 web01 sshd[55331]: Connection closed by authenticating user root 198.51.100.65 port 35267 [preauth]
+Mar  3 06:00:23 web01 sshd[45186]: Connection closed by 10.20.0.25 port 54198 [preauth]
+Mar  3 06:00:27 vpn01 sshd[9640]: Connection closed by 10.20.0.25 port 49750 [preauth]
+Mar  3 06:08:13 web01 sshd[28698]: Invalid user service from 198.51.100.100 port 34952
+Mar  3 06:08:15 web01 sshd[28698]: Failed password for invalid user service from 198.51.100.100 port 34952 ssh2
+Mar  3 06:08:20 web01 sshd[28698]: Failed password for invalid user service from 198.51.100.100 port 34952 ssh2
+Mar  3 06:08:24 web01 sshd[28698]: Failed password for invalid user service from 198.51.100.100 port 34952 ssh2
+Mar  3 06:08:29 web01 sshd[28698]: Connection closed by invalid user service 198.51.100.100 port 34952 [preauth]
+Mar  3 06:08:38 web01 sshd[41450]: Invalid user temp from 198.51.100.100 port 46492
+Mar  3 06:08:39 web01 sshd[41450]: Failed password for invalid user temp from 198.51.100.100 port 46492 ssh2
+Mar  3 06:08:44 web01 sshd[41450]: Failed password for invalid user temp from 198.51.100.100 port 46492 ssh2
+Mar  3 06:08:46 web01 sshd[41450]: Failed password for invalid user temp from 198.51.100.100 port 46492 ssh2
+Mar  3 06:08:48 web01 sshd[41450]: Connection closed by invalid user temp 198.51.100.100 port 46492 [preauth]
+Mar  3 07:35:57 web01 sshd[17465]: Invalid user dev from 192.0.2.3 port 33211
+Mar  3 07:35:57 web01 sshd[17465]: Failed password for invalid user dev from 192.0.2.3 port 33211 ssh2
+Mar  3 07:36:00 web01 sshd[17465]: Failed password for invalid user dev from 192.0.2.3 port 33211 ssh2
+Mar  3 07:36:02 web01 sshd[17465]: Failed password for invalid user dev from 192.0.2.3 port 33211 ssh2
+Mar  3 07:36:06 web01 sshd[17465]: Connection closed by invalid user dev 192.0.2.3 port 33211 [preauth]
+Mar  3 08:46:27 web01 sshd[31426]: Connection closed by 192.0.2.3 port 53637 [preauth]
+Mar  3 09:00:10 web01 sshd[53537]: Connection closed by 10.20.0.25 port 51970 [preauth]
+Mar  3 09:00:13 vpn01 sshd[19914]: Connection closed by 10.20.0.25 port 46286 [preauth]
+Mar  3 11:42:43 files01 sshd[58961]: Accepted password for dkowalski from 10.20.0.120 port 51849 ssh2
+Mar  3 12:00:22 vpn01 sshd[63974]: Connection closed by 10.20.0.25 port 33675 [preauth]
+Mar  3 12:00:35 web01 sshd[2313]: Connection closed by 10.20.0.25 port 52435 [preauth]
+Mar  3 12:11:43 files01 sshd[47381]: Accepted password for dkowalski from 10.20.0.120 port 43790 ssh2
+Mar  3 12:21:25 web01 sshd[40143]: Invalid user dev from 198.51.100.65 port 46567
+Mar  3 12:21:26 web01 sshd[40143]: Failed password for invalid user dev from 198.51.100.65 port 46567 ssh2
+Mar  3 12:21:28 web01 sshd[40143]: Connection closed by invalid user dev 198.51.100.65 port 46567 [preauth]
+Mar  3 13:19:55 web01 sshd[8248]: Invalid user web from 198.51.100.100 port 47920
+Mar  3 13:19:55 web01 sshd[8248]: Failed password for invalid user web from 198.51.100.100 port 47920 ssh2
+Mar  3 13:20:00 web01 sshd[8248]: Connection closed by invalid user web 198.51.100.100 port 47920 [preauth]
+Mar  3 14:52:08 web01 sshd[2611]: Accepted password for mlee from 10.20.0.121 port 58511 ssh2
+Mar  3 15:00:09 web01 sshd[11446]: Connection closed by 10.20.0.25 port 51389 [preauth]
+Mar  3 15:00:25 vpn01 sshd[39076]: Connection closed by 10.20.0.25 port 43816 [preauth]
+Mar  3 15:08:54 backup01 sshd[3267]: Accepted password for mlee from 10.20.0.121 port 44523 ssh2
+Mar  3 15:09:17 vpn01 sshd[54430]: Accepted password for dkowalski from 10.20.0.120 port 59152 ssh2
+Mar  3 16:51:30 web01 sshd[16668]: Failed password for root from 192.0.2.200 port 33597 ssh2
+Mar  3 16:51:35 web01 sshd[16668]: Connection closed by authenticating user root 192.0.2.200 port 33597 [preauth]
+Mar  3 18:00:13 vpn01 sshd[61695]: Connection closed by 10.20.0.25 port 36891 [preauth]
+Mar  3 18:00:37 web01 sshd[30617]: Connection closed by 10.20.0.25 port 37138 [preauth]
+Mar  3 18:54:19 web01 sshd[59785]: Invalid user backup from 198.51.100.247 port 36238
+Mar  3 18:54:21 web01 sshd[59785]: Failed password for invalid user backup from 198.51.100.247 port 36238 ssh2
+Mar  3 18:54:25 web01 sshd[59785]: Connection closed by invalid user backup 198.51.100.247 port 36238 [preauth]
+Mar  3 19:00:23 web01 sshd[8225]: Invalid user demo from 198.51.100.247 port 34078
+Mar  3 19:00:24 web01 sshd[8225]: Failed password for invalid user demo from 198.51.100.247 port 34078 ssh2
+Mar  3 19:0
+Mar  3 19:00:29 web01 sshd[8225]: Failed password for invalid user demo from 198.51.100.247 port 34078 ssh2
+Mar  3 19:00:33 web01 sshd[8225]: Connection closed by invalid user demo 198.51.100.247 port 34078 [preauth]
+Mar  3 19:20:08 web01 sshd[55314]: Failed password for root from 192.0.2.160 port 43199 ssh2
+Mar  3 19:20:13 web01 sshd[55314]: Failed password for root from 192.0.2.160 port 43199 ssh2
+Mar  3 19:20:18 web01 sshd[55314]: Connection closed by authenticating user root 192.0.2.160 port 43199 [preauth]
+Mar  3 19:59:19 web01 sshd[24095]: Failed password for admin from 198.51.100.244 port 41368 ssh2
+Mar  3 19:59:21 web01 sshd[24095]: Connection closed by authenticating user admin 198.51.100.244 port 41368 [preauth]
+Mar  3 20:45:38 web01 sshd[28358]: Invalid user service from 198.51.100.244 port 43316
+Mar  3 20:45:39 web01 sshd[28358]: Failed password for invalid user service from 198.51.100.244 port 43316 ssh2
+Mar  3 20:45:43 web01 sshd[28358]: Failed password for invalid user service from 198.51.100.244 port 43316 ssh2
+Mar  3 20:45:47 web01 sshd[28358]: Failed password for invalid user service from 198.51.100.244 port 43316 ssh2
+Mar  3 20:45:52 web01 sshd[28358]: Connection closed by invalid user service 198.51.100.244 port 43316 [preauth]
+Mar  3 21:00:21 web01 sshd[17653]: Connection closed by 10.20.0.25 port 38063 [preauth]
+Mar  3 21:00:28 vpn01 sshd[13104]: Connection closed by 10.20.0.25 port 33148 [preauth]
+Mar  3 21:07:48 web01 sshd[55022]: Connection closed by 192.0.2.235 port 35950 [preauth]
+Mar  3 21:39:29 web01 sshd[46727]: Invalid user temp from 203.0.113.37 port 42583
+Mar  3 21:39:29 web01 sshd[46727]: Failed password for invalid user temp from 203.0.113.37 port 42583 ssh2
+Mar  3 21:39:31 web01 sshd[46727]: Failed password for invalid user temp from 203.0.113.37 port 42583 ssh2
+Mar  3 21:39:34 web01 sshd[46727]: Failed password for invalid user temp from 203.0.113.37 port 42583 ssh2
+Mar  3 21:39:37 web01 sshd[46727]: Connection closed by invalid user temp 203.0.113.37 port 42583 [preauth]
+Mar  3 21:45:10 web01 sshd[62165]: Invalid user service from 198.51.100.247 port 49836
+Mar  3 21:45:11 web01 sshd[62165]: Failed password for invalid user service from 198.51.100.247 port 49836 ssh2
+Mar  3 21:45:16 web01 sshd[62165]: Connection closed by invalid user service 198.51.100.247 port 49836 [preauth]
+Mar  3 22:12:32 web01 sshd[46369]: Failed password for root from 192.0.2.200 port 34027 ssh2
+Mar  3 22:12:37 web01 sshd[46369]: Connection closed by authenticating user root 192.0.2.200 port 34027 [preauth]
+Mar  3 22:26:14 web01 sshd[19962]: Invalid user backup from 192.0.2.160 port 33695
+Mar  3 22:26:16 web01 sshd[19962]: Failed password for invalid user backup from 192.0.2.160 port 33695 ssh2
+Mar  3 22:26:21 web01 sshd[19962]: Connection closed by invalid user backup 192.0.2.160 port 33695 [preauth]
+Mar  3 23:18:55 web01 sshd[31169]: Invalid user ftpuser from 192.0.2.235 port 44882
+Mar  3 23:18:56 web01 sshd[31169]: Failed password for invalid user ftpuser from 192.0.2.235 port 44882 ssh2
+Mar  3 23:18:58 web01 sshd[31169]: Failed password for invalid user ftpuser from 192.0.2.235 port 44882 ssh2
+Mar  3 23:19:02 web01 sshd[31169]: Connection closed by invalid user ftpuser 192.0.2.235 port 44882 [preauth]
+Mar  4 00:00:10 web01 sshd[17359]: Connection closed by 10.20.0.25 port 51686 [preauth]
+Mar  4 00:00:11 vpn01 sshd[22590]: Connection closed by 10.20.0.25 port 40164 [preauth]
+Mar  4 00:19:02 web01 sshd[2516]: Failed password for root from 192.0.2.151 port 51824 ssh2
+Mar  4 00:19:04 web01 sshd[2516]: Connection closed by authenticating user root 192.0.2.151 port 51824 [preauth]
+Mar  4 00:26:17 vpn01 sshd[57726]: Failed password for root from 198.51.100.101 port 52574 ssh2
+Mar  4 00:26:21 vpn01 sshd[57726]: Failed password for root from 198.51.100.101 port 52574 ssh2
+Mar  4 00:26:23 vpn01 sshd[57726]: Connection closed by authenticating user root 198.51.100.101 port 52574 [preauth]
+Mar  4 00:51:43 web01 sshd[6297]: Invalid user service from 192.0.2.151 port 44851
+Mar  4 00:51:44 web01 sshd[6297]: Failed password for invalid user service from 192.0.2.151 port 44851 ssh2
+Mar  4 00:51:48 web01 sshd[6297]: Failed password for invalid user service from 192.0.2.151 port 44851 ssh2
+Mar  4 00:51:51 web01 sshd[6297]: Failed password for invalid user service from 192.0.2.151 port 44851 ssh2
+Mar  4 00:51:55 web01 sshd[6297]: Connection closed by invalid user service 192.0.2.151 port 44851 [preauth]
+Mar  4 01:12:36 web01 sshd[8916]: Failed password for root from 203.0.113.45 port 56977 ssh2
+Mar  4 01:12:39 web01 sshd[8916]: Failed password for root from 203.0.113.45 port 56977 ssh2
+Mar  4 01:12:41 web01 sshd[8916]: Failed password for root from 203.0.113.45 port 56977 ssh2
+Mar  4 01:12:43 web01 sshd[8916]: Failed password for root from 203.0.113.45 port 56977 ssh2
+Mar  4 01:12:44 web01 sshd[8916]: Failed password for root from 203.0.113.45 port 56977 ssh2
+Mar  4 01:12:46 web01 sshd[8916]: Failed password for root from 203.0.113.45 port 56977 ssh2
+Mar  4 01:12:49 web01 sshd[8916]: Connection closed by authenticating user root 203.0.113.45 port 56977 [preauth]
+Mar  4 01:12:59 web01 sshd[38317]: Failed password for root from 203.0.113.45 port 44086 ssh2
+Mar  4 01:13:00 web01 sshd[38317]: Failed password for root from 203.0.113.45 port 44086 ssh2
+Mar  4 01:13:03 web01 sshd[38317]: Failed password for root from 203.0.113.45 port 44086 ssh2
+Mar  4 01:13:05 web01 sshd[38317]: Connection closed by authenticating user root 203.0.113.45 port 44086 [preauth]
+Mar  4 01:13:08 web01 sshd[39584]: Failed password for admin from 203.0.113.45 port 43733 ssh2
+Mar  4 01:13:11 web01 sshd[39584]: Failed password for admin from 203.0.113.45 port 43733 ssh2
+Mar  4 01:13:14 web01 sshd[39584]: Failed password for admin from 203.0.113.45 port 43733 ssh2
+Mar  4 01:13:15 web01 sshd[39584]: Failed password for admin from 203.0.113.45 port 43733 ssh2
+Mar  4 01:13:16 web01 sshd[39584]: Failed password for admin from 203.0.113.45 port 43733 ssh2
+Mar  4 01:13:18 web01 sshd[39584]: Failed password for admin from 203.0.113.45 port 43733 ssh2
+Mar  4 01:13:21 web01 sshd[39584]: Connection closed by authenticating user admin 203.0.113.45 port 43733 [preauth]
+Mar  4 01:13:30 web01 sshd[29722]: Failed password for admin from 203.0.113.45 port 34630 ssh2
+Mar  4 01:13:32 web01 sshd[29722]: Failed password for admin from 203.0.113.45 port 34630 ssh2
+Mar  4 01:13:35 web01 sshd[29722]: Failed password for admin from 203.0.113.45 port 34630 ssh2
+Mar  4 01:13:38 web01 sshd[29722]: Failed password for admin from 203.0.113.45 port 34630 ssh2
+Mar  4 01:13:41 web01 sshd[29722]: Connection closed by authenticating user admin 203.0.113.45 port 34630 [preauth]
+Mar  4 01:13:46 web01 sshd[47976]: Failed password for root from 203.0.113.45 port 57070 ssh2
+Mar  4 01:13:47 web01 sshd[47976]: Failed password for root from 203.0.113.45 port 57070 ssh2
+Mar  4 01:13:48 web01 sshd[47976]: Failed password for root from 203.0.113.45 port 57070 ssh2
+Mar  4 01:13:49 web01 sshd[47976]: Connection closed by authenticating user root 203.0.113.45 port 57070 [preauth]
+Mar  4 01:13:55 web01 sshd[58493]: Failed password for root from 203.0.113.45 port 32786 ssh2
+Mar  4 01:13:57 web01 sshd[58493]: Failed password for root from 203.0.113.45 port 32786 ssh2
+Mar  4 01:13:58 web01 sshd[58493]: Failed password for root from 203.0.113.45 port 32786 ssh2
+Mar  4 01:14:01 web01 sshd[58493]: Failed password for root from 203.0.113.45 port 32786 ssh2
+Mar  4 01:14:04 web01 sshd[58493]: Failed password for root from 203.0.113.45 port 32786 ssh2
+Mar  4 01:14:06 web01 sshd[58493]: Connection closed by authenticating user root 203.0.113.45 port 32786 [preauth]
+Mar  4 01:14:16 web01 sshd[63052]: Failed password for root from 203.0.113.45 port 55562 ssh2
+Mar  4 01:14:19 web01 sshd[63052]: Failed password for root from 203.0.113.45 port 55562 ssh2
+Mar  4 01:14:22 web01 sshd[63052]: Failed password for root from 203.0.113.45 port 55562 ssh2
+Mar  4 01:14:23 web01 sshd[63052]: Failed password for root from 203.0.113.45 port 55562 ssh2
+Mar  4 01:14:25 web01 sshd[63052]: Failed password for root from 203.0.113.45 port 55562 ssh2
+Mar  4 01:14:26 web01 sshd[63052]: Connection closed by authenticating user root 203.0.113.45 port 55562 [preauth]
+Mar  4 01:14:35 web01 sshd[19175]: Failed password for admin from 203.0.113.45 port 48032 ssh2
+Mar  4 01:14:37 web01 sshd[19175]: Failed password for admin from 203.0.113.45 port 48032 ssh2
+Mar  4 01:14:38 web01 sshd[19175]: Failed password for admin from 203.0.113.45 port 48032 ssh2
+Mar  4 01:14:41 web01 sshd[19175]: Failed password for admin from 203.0.113.45 port 48032 ssh2
+Mar  4 01:14:42 web01 sshd[19175]: Connection closed by authenticating user admin 203.0.113.45 port 48032 [preauth]
+Mar  4 01:14:45 web01 sshd[12327]: Failed password for root from 203.0.113.45 port 39827 ssh2
+Mar  4 01:14:48 web01 sshd[12327]: Failed password for root from 203.0.113.45 port 39827 ssh2
+Mar  4 01:14:49 web01 sshd[12327]: Failed password for root from 203.0.113.45 port 39827 ssh2
+Mar  4 01:14:51 web01 sshd[12327]: Failed password for root from 203.0.113.45 port 39827 ssh2
+Mar  4 01:14:53 web01 sshd[12327]: Failed password for root from 203.0.113.45 port 39827 ssh2
+Mar  4 01:14:56 web01 sshd[12327]: Connection closed by authenticating user root 203.0.113.45 port 39827 [preauth]
+Mar  4 01:15:03 web01 sshd[6746]: Failed password for root from 203.0.113.45 port 56746 ssh2
+Mar  4 01:15:06 web01 sshd[6746]: Failed password for root from 203.0.113.45 port 56746 ssh2
+Mar  4 01:15:08 web01 sshd[6746]: Failed password for root from 203.0.113.45 port 56746 ssh2
+Mar  4 01:15:11 web01 sshd[6746]: Connection closed by authenticating user root 203.0.113.45 port 56746 [preauth]
+Mar  4 01:15:20 web01 sshd[20314]: Failed password for root from 203.0.113.45 port 60433 ssh2
+Mar  4 01:15:23 web01 sshd[20314]: Failed password for root from 203.0.113.45 port 60433 ssh2
+Mar  4 01:15:26 web01 sshd[20314]: Failed password for root from 203.0.113.45 port 60433 ssh2
+Mar  4 01:15:28 web01 sshd[20314]: Failed password for root from 203.0.113.45 port 60433 ssh2
+Mar  4 01:15:30 web01 sshd[20314]: Failed password for root from 203.0.113.45 port 60433 ssh2
+Mar  4 01:15:32 web01 sshd[20314]: Failed password for root from 203.0.113.45 port 60433 ssh2
+Mar  4 01:15:34 web01 sshd[20314]: Connection closed by authenticating user root 203.0.113.45 port 60433 [preauth]
+Mar  4 01:15:40 web01 sshd[30035]: Failed password for root from 203.0.113.45 port 52481 ssh2
+Mar  4 01:15:41 web01 sshd[30035]: Failed password for root from 203.0.113.45 port 52481 ssh2
+Mar  4 01:15:44 web01 sshd[30035]: Failed password for root from 203.0.113.45 port 52481 ssh2
+Mar  4 01:15:46 web01 sshd[30035]: Connection closed by authenticating user root 203.0.113.45 port 52481 [preauth]
+Mar  4 01:15:57 web01 sshd[27820]: Failed password for root from 203.0.113.45 port 56308 ssh2
+Mar  4 01:15:58 web01 sshd[27820]: Failed password for root from 203.0.113.45 port 56308 ssh2
+Mar  4 01:16:01 web01 sshd[27820]: Failed password for root from 203.0.113.45 port 56308 ssh2
+Mar  4 01:16:04 web01 sshd[27820]: Failed password for root from 203.0.113.45 port 56308 ssh2
+Mar  4 01:16:05 web01 sshd[27820]: Failed password for root from 203.0.113.45 port 56308 ssh2
+Mar  4 01:16:08 web01 sshd[27820]: Connection closed by authenticating user root 203.0.113.45 port 56308 [preauth]
+Mar  4 01:16:16 web01 sshd[6318]: Failed password for root from 203.0.113.45 port 40296 ssh2
+Mar  4 01:16:18 web01 sshd[6318]: Failed password for root from 203.0.113.45 port 40296 ssh2
+Mar  4 01:16:20 web01 sshd[6318]: Failed password for root from 203.0.113.45 port 40296 ssh2
+Mar  4 01:16:22 web01 sshd[6318]: Connection closed by authenticating user root 203.0.113.45 port 40296 [preauth]
+Mar  4 01:16:30 web01 sshd[14425]: Failed password for root from 203.0.113.45 port 37913 ssh2
+Mar  4 01:16:33 web01 sshd[14425]: Failed password for root from 203.0.113.45 port 37913 ssh2
+Mar  4 01:16:34 web01 sshd[14425]: Failed password for root from 203.0.113.45 port 37913 ssh2
+Mar  4 01:16:35 web01 sshd[14425]: Connection closed by authenticating user root 203.0.113.45 port 37913 [preauth]
+Mar  4 01:16:45 web01 sshd[20352]: Failed password for root from 203.0.113.45 port 43107 ssh2
+Mar  4 01:16:48 web01 sshd[20352]: Failed password for root from 203.0.113.45 port 43107 ssh2
+Mar  4 01:16:50 web01 sshd[20352]: Failed password for root from 203.0.113.45 port 43107 ssh2
+Mar  4 01:16:52 web01 sshd[20352]: Connection closed by authenticating user root 203.0.113.45 port 43107 [preauth]
+Mar  4 01:17:03 web01 sshd[25961]: Invalid user test from 203.0.113.45 port 38410
+Mar  4 01:17:04 web01 sshd[25961]: Failed password for invalid user test from 203.0.113.45 port 38410 ssh2
+Mar  4 01:17:07 web01 sshd[25961]: Failed password for invalid user test from 203.0.113.45 port 38410 ssh2
+Mar  4 01:17:10 web01 sshd[25961]: Failed password for invalid user test from 203.0.113.45 port 38410 ssh2
+Mar  4 01:17:12 web01 sshd[25961]: Connection closed by invalid user test 203.0.113.45 port 38410 [preauth]
+Mar  4 01:17:17 web01 sshd[17007]: Failed password for admin from 203.0.113.45 port 55447 ssh2
+Mar  4 01:17:18 web01 sshd[17007]: Failed password for admin from 203.0.113.45 port 55447 ssh2
+Mar  4 01:17:20 web01 sshd[17007]: Failed password for admin from 203.0.113.45 port 55447 ssh2
+Mar  4 01:17:22 web01 sshd[17007]: Connection closed by authenticating user admin 203.0.113.45 port 55447 [preauth]
+Mar  4 01:17:31 web01 sshd[46651]: Failed password for admin from 203.0.113.45 port 60445 ssh2
+Mar  4 01:17:34 web01 sshd[46651]: Failed password for admin from 203.0.113.45 port 60445 ssh2
+Mar  4 01:17:36 web01 sshd[46651]: Failed password for admin from 203.0.113.45 port 60445 ssh2
+Mar  4 01:17:39 web01 sshd[46651]: Failed password for admin from 203.0.113.45 port 60445 ssh2
+Mar  4 01:17:40 web01 sshd[46651]: Failed password for admin from 203.0.113.45 port 60445 ssh2
+Mar  4 01:17:41 web01 sshd[46651]: Connection closed by authenticating user admin 203.0.113.45 port 60445 [preauth]
+Mar  4 01:17:49 web01 sshd[19160]: Failed password for root from 203.0.113.45 port 33934 ssh2
+Mar  4 01:17:52 web01 sshd[19160]: Failed password for root from 203.0.113.45 port 33934 ssh2
+Mar  4 01:17:53 web01 sshd[19160]: Failed password for root from 203.0.113.45 port 33934 ssh2
+Mar  4 01:17:54 web01 sshd[19160]: Failed password for root from 203.0.113.45 port 33934 ssh2
+Mar  4 01:17:55 web01 sshd[19160]: Failed password for root from 203.0.113.45 port 33934 ssh2
+Mar  4 01:17:58 web01 sshd[19160]: Failed password for root from 203.0.113.45 port 33934 ssh2
+Mar  4 01:17:59 web01 sshd[19160]: Connection closed by authenticating user root 203.0.113.45 port 33934 [preauth]
+Mar  4 01:18:07 web01 sshd[60017]: Invalid user test from 203.0.113.45 port 59958
+Mar  4 01:18:08 web01 sshd[60017]: Failed password for invalid user test from 203.0.113.45 port 59958 ssh2
+Mar  4 01:18:11 web01 sshd[60017]: Failed password for invalid user test from 203.0.113.45 port 59958 ssh2
+Mar  4 01:18:12 web01 sshd[60017]: Failed password for invalid user test from 203.0.113.45 port 59958 ssh2
+Mar  4 01:18:15 web01 sshd[60017]: Failed password for invalid user test from 203.0.113.45 port 59958 ssh2
+Mar  4 01:18:17 web01 sshd[60017]: Failed password for invalid user test from 203.0.113.45 port 59958 ssh2
+Mar  4 01:18:20 web01 sshd[60017]: Connection closed by invalid user test 203.0.113.45 port 59958 [preauth]
+Mar  4 01:18:25 web01 sshd[47779]: Failed password for root from 203.0.113.45 port 53158 ssh2
+Mar  4 01:18:27 web01 sshd[47779]: Failed password for root from 203.0.113.45 port 53158 ssh2
+Mar  4 01:18:28 web01 sshd[47779]: Failed password for root from 203.0.113.45 port 53158 ssh2
+Mar  4 01:18:29 web01 sshd[47779]: Failed password for root from 203.0.113.45 port 53158 ssh2
+Mar  4 01:18:31 web01 sshd[47779]: Failed password for root from 203.0.113.45 port 53158 ssh2
+
+Mar  4 01:18:34 web01 sshd[47779]: Connection closed by authenticating user root 203.0.113.45 port 53158 [preauth]
+Mar  4 01:18:39 web01 sshd[40939]: Failed password for root from 203.0.113.45 port 42753 ssh2
+Mar  4 01:18:41 web01 sshd[40939]: Failed password for root from 203.0.113.45 port 42753 ssh2
+Mar  4 01:18:44 web01 sshd[40939]: Failed password for root from 203.0.113.45 port 42753 ssh2
+Mar  4 01:18:47 web01 sshd[40939]: Failed password for root from 203.0.113.45 port 42753 ssh2
+Mar  4 01:18:49 web01 sshd[40939]: Failed password for root from 203.0.113.45 port 42753 ssh2
+Mar  4 01:18:51 web01 sshd[40939]: Failed password for root from 203.0.113.45 port 42753 ssh2
+Mar  4 01:18:54 web01 sshd[40939]: Connection closed by authenticating user root 203.0.113.45 port 42753 [preauth]
+Mar  4 01:18:59 web01 sshd[55808]: Failed password for admin from 203.0.113.45 port 59118 ssh2
+Mar  4 01:19:00 web01 sshd[55808]: Failed password for admin from 203.0.113.45 port 59118 ssh2
+Mar  4 01:19:02 web01 sshd[55808]: Failed password for admin from 203.0.113.45 port 59118 ssh2
+Mar  4 01:19:04 web01 sshd[55808]: Connection closed by authenticating user admin 203.0.113.45 port 59118 [preauth]
+Mar  4 01:19:10 web01 sshd[36529]: Failed password for root from 203.0.113.45 port 48834 ssh2
+Mar  4 01:19:12 web01 sshd[36529]: Failed password for root from 203.0.113.45 port 48834 ssh2
+Mar  4 01:19:15 web01 sshd[36529]: Failed password for root from 203.0.113.45 port 48834 ssh2
+Mar  4 01:19:18 web01 sshd[36529]: Connection closed by authenticating user root 203.0.113.45 port 48834 [preauth]
+Mar  4 01:19:22 web01 sshd[58589]: Failed password for root from 203.0.113.45 port 54147 ssh2
+Mar  4 01:19:25 web01 sshd[58589]: Failed password for root from 203.0.113.45 port 54147 ssh2
+Mar  4 01:19:28 web01 sshd[58589]: Failed password for root from 203.0.113.45 port 54147 ssh2
+Mar  4 01:19:30 web01 sshd[58589]: Failed password for root from 203.0.113.45 port 54147 ssh2
+Mar  4 01:19:32 web01 sshd[58589]: Failed password for root from 203.0.113.45 port 54147 ssh2
+Mar  4 01:19:35 web01 sshd[58589]: Connection closed by authenticating user root 203.0.113.45 port 54147 [preauth]
+Mar  4 01:19:40 web01 sshd[27821]: Failed password for root from 203.0.113.45 port 56136 ssh2
+Mar  4 01:19:41 web01 sshd[27821]: Failed password for root from 203.0.113.45 port 56136 ssh2
+Mar  4 01:19:44 web01 sshd[27821]: Failed password for root from 203.0.113.45 port 56136 ssh2
+Mar  4 01:19:46 web01 sshd[27821]: Failed password for root from 203.0.113.45 port 56136 ssh2
+Mar  4 01:19:47 web01 sshd[27821]: Connection closed by authenticating user root 203.0.113.45 port 56136 [preauth]
+Mar  4 01:19:54 web01 sshd[38925]: Failed password for root from 203.0.113.45 port 45893 ssh2
+Mar  4 01:19:57 web01 sshd[38925]: Failed password for root from 203.0.113.45 port 45893 ssh2
+Mar  4 01:20:00 web01 sshd[38925]: Failed password for root from 203.0.113.45 port 45893 ssh2
+Mar  4 01:20:01 web01 sshd[38925]: Failed password for root from 203.0.113.45 port 45893 ssh2
+Mar  4 01:20:04 web01 sshd[38925]: Connection closed by authenticating user root 203.0.113.45 port 45893 [preauth]
+Mar  4 01:20:13 web01 sshd[29844]: Invalid user test from 203.0.113.45 port 49149
+Mar  4 01:20:13 web01 sshd[29844]: Failed password for invalid user test from 203.0.113.45 port 49149 ssh2
+Mar  4 01:20:15 web01 sshd[29844]: Failed password for invalid user test from 203.0.113.45 port 49149 ssh2
+Mar  4 01:20:16 web01 sshd[29844]: Failed password for invalid user test from 203.0.113.45 port 49149 ssh2
+Mar  4 01:20:19 web01 sshd[29844]: Failed password for invalid user test from 203.0.113.45 port 49149 ssh2
+Mar  4 01:20:20 web01 sshd[29844]: Failed password for invalid user test from 203.0.113.45 port 49149 ssh2
+Mar  4 01:20:21 web01 sshd[29844]: Failed password for invalid user test from 203.0.113.45 port 49149 ssh2
+Mar  4 01:20:24 web01 sshd[29844]: Connection closed by invalid user test 203.0.113.45 port 49149 [preauth]
+Mar  4 01:20:33 web01 sshd[30468]: Failed password for root from 203.0.113.45 port 47846 ssh2
+Mar  4 01:20:36 web01 sshd[30468]: Failed password for root from 203.0.113.45 port 47846 ssh2
+Mar  4 01:20:39 web01 sshd[30468]: Failed password for root from 203.0.113.45 port 47846 ssh2
+Mar  4 01:20:42 web01 sshd[30468]: Failed password for root from 203.0.113.45 port 47846 ssh2
+Mar  4 01:20:44 web01 sshd[30468]: Failed password for root from 203.0.113.45 port 47846 ssh2
+Mar  4 01:20:45 web01 sshd[30468]: Failed password for root from 203.0.113.45 port 47846 ssh2
+Mar  4 01:20:48 web01 sshd[30468]: Connection closed by authenticating user root 203.0.113.45 port 47846 [preauth]
+Mar  4 01:20:55 web01 sshd[63977]: Failed password for admin from 203.0.113.45 port 60961 ssh2
+Mar  4 01:20:57 web01 sshd[63977]: Failed password for admin from 203.0.113.45 port 60961 ssh2
+Mar  4 01:20:59 web01 sshd[63977]: Failed password for admin from 203.0.113.45 port 60961 ssh2
+Mar  4 01:21:02 web01 sshd[63977]: Failed password for admin from 203.0.113.45 port 60961 ssh2
+Mar  4 01:21:03 web01 sshd[63977]: Failed password for admin from 203.0.113.45 port 60961 ssh2
+Mar  4 01:21:05 web01 sshd[63977]: Failed password for admin from 203.0.113.45 port 60961 ssh2
+Mar  4 01:21:07 web01 sshd[63977]: Connection closed by authenticating user admin 203.0.113.45 port 60961 [preauth]
+Mar  4 01:21:11 web01 sshd[63680]: Failed password for root from 203.0.113.45 port 45874 ssh2
+Mar  4 01:21:13 web01 sshd[63680]: Failed password for root from 203.0.113.45 port 45874 ssh2
+Mar  4 01:21:15 web01 sshd[63680]: Failed password for root from 203.0.113.45 port 45874 ssh2
+Mar  4 01:21:16 web01 sshd[63680]: Connection closed by authenticating user root 203.0.113.45 port 45874 [preauth]
+Mar  4 01:21:21 web01 sshd[16865]: Invalid user user from 203.0.113.45 port 54097
+Mar  4 01:21:21 web01 sshd[16865]: Failed password for invalid user user from 203.0.113.45 port 54097 ssh2
+Mar  4 01:21:23 web01 sshd[16865]: Failed password for invalid user user from 203.0.113.45 port 54097 ssh2
+Mar  4 01:21:25 web01 sshd[16865]: Failed password for invalid user user from 203.0.113.45 port 54097 ssh2
+Mar  4 01:21:28 web01 sshd[16865]: Connection closed by invalid user user 203.0.113.45 port 54097 [preauth]
+Mar  4 01:21:37 web01 sshd[5359]: Failed password for root from 203.0.113.45 port 59532 ssh2
+Mar  4 01:21:39 web01 sshd[5359]: Failed password for root from 203.0.113.45 port 59532 ssh2
+Mar  4 01:21:40 web01 sshd[5359]: Failed password for root from 203.0.113.45 port 59532 ssh2
+Mar  4 01:21:42 web01 sshd[5359]: Failed password for root from 203.0.113.45 port 59532 ssh2
+Mar  4 01:21:43 web01 sshd[5359]: Failed password for root from 203.0.113.45 port 59532 ssh2
+Mar  4 01:21:45 web01 sshd[5359]: Failed password for root from 203.0.113.45 port 59532 ssh2
+Mar  4 01:21:46 web01 sshd[5359]: Connection closed by authenticating user root 203.0.113.45 port 59532 [preauth]
+Mar  4 01:21:49 web01 sshd[32435]: Invalid user test from 203.0.113.45 port 50670
+Mar  4 01:21:51 web01 sshd[32435]: Failed password for invalid user test from 203.0.113.45 port 50670 ssh2
+Mar  4 01:21:53 web01 sshd[32435]: Failed password for invalid user test from 203.0.113.45 port 50670 ssh2
+Mar  4 01:21:56 web01 sshd[32435]: Failed password for invalid user test from 203.0.113.45 port 50670 ssh2
+Mar  4 01:21:58 web01 sshd[32435]: Failed password for invalid user test from 203.0.113.45 port 50670 ssh2
+Mar  4 01:22:00 web01 sshd[32435]: Failed password for invalid user test from 203.0.113.45 port 50670 ssh2
+Mar  4 01:22:03 web01 sshd[32435]: Failed password for invalid user test from 203.0.113.45 port 50670 ssh2
+Mar  4 01:22:05 web01 sshd[32435]: Connection closed by invalid user test 203.0.113.45 port 50670 [preauth]
+Mar  4 01:22:11 web01 sshd[40199]: Failed password for root from 203.0.113.45 port 53573 ssh2
+Mar  4 01:22:13 web01 sshd[40199]: Failed password for root from 203.0.113.45 port 53573 ssh2
+Mar  4 01:22:16 web01 sshd[40199]: Failed password for root from 203.0.113.45 port 53573 ssh2
+Mar  4 01:22:18 web01 sshd[40199]: Failed password for root from 203.0.113.45 port 53573 ssh2
+Mar  4 01:22:20 web01 sshd[40199]: Connection closed by authenticating user root 203.0.113.45 port 53573 [preauth]
+Mar  4 01:22:26 web01 sshd[43741]: Failed password for admin from 203.0.113.45 port 58091 ssh2
+Mar  4 01:22:27 web01 sshd[43741]: Failed password for admin from 203.0.113.45 port 58091 ssh2
+Mar  4 01:22:29 web01 sshd[43741]: Failed password for admin from 203.0.113.45 port 58091 ssh2
+Mar  4 01:22:31 web01 sshd[43741]: Connection closed by authenticating user admin 203.0.113.45 port 58091 [preauth]
+Mar  4 01:22:37 web01 sshd[41678]: Failed password for root from 203.0.113.45 port 57728 ssh2
+Mar  4 01:22:40 web01 sshd[41678]: Failed password for root from 203.0.113.45 port 57728 ssh2
+Mar  4 01:22:42 web01 sshd[41678]: Failed password for root from 203.0.113.45 port 57728 ssh2
+Mar  4 01:22:43 web01 sshd[41678]: Failed password for root from 203.0.113.45 port 57728 ssh2
+Mar  4 01:22:45 web01 sshd[41678]: Failed password for root from 203.0.113.45 port 57728 ssh2
+Mar  4 01:22:48 web01 sshd[41678]: Connection closed by authenticating user root 203.0.113.45 port 57728 [preauth]
+Mar  4 01:22:54 web01 sshd[9521]: Failed password for root from 203.0.113.45 port 54961 ssh2
+Mar  4 01:22:55 web01 sshd[9521]: Failed password for root from 203.0.113.45 port 54961 ssh2
+Mar  4 01:22:57 web01 sshd[9521]: Failed password for root from 203.0.113.45 port 54961 ssh2
+Mar  4 01:22:59 web01 sshd[9521]: Failed password for root from 203.0.113.45 port 54961 ssh2
+Mar  4 01:23:02 web01 sshd[9521]: Failed password for root from 203.0.113.45 port 54961 ssh2
+Mar  4 01:23:05 web01 sshd[9521]: Failed password for root from 203.0.113.45 port 54961 ssh2
+Mar  4 01:23:07 web01 sshd[9521]: Connection closed by authenticating user root 203.0.113.45 port 54961 [preauth]
+Mar  4 01:23:16 web01 sshd[19801]: Failed password for root from 203.0.113.45 port 45998 ssh2
+Mar  4 01:23:18 web01 sshd[19801]: Failed password for root from 203.0.113.45 port 45998 ssh2
+Mar  4 01:23:19 web01 sshd[19801]: Failed password for root from 203.0.113.45 port 45998 ssh2
+Mar  4 01:23:21 web01 sshd[19801]: Failed password for root from 203.0.113.45 port 45998 ssh2
+Mar  4 01:23:24 web01 sshd[19801]: Failed password for root from 203.0.113.45 port 45998 ssh2
+Mar  4 01:23:27 web01 sshd[19801]: Connection closed by authenticating user root 203.0.113.45 port 45998 [preauth]
+Mar  4 01:23:34 web01 sshd[39072]: Failed password for admin from 203.0.113.45 port 54807 ssh2
+Mar  4 01:23:35 web01 sshd[39072]: Failed password for admin from 203.0.113.45 port 54807 ssh2
+Mar  4 01:23:37 web01 sshd[39072]: Failed password for admin from 203.0.113.45 port 54807 ssh2
+Mar  4 01:23:38 web01 sshd[39072]: Failed password for admin from 203.0.113.45 port 54807 ssh2
+Mar  4 01:23:39 web01 sshd[39072]: Failed password for admin from 203.0.113.45 port 54807 ssh2
+Mar  4 01:23:40 web01 sshd[39072]: Failed password for admin from 203.0.113.45 port 54807 ssh2
+
+Mar  4 01:23:42 web01 sshd[39072]: Connection closed by authenticating user admin 203.0.113.45 port 54807 [preauth]
+Mar  4 01:23:48 web01 sshd[16842]: Failed password for root from 203.0.113.45 port 38510 ssh2
+Mar  4 01:23:51 web01 sshd[16842]: Failed password for root from 203.0.113.45 port 38510 ssh2
+Mar  4 01:23:54 web01 sshd[16842]: Failed password for root from 203.0.113.45 port 38510 ssh2
+Mar  4 01:23:55 web01 sshd[16842]: Connection closed by authenticating user root 203.0.113.45 port 38510 [preauth]
+Mar  4 01:24:03 web01 sshd[17264]: Failed password for admin from 203.0.113.45 port 45619 ssh2
+Mar  4 01:24:06 web01 sshd[17264]: Failed password for admin from 203.0.113.45 port 45619 ssh2
+Mar  4 01:24:09 web01 sshd[17264]: Failed password for admin from 203.0.113.45 port 45619 ssh2
+Mar  4 01:24:10 web01 sshd[17264]: Failed password for admin from 203.0.113.45 port 45619 ssh2
+Mar  4 01:24:11 web01 sshd[17264]: Failed password for admin from 203.0.113.45 port 45619 ssh2
+Mar  4 01:24:12 web01 sshd[17264]: Connection closed by authenticating user admin 203.0.113.45 port 45619 [preauth]
+Mar  4 01:24:19 web01 sshd[17750]: Failed password for root from 203.0.113.45 port 58962 ssh2
+Mar  4 01:24:22 web01 sshd[17750]: Failed password for root from 203.0.113.45 port 58962 ssh2
+Mar  4 01:24:25 web01 sshd[17750]: Failed password for root from 203.0.113.45 port 58962 ssh2
+Mar  4 01:24:26 web01 sshd[17750]: Failed password for root from 203.0.113.45 port 58962 ssh2
+Mar  4 01:24:28 web01 sshd[17750]: Connection closed by authenticating user root 203.0.113.45 port 58962 [preauth]
+Mar  4 01:24:36 web01 sshd[2824]: Invalid user user from 203.0.113.45 port 35795
+Mar  4 01:24:36 web01 sshd[2824]: Failed password for invalid user user from 203.0.113.45 port 35795 ssh2
+Mar  4 01:24:39 web01 sshd[2824]: Failed password for invalid user user from 203.0.113.45 port 35795 ssh2
+Mar  4 01:24:41 web01 sshd[2824]: Failed password for invalid user user from 203.0.113.45 port 35795 ssh2
+Mar  4 01:24:43 web01 sshd[2824]: Connection closed by invalid user user 203.0.113.45 port 35795 [preauth]
+Mar  4 01:24:54 web01 sshd[23745]: Invalid user user from 203.0.113.45 port 52181
+Mar  4 01:24:54 web01 sshd[23745]: Failed password for invalid user user from 203.0.113.45 port 52181 ssh2
+Mar  4 01:24:57 web01 sshd[23745]: Failed password for invalid user user from 203.0.113.45 port 52181 ssh2
+Mar  4 01:25:00 web01 sshd[23745]: Failed password for invalid user user from 203.0.113.45 port 52181 ssh2
+Mar  4 01:25:01 web01 sshd[23745]: Failed password for invalid user user from 203.0.113.45 port 52181 ssh2
+Mar  4 01:25:02 web01 sshd[23745]: Failed password for invalid user user from 203.0.113.45 port 52181 ssh2
+Mar  4 01:25:05 web01 sshd[23745]: Connection closed by invalid user user 203.0.113.45 port 52181 [preauth]
+Mar  4 01:25:15 web01 sshd[55770]: Invalid user user from 203.0.113.45 port 40010
+Mar  4 01:25:15 web01 sshd[55770]: Failed password for invalid user user from 203.0.113.45 port 40010 ssh2
+Mar  4 01:25:17 web01 sshd[55770]: Failed password for invalid user user from 203.0.113.45 port 40010 ssh2
+Mar  4 01:25:20 web01 sshd[55770]: Failed password for invalid user user from 203.0.113.45 port 40010 ssh2
+Mar  4 01:25:23 web01 sshd[55770]: Failed password for invalid user user from 203.0.113.45 port 40010 ssh2
+Mar  4 01:25:24 web01 sshd[55770]: Failed password for invalid user user from 203.0.113.45 port 40010 ssh2
+Mar  4 01:25:27 web01 sshd[55770]: Connection closed by invalid user user 203.0.113.45 port 40010 [preauth]
+Mar  4 01:25:30 web01 sshd[33050]: Invalid user user from 203.0.113.45 port 50771
+Mar  4 01:25:31 web01 sshd[33050]: Failed password for invalid user user from 203.0.113.45 port 50771 ssh2
+Mar  4 01:25:33 web01 sshd[33050]: Failed password for invalid user user from 203.0.113.45 port 50771 ssh2
+Mar  4 01:25:36 web01 sshd[33050]: Failed password for invalid user user from 203.0.113.45 port 50771 ssh2
+Mar  4 01:25:38 web01 sshd[33050]: Failed password for invalid user user from 203.0.113.45 port 50771 ssh2
+Mar  4 01:25:39 web01 sshd[33050]: Connection closed by invalid user user 203.0.113.45 port 50771 [preauth]
+Mar  4 01:25:44 web01 sshd[59500]: Failed password for root from 203.0.113.45 port 35460 ssh2
+Mar  4 01:25:46 web01 sshd[59500]: Failed password for root from 203.0.113.45 port 35460 ssh2
+Mar  4 01:25:49 web01 sshd[59500]: Failed password for root from 203.0.113.45 port 35460 ssh2
+Mar  4 01:25:51 web01 sshd[59500]: Failed password for root from 203.0.113.45 port 35460 ssh2
+Mar  4 01:25:54 web01 sshd[59500]: Failed password for root from 203.0.113.45 port 35460 ssh2
+Mar  4 01:25:56 web01 sshd[59500]: Connection closed by authenticating user root 203.0.113.45 port 35460 [preauth]
+Mar  4 01:26:07 web01 sshd[31638]: Failed password for root from 203.0.113.45 port 45167 ssh2
+Mar  4 01:26:08 web01 sshd[31638]: Failed password for root from 203.0.113.45 port 45167 ssh2
+Mar  4 01:26:09 web01 sshd[31638]: Failed password for root from 203.0.113.45 port 45167 ssh2
+Mar  4 01:26:11 web01 sshd[31638]: Failed password for root from 203.0.113.45 port 45167 ssh2
+Mar  4 01:26:13 web01 sshd[31638]: Failed password for root from 203.0.113.45 port 45167 ssh2
+Mar  4 01:26:14 web01 sshd[31638]: Connection closed by authenticating user root 203.0.113.45 port 45167 [preauth]
+Mar  4 01:26:22 web01 sshd[57929]: Failed password for root from 203.0.113.45 port 33727 ssh2
+Mar  4 01:26:25 web01 sshd[57929]: Failed password for root from 203.0.113.45 port 33727 ssh2
+Mar  4 01:26:28 web01 sshd[57929]: Failed password for root from 203.0.113.45 port 33727 ssh2
+Mar  4 01:26:29 web01 sshd[57929]: Failed password for root from 203.0.113.45 port 33727 ssh2
+Mar  4 01:26:30 web01 sshd[57929]: Failed password for root from 203.0.113.45 port 33727 ssh2
+Mar  4 01:26:33 web01 sshd[57929]: Connection closed by authenticating user root 203.0.113.45 port 33727 [preauth]
+Mar  4 01:26:41 web01 sshd[51994]: Failed password for root from 203.0.113.45 port 36830 ssh2
+Mar  4 01:26:42 web01 sshd[51994]: Failed password for root from 203.0.113.45 port 36830 ssh2
+Mar  4 01:26:44 web01 sshd[51994]: Failed password for root from 203.0.113.45 port 36830 ssh2
+Mar  4 01:26:46 web01 sshd[51994]: Failed password for root from 203.0.113.45 port 36830 ssh2
+Mar  4 01:26:49 web01 sshd[51994]: Failed password for root from 203.0.113.45 port 36830 ssh2
+Mar  4 01:26:52 web01 sshd[51994]: Connection closed by authenticating user root 203.0.113.45 port 36830 [preauth]
+Mar  4 01:27:01 web01 sshd[62885]: Failed password for root from 203.0.113.45 port 53639 ssh2
+Mar  4 01:27:02 web01 sshd[62885]: Failed password for root from 203.0.113.45 port 53639 ssh2
+Mar  4 01:27:05 web01 sshd[62885]: Failed password for root from 203.0.113.45 port 53639 ssh2
+Mar  4 01:27:08 web01 sshd[62885]: Failed password for root from 203.0.113.45 port 53639 ssh2
+Mar  4 01:27:11 web01 sshd[62885]: Connection closed by authenticating user root 203.0.113.45 port 53639 [preauth]
+Mar  4 01:27:17 web01 sshd[18923]: Failed password for root from 203.0.113.45 port 39202 ssh2
+Mar  4 01:27:19 web01 sshd[18923]: Failed password for root from 203.0.113.45 port 39202 ssh2
+Mar  4 01:27:20 web01 sshd[18923]: Failed password for root from 203.0.113.45 port 39202 ssh2
+Mar  4 01:27:21 web01 sshd[18923]: Connection closed by authenticating user root 203.0.113.45 port 39202 [preauth]
+Mar  4 01:30:40 files01 sshd[50071]: Accepted publickey for backup_svc from 10.20.0.40 port 52856 ssh2
+Mar  4 01:45:29 web01 sshd[55340]: Accepted publickey for backup_svc from 10.20.0.40 port 56606 ssh2
+Mar  4 02:36:13 web01 sshd[17460]: Failed password for root from 192.0.2.15 port 58000 ssh2
+Mar  4 02:36:15 web01 sshd[17460]: Failed password for root from 192.0.2.15 port 58000 ssh2
+Mar  4 02:36:17 web01 sshd[17460]: Failed password for root from 192.0.2.15 port 58000 ssh2
+Mar  4 02:36:21 web01 sshd[17460]: Connection closed by authenticating user root 192.0.2.15 port 58000 [preauth]
+Mar  4 03:00:29 web01 sshd[8922]: Connection closed by 10.20.0.25 port 36513 [preauth]
+Mar  4 03:00:29 vpn01 sshd[31191]: Connection closed by 10.20.0.25 port 36603 [preauth]
+Mar  4 05:42:21 web01 sshd[43319]: Invalid user support from 192.0.2.137 port 37578
+Mar  4 05:42:22 web01 sshd[43319]: Failed password for invalid user support from 192.0.2.137 port 37578 ssh2
+Mar  4 05:42:27 web01 sshd[43319]: Connection closed by invalid user support 192.0.2.137 port 37578 [preauth]
+Mar  4 06:00:09 web01 sshd[30980]: Connection closed by 10.20.0.25 port 50236 [preauth]
+Mar  4 06:00:35 vpn01 sshd[49148]: Connection closed by 10.20.0.25 port 56431 [preauth]
+Mar  4 08:49:23 vpn01 sshd[8455]: Failed password for root from 192.0.2.253 port 50697 ssh2
+Mar  4 08:49:25 vpn01 sshd[8455]: Failed password for root from 192.0.2.253 port 50697 ssh2
+Mar  4 08:49:30 vpn01 sshd[8455]: Connection closed by authenticating user root 192.0.2.253 port 50697 [preauth]
+Mar  4 09:00:01 vpn01 sshd[28168]: Connection closed by 10.20.0.25 port 60642 [preauth]
+Mar  4 09:00:15 web01 sshd[23769]: Connection closed by 10.20.0.25 port 53821 [preauth]
+Mar  4 09:18:37 web01 sshd[10932]: Invalid user git from 203.0.113.211 port 35709
+Mar  4 09:18:37 web01 sshd[10932]: Failed password for invalid user git from 203.0.113.211 port 35709 ssh2
+Mar  4 09:18:41 web01 sshd[10932]: Failed password for invalid user git from 203.0.113.211 port 35709 ssh2
+Mar  4 09:18:45 web01 sshd[10932]: Failed password for invalid user 
+Mar  4 09:18:48 web01 sshd[10932]: Connection closed by invalid user git 203.0.113.211 port 35709 [preauth]
+Mar  4 09:32:10 web01 sshd[32798]: Failed password for root from 192.0.2.200 port 51225 ssh2
+Mar  4 09:32:15 web01 sshd[32798]: Connection closed by authenticating user root 192.0.2.200 port 51225 [preauth]
+Mar  4 09:38:29 web01 sshd[13301]: Invalid user demo from 192.0.2.49 port 34888
+Mar  4 09:38:30 web01 sshd[13301]: Failed password for invalid user demo from 192.0.2.49 port 34888 ssh2
+Mar  4 09:38:34 web01 sshd[13301]: Connection closed by invalid user demo 192.0.2.49 port 34888 [preauth]
+Mar  4 10:07:22 files01 sshd[54404]: Accepted password for dkowalski from 10.20.0.120 port 58429 ssh2
+Mar  4 10:44:21 web01 sshd[7321]: Failed password for root from 192.0.2.137 port 36168 ssh2
+Mar  4 10:44:23 web01 sshd[7321]: Connection closed by authenticating user root 192.0.2.137 port 36168 [preauth]
+Mar  4 11:23:17 web01 sshd[7406]: Failed password for root from 192.0.2.200 port 33911 ssh2
+Mar  4 11:23:20 web01 sshd[7406]: Connection closed by authenticating user root 192.0.2.200 port 33911 [preauth]
+Mar  4 12:00:18 vpn01 sshd[16247]: Connection closed by 10.20.0.25 port 40140 [preauth]
+Mar  4 12:00:27 web01 sshd[30123]: Connection closed by 10.20.0.25 port 35672 [preauth]
+Mar  4 12:51:16 web01 sshd[54865]: Accepted password for dkowalski from 10.20.0.120 port 54382 ssh2
+Mar  4 15:00:14 web01 sshd[20025]: Connection closed by 10.20.0.25 port 55006 [preauth]
+Mar  4 15:00:35 vpn01 sshd[20493]: Connection closed by 10.20.0.25 port 51583 [preauth]
+Mar  4 16:02:40 web01 sshd[43989]: Invalid user deploy from 192.0.2.137 port 33618
+Mar  4 16:02:41 web01 sshd[43989]: Failed password for invalid user deploy from 192.0.2.137 port 33618 ssh2
+Mar  4 16:02:43 web01 sshd[43989]: Connection closed by invalid user deploy 192.0.2.137 port 33618 [preauth]
+Mar  4 16:27:41 web01 sshd[62063]: Invalid user ftp from 192.0.2.15 port 59994
+Mar  4 16:27:42 web01 sshd[62063]: Failed password for invalid user ftp from 192.0.2.15 port 59994 ssh2
+Mar  4 16:27:45 web01 sshd[62063]: Connection closed by invalid user ftp 192.0.2.15 port 59994 [preauth]
+Mar  4 16:45:07 vpn01 sshd[17256]: Invalid user sysadmin from 203.0.113.210 port 57712
+Mar  4 16:45:08 vpn01 sshd[17256]: Failed password for invalid user sysadmin from 203.0.113.210 port 57712 ssh2
+Mar  4 16:45:12 vpn01 sshd[17256]: Connection closed by invalid user sysadmin 203.0.113.210 port 57712 [preauth]
+Mar  4 17:24:13 vpn01 sshd[23917]: Invalid user training from 203.0.113.232 port 39837
+Mar  4 17:24:14 vpn01 sshd[23917]: Failed password for invalid user training from 203.0.113.232 port 39837 ssh2
+Mar  4 17:24:17 vpn01 sshd[23917]: Connection closed by invalid user training 203.0.113.232 port 39837 [preauth]
+Mar  4 18:00:06 vpn01 sshd[16168]: Connection closed by 10.20.0.25 port 50396 [preauth]
+Mar  4 18:00:36 web01 sshd[56172]: Connection closed by 10.20.0.25 port 39383 [preauth]
+Mar  4 18:09:11 web01 sshd[2989]: Invalid user pi from 192.0.2.15 port 54348
+Mar  4 18:09:12 web01 sshd[2989]: Failed password for invalid user pi from 192.0.2.15 port 54348 ssh2
+Mar  4 18:09:14 web01 sshd[2989]: Connection closed by invalid user pi 192.0.2.15 port 54348 [preauth]
+Mar  4 19:08:56 vpn01 sshd[54075]: Accepted password for tbanks from 198.51.100.68 port 48134 ssh2
+Mar  4 20:08:04 web01 sshd[38493]: Invalid user web from 192.0.2.112 port 55468
+Mar  4 20:08:06 web01 sshd[38493]: Failed password for invalid user web from 192.0.2.112 port 55468 ssh2
+Mar  4 20:08:10 web01 sshd[38493]: Connection closed by invalid user web 192.0.2.112 port 55468 [preauth]
+Mar  4 20:12:59 vpn01 sshd[32779]: Invalid user support from 192.0.2.191 port 45496
+Mar  4 20:13:01 vpn01 sshd[32779]: Failed password for invalid user support from 192.0.2.191 port 45496 ssh2
+Mar  4 20:13:04 vpn01 sshd[32779]: Failed password for invalid user support from 192.0.2.191 port 45496 ssh2
+Mar  4 20:13:06 vpn01 sshd[32779]: Connection closed by invalid user support 192.0.2.191 port 45496 [preauth]
+Mar  4 20:43:44 vpn01 sshd[44836]: Accepted password for emarsh from 198.51.100.61 port 35264 ssh2
+Mar  4 21:00:03 vpn01 sshd[50938]: Connection closed by 10.20.0.25 port 39955 [preauth]
+Mar  4 21:00:11 web01 sshd[59050]: Connection closed by 10.20.0.25 port 34676 [preauth]
+Mar  4 21:51:41 web01 sshd[63993]: Invalid user ftp from 192.0.2.151 port 60708
+Mar  4 21:51:43 web01 sshd[63993]: Failed password for invalid user ftp from 192.0.2.151 port 60708 ssh2
+Mar  4 21:51:46 web01 sshd[63993]: Failed password for invalid user ftp from 192.0.2.151 port 60708 ssh2
+Mar  4 21:51:49 web01 sshd[63993]: Connection closed by invalid user ftp 192.0.2.151 port 60708 [preauth]
+Mar  4 21:56:17 web01 sshd[8391]: Failed password for root from 198.51.100.134 port 34864 ssh2
+Mar  4 21:56:20 web01 sshd[8391]: Failed password for root from 198.51.100.134 port 34864 ssh2
+Mar  4 21:56:24 web01 sshd[8391]: Connection closed by authenticating user root 198.51.100.134 port 34864 [preauth]
+Mar  5 00:00:37 vpn01 sshd[28306]: Connection closed by 10.20.0.25 port 55723 [preauth]
+Mar  5 00:00:38 web01 sshd[62451]: Connection closed by 10.20.0.25 port 53080 [preauth]
+Mar  5 01:30:14 files01 sshd[15171]: Accepted publickey for backup_svc from 10.20.0.40 port 56869 ssh2
+Mar  5 01:41:47 web01 sshd[29417]: Invalid user user from 198.51.100.201 port 46525
+Mar  5 01:41:47 web01 sshd[29417]: Failed password for invalid user user from 198.51.100.201 port 46525 ssh2
+Mar  5 01:41:49 web01 sshd[29417]: Connection closed by invalid user user 198.51.100.201 port 46525 [preauth]
+Mar  5 01:45:00 web01 sshd[43873]: Accepted publickey for backup_svc from 10.20.0.40 port 34381 ssh2
+Mar  5 02:50:32 web01 sshd[47202]: Connection closed by 203.0.113.121 port 40539 [preauth]
+Mar  5 03:00:05 web01 sshd[48662]: Connection closed by 10.20.0.25 port 47520 [preauth]
+Mar  5 03:00:17 vpn01 sshd[63631]: Connection closed by 10.20.0.25 port 56105 [preauth]
+Mar  5 03:16:47 vpn01 sshd[34360]: Invalid user service from 203.0.113.86 port 33335
+Mar  5 03:16:48 vpn01 sshd[34360]: Failed password for invalid user service from 203.0.113.86 port 33335 ssh2
+Mar  5 03:16:53 vpn01 sshd[34360]: Failed password for invalid user service from 203.0.113.86 port 33335 ssh2
+Mar  5 03:16:57 vpn01 sshd[34360]: Failed password for invalid user service from 203.0.113.86 port 33335 ssh2
+Mar  5 03:17:00 vpn01 sshd[34360]: Connection closed by invalid user service 203.0.113.86 port 33335 [preauth]
+Mar  5 03:32:26 vpn01 sshd[42778]: Failed password for root from 198.51.100.69 port 40361 ssh2
+Mar  5 03:32:29 vpn01 sshd[42778]: Failed password for root from 198.51.100.69 port 40361 ssh2
+Mar  5 03:32:32 vpn01 sshd[42778]: Connection closed by authenticating user root 198.51.100.69 port 40361 [preauth]
+Mar  5 04:25:05 web01 sshd[32934]: Failed password for root from 198.51.100.37 port 59169 ssh2
+Mar  5 04:25:09 web01 sshd[32934]: Failed password for root from 198.51.100.37 port 59169 ssh2
+Mar  5 04:25:12 web01 sshd[32934]: Connection closed by authenticating user root 198.51.100.37 port 59169 [preauth]
+Mar  5 05:47:18 web01 sshd[44680]: Invalid user git from 198.51.100.201 port 40261
+Mar  5 05:47:19 web01 sshd[44680]: Failed password for invalid user git from 198.51.100.201 port 40261 ssh2
+Mar  5 05:47:21 web01 sshd[44680]: Connection closed by invalid user git 198.51.100.201 port 40261 [preauth]
+Mar  5 05:55:20 vpn01 sshd[19595]: Invalid user ftpuser from 192.0.2.253 port 54462
+Mar  5 05:55:22 vpn01 sshd[19595]: Failed password for invalid user ftpuser from 192.0.2.253 port 54462 ssh2
+Mar  5 05:55:25 vpn01 sshd[19595]: Connection closed by invalid user ftpuser 192.0.2.253 port 54462 [preauth]
+Mar  5 06:00:03 vpn01 sshd[52196]: Connection closed by 10.20.0.25 port 37100 [preauth]
+Mar  5 06:00:08 web01 sshd[19136]: Connection closed by 10.20.0.25 port 45973 [preauth]
+Mar  5 06:25:40 web01 systemd[1]: Starting Daily cleanup of temporary directories...
+Mar  5 07:51:03 vpn01 sshd[50719]: Failed password for root from 192.0.2.253 port 47241 ssh2
+Mar  5 07:51:06 vpn01 sshd[50719]: Failed password for root from 192.0.2.253 port 47241 ssh2
+Mar  5 07:51:08 vpn01 sshd[50719]: Failed password for root from 192.0.2.253 port 47241 ssh2
+Mar  5 07:51:10 vpn01 sshd[50719]: Connection closed by authenticating user root 192.0.2.253 port 47241 [preauth]
+Mar  5 07:58:54 vpn01 sshd[55262]: Invalid user backup from 203.0.113.86 port 54345
+Mar  5 07:58:55 vpn01 sshd[55262]: Failed password for invalid user backup from 203.0.113.86 port 54345 ssh2
+Mar  5 07:58:58 vpn01 sshd[55262]: Connection closed by invalid user backup 203.0.113.86 port 54345 [preauth]
+Mar  5 08:02:19 web01 sshd[4885]: Connection closed by 198.51.100.233 port 45328 [preauth]
+Mar  5 09:00:03 web01 sshd[31057]: Connection closed by 10.20.0.25 port 53296 [preauth]
+Mar  5 09:00:15 vpn01 sshd[8320]: Connection closed by 10.20.0.25 port 37278 [preauth]
+Mar  5 09:37:49 web01 sshd[26731]: Invalid user backup from 198.51.100.228 port 52485
+Mar  5 09:37:49 web01 sshd[26731]: Failed password for invalid user backup from 198.51.100.228 port 52485 ssh2
+Mar  5 09:37:53 web01 sshd[26731]: Failed password for invalid user backup from 198.51.100.228 port 52485 ssh2
+Mar  5 09:37:56 web01 sshd[26731]: Connection closed by invalid user backup 198.51.100.228 port 52485 [preauth]
+Mar  5 10:05:20 web01 sshd[5507]: Accepted password for dkowalski from 10.20.0.120 port 34538 ssh2
+Mar  5 11:55:01 vpn01 sshd[24880]: Failed password for admin from 203.0.113.109 port 34697 ssh2
+Mar  5 11:55:06 vpn01 sshd[24880]: Failed password for admin from 203.0.113.109 port 34697 ssh2
+Mar  5 11:55:08 vpn01 sshd[24880]: Connection closed by authenticating user admin 203.0.113.109 port 34697 [preauth]
+Mar  5 12:00:05 web01 sshd[22846]: Connection closed by 10.20.0.25 port 33205 [preauth]
+Mar  5 12:00:26 vpn01 sshd[16593]: Connection closed by 10.20.0.25 port 48478 [preauth]
+Mar  5 12:05:20 web01 sshd[19288]: Failed password for admin from 198.51.100.233 port 56578 ssh2
+Mar  5 12:05:24 web01 sshd[19288]: Failed password for admin from 198.51.100.233 port 56578 ssh2
+Mar  5 12:05:28 web01 sshd[19288]: Connection closed by authenticating user admin 198.51.100.233 port 56578 [preauth]
+Mar  5 12:12:07 web01 sshd[42247]: Failed password for admin from 198.51.100.244 port 55121 ssh2
+Mar  5 12:12:12 web01 sshd[42247]: Connection closed by authenticating user admin 198.51.100.244 port 55121 [preauth]
+Mar  5 12:26:35 vpn01 sshd[8151]: Invalid user guest from 203.0.113.109 port 52165
+Mar  5 12:26:37 vpn01 sshd[8151]: Failed password for invalid user guest from 203.0.113.109 port 52165 ssh2
+Mar  5 12:26:41 vpn01 sshd[8151]: Failed password for invalid user guest from 203.0.113.109 port 52165 ssh2
+Mar  5 12:26:46 vpn01 sshd[8151]: Failed password for invalid user guest from 203.0.113.109 port 52165 ssh2
+Mar  5 12:26:51 vpn01 sshd[8151]: Connection closed by invalid user guest 203.0.113.109 port 52165 [preauth]
+Mar  5 14:22:03 web01 sshd[35104]: Invalid user www from 198.51.100.201 port 46741
+Mar  5 14:22:05 web01 sshd[35104]: Failed password for invalid user www from 198.51.100.201 port 46741 ssh2
+Mar  5 14:22:07 web01 sshd[35104]: Failed password for invalid user www from 198.51.100.201 port 46741 ssh2
+Mar  5 14:22:10 web01 sshd[35104]: Connection closed by invalid user www 198.51.100.201 port 46741 [preauth]
+Mar  5 15:00:13 web01 sshd[50974]: Connection closed by 10.20.0.25 port 56118 [preauth]
+Mar  5 15:00:13 vpn01 sshd[9050]: Connection closed by 10.20.0.25 port 45813 [preauth]
+Mar  5 15:17:33 backup01 sshd[29610]: Accepted password for mlee from 10.20.0.121 port 55420 ssh2
+Mar  5 15:26:41 web01 sshd[33956]: Failed password for root from 192.0.2.200 port 33775 ssh2
+Mar  5 15:26:46 web01 sshd[33956]: Connection closed by authenticating user root 192.0.2.200 port 33775 [preauth]
+Mar  5 16:00:40 web01 sshd[48417]: Accepted password for dkowalski from 10.20.0.120 port 53531 ssh2
+Mar  5 16:00:49 vpn01 sshd[48307]: Invalid user guest from 198.51.100.69 port 40520
+Mar  5 16:00:49 vpn01 sshd[48307]: Failed password for invalid user guest from 198.51.100.69 port 40520 ssh2
+Mar  5 16:00:51 vpn01 sshd[48307]: Failed password for invalid user guest from 198.51.100.69 port 40520 ssh2
+Mar  5 16:00:54 vpn01 sshd[48307]: Failed password for invalid user guest from 198.51.100.69 port 40520 ssh2
+Mar  5 16:00:58 vpn01 sshd[48307]: Connection closed by invalid user guest 198.51.100.69 port 40520 [preauth]
+Mar  5 16:17:47 files01 sshd[44300]: Accepted password for dkowalski from 10.20.0.120 port 42588 ssh2
+Mar  5 16:28:48 web01 sshd[7229]: Connection closed by 203.0.113.102 port 44461 [preauth]
+Mar  5 16:32:58 vpn01 sshd[13404]: Connection closed by 203.0.113.86 port 57069 [preauth]
+Mar  5 18:00:12 vpn01 sshd[48035]: Connection closed by 10.20.0.25 port 37956 [preauth]
+Mar  5 18:00:29 web01 sshd[17775]: Connection closed by 10.20.0.25 port 50222 [preauth]
+Mar  5 18:23:08 vpn01 sshd[44812]: Invalid user backup from 192.0.2.253 port 36128
+Mar  5 18:23:10 vpn01 sshd[44812]: Failed password for invalid user backup from 192.0.2.253 port 36128 ssh2
+Mar  5 18:23:14 vpn01 sshd[44812]: Connection closed by invalid user backup 192.0.2.253 port 36128 [preauth]
+Mar  5 18:57:33 vpn01 sshd[28105]: Invalid user git from 203.0.113.109 port 49848
+Mar  5 18:57:35 vpn01 sshd[28105]: Failed password for invalid user git from 203.0.113.109 port 49848 ssh2
+Mar  5 18:57:38 vpn01 sshd[28105]: Connection closed by invalid user git 203.0.113.109 port 49848 [preauth]
+Mar  5 19:12:00 web01 sshd[25259]: Failed password for root from 192.0.2.200 port 37050 ssh2
+Mar  5 19:12:04 web01 sshd[25259]: Connection closed by authenticating user root 192.0.2.200 port 37050 [preauth]
+Mar  5 19:13:01 web01 sshd[6408]: Connection closed by 198.51.100.37 port 59047 [preauth]
+Mar  5 21:00:07 web01 sshd[2452]: Connection closed by 10.20.0.25 port 58341 [preauth]
+Mar  5 21:00:24 vpn01 sshd[26008]: Connection closed by 10.20.0.25 port 46992 [preauth]
+Mar  5 21:35:15 web01 sshd[21198]: Connection closed by 198.51.100.37 port 50612 [preauth]
+Mar  5 21:58:22 vpn01 sshd[60229]: Invalid user user from 198.51.100.69 port 53124
+Mar  5 21:58:22 vpn01 sshd[60229]: Failed password for invalid user user from 198.51.100.69 port 53124 ssh2
+Mar  5 21:58:26 vpn01 sshd[60229]: Failed password for invalid user user from 198.51.100.69 port 53124 ssh2
+Mar  5 21:58:31 vpn01 sshd[60229]: Connection closed by invalid user user 198.51.100.69 port 53124 [preauth]
+Mar  5 22:01:59 vpn01 sshd[19010]: Failed password for kmori from 192.0.2.77 port 39100 ssh2
+Mar  5 22:02:02 vpn01 sshd[19010]: Connection closed by authenticating user kmori 192.0.2.77 port 39100 [preauth]
+Mar  5 22:03:04 web01 sshd[34296]: Invalid user web from 198.51.100.244 port 52736
+Mar  5 22:03:04 web01 sshd[34296]: Failed password for invalid user web from 198.51.100.244 port 52736 ssh2
+Mar  5 22:03:07 web01 sshd[34296]: Connection closed by invalid user web 198.51.100.244 port 52736 [preauth]
+Mar  5 22:03:40 vpn01 sshd[7149]: Failed password for jford from 192.0.2.77 port 57312 ssh2
+Mar  5 22:03:42 vpn01 sshd[7149]: Connection closed by authenticating user jford 192.0.2.77 port 57312 [preauth]
+Mar  5 22:05:27 vpn01 sshd[15352]: Invalid user drmarsh from 192.0.2.77 port 54005
+Mar  5 22:05:28 vpn01 sshd[15352]: Failed password for invalid user drmarsh from 192.0.2.77 port 54005 ssh2
+Mar  5 22:05:30 vpn01 sshd[15352]: Connection closed by invalid user drmarsh 192.0.2.77 port 54005 [preauth]
+Mar  5 22:07:15 vpn01 sshd[21637]: Failed password for dkowalski from 192.0.2.77 port 53966 ssh2
+Mar  5 22:07:18 vpn01 sshd[21637]: Connection closed by authenticating user dkowalski 192.0.2.77 port 53966 [preauth]
+Mar  5 22:07:49 vpn01 sshd[51075]: Failed password for tbanks from 192.0.2.77 port 59529 ssh2
+Mar  5 22:07:54 vpn01 sshd[51075]: Connection closed by authenticating user tbanks 192.0.2.77 port 59529 [preauth]
+Mar  5 22:09:02 vpn01 sshd[3220]: Failed password for acastillo from 192.0.2.77 port 34897 ssh2
+Mar  5 22:09:05 vpn01 sshd[3220]: Connection closed by authenticating user acastillo 192.0.2.77 port 34897 [preauth]
+Mar  5 22:10:18 vpn01 sshd[18994]: Failed password for lromero from 192.0.2.77 port 42288 ssh2
+Mar  5 22:10:20 vpn01 sshd[18994]: Connection closed by authenticating user lromero 192.0.2.77 port 42288 [preauth]
+Mar  5 22:11:03 vpn01 sshd[51566]: Invalid user reception from 192.0.2.77 port 35081
+Mar  5 22:11:03 vpn01 sshd[51566]: Failed password for invalid user reception from 192.0.2.77 port 35081 ssh2
+Mar  5 22:11:06 vpn01 sshd[51566]: Connection closed by invalid user reception 192.0.2.77 port 35081 [preauth]
+Mar  5 22:12:00 vpn01 sshd[50036]: Failed password for radebayo from 192.0.2.77 port 38903 ssh2
+Mar  5 22:12:02 vpn01 sshd[50036]: Connection closed by authenticating user radebayo 192.0.2.77 port 38903 [preauth]
+Mar  5 22:13:01 vpn01 sshd[37382]: Failed password for nhaddad from 192.0.2.77 port 45866 ssh2
+Mar  5 22:13:04 vpn01 sshd[37382]: Connection closed by authenticating user nhaddad 192.0.2.77 port 45866 [preauth]
+Mar  5 22:13:40 vpn01 sshd[37733]: Invalid user billing from 192.0.2.77 port 52971
+Mar  5 22:13:42 vpn01 sshd[37733]: Failed password for invalid user billing from 192.0.2.77 port 52971 ssh2
+Mar  5 22:13:45 vpn01 sshd[37733]: Connection closed by invalid user billing 192.0.2.77 port 52971 [preauth]
+Mar  5 22:15:19 vpn01 sshd[29569]: Failed password for jwhitfield from 192.0.2.77 port 52794 ssh2
+Mar  5 22:15:21 vpn01 sshd[29569]: Connection closed by authenticating user jwhitfield 192.0.2.77 port 52794 [preauth]
+Mar  5 22:17:05 vpn01 sshd[8911]: Failed password for vhale from 192.0.2.77 port 37707 ssh2
+Mar  5 22:17:10 vpn01 sshd[8911]: Connection closed by authenticating user vhale 192.0.2.77 port 37707 [preauth]
+Mar  5 22:17:38 vpn01 sshd[22031]: Failed password for pvenkat from 192.0.2.77 port 51715 ssh2
+Mar  5 22:17:43 vpn01 sshd[22031]: Connection closed by authenticating user pvenkat 192.0.2.77 port 51715 [preauth]
+Mar  5 22:18:39 vpn01 sshd[39423]: Failed password for mlee from 192.0.2.77 port 56529 ssh2
+Mar  5 22:18:44 vpn01 sshd[39423]: Connection closed by authenticating user mlee 192.0.2.77 port 56529 [preauth]
+Mar  5 22:19:56 vpn01 sshd[9245]: Invalid user manager from 192.0.2.77 port 56796
+Mar  5 22:19:56 vpn01 sshd[9245]: Failed password for invalid user manager from 192.0.2.77 port 56796 ssh2
+Mar  5 22:20:00 vpn01 sshd[9245]: Connection closed by invalid user manager 192.0.2.77 port 56796 [preauth]
+Mar  5 22:21:01 vpn01 sshd[25713]: Failed password for slindqvist from 192.0.2.77 port 54447 ssh2
+Mar  5 22:21:04 vpn01 sshd[25713]: Connection closed by authenticating user slindqvist 192.0.2.77 port 54447 [preauth]
+Mar  5 22:21:48 vpn01 sshd[2517]: Failed password for gnolan from 192.0.2.77 port 42052 ssh2
+Mar  5 22:21:52 vpn01 sshd[2517]: Connection closed by authenticating user gnolan 192.0.2.77 port 42052 [preauth]
+Mar  5 22:22:45 vpn01 sshd[54777]: Failed password for fdelgado from 192.0.2.77 port 43841 ssh2
+Mar  5 22:22:48 vpn01 sshd[54777]: Connection closed by authenticating user fdelgado 192.0.2.77 port 43841 [preauth]
+Mar  5 22:24:36 vpn01 sshd[9063]: Failed password for hbrooks from 192.0.2.77 port 56132 ssh2
+Mar  5 22:24:41 vpn01 sshd[9063]: Connection closed by authenticating user hbrooks 192.0.2.77 port 56132 [preauth]
+Mar  5 22:26:07 vpn01 sshd[53303]: Invalid user jsmith from 192.0.2.77 port 32980
+Mar  5 22:26:08 vpn01 sshd[53303]: Failed password for invalid user jsmith from 192.0.2.77 port 32980 ssh2
+Mar  5 22:26:10 vpn01 sshd[53303]: Connection closed by invalid user jsmith 192.0.2.77 port 32980 [preauth]
+Mar  5 22:27:35 vpn01 sshd[56843]: Failed password for frontdesk from 192.0.2.77 port 35054 ssh2
+Mar  5 22:27:37 vpn01 sshd[56843]: Connection closed by authenticating user frontdesk 192.0.2.77 port 35054 [preauth]
+Mar  5 22:28:15 vpn01 sshd[37911]: Failed password for creyes from 192.0.2.77 port 53050 ssh2
+Mar  5 22:28:20 vpn01 sshd[37911]: Connection closed by authenticating user creyes 192.0.2.77 port 53050 [preauth]
+Mar  5 22:29:33 vpn01 sshd[8757]: Failed password for abello from 192.0.2.77 port 35415 ssh2
+Mar  5 22:29:37 vpn01 sshd[8757]: Connection closed by authenticating user abello 192.0.2.77 port 35415 [preauth]
+Mar  5 22:30:26 vpn01 sshd[27552]: Invalid user office from 192.0.2.77 port 39365
+Mar  5 22:30:27 vpn01 sshd[27552]: Failed password for invalid user office from 192.0.2.77 port 39365 ssh2
+Mar  5 22:30:30 vpn01 sshd[27552]: Connection closed by invalid user office 192.0.2.77 port 39365 [preauth]
+Mar  6 00:00:01 vpn01 sshd[53220]: Connection closed by 10.20.0.25 port 57821 [preauth]
+Mar  6 00:00:19 web01 sshd[45365]: Connection closed by 10.20.0.25 port 33663 [preauth]
+Mar  6 00:06:55 web01 sshd[54818]: Invalid user web from 203.0.113.182 port 39786
+Mar  6 00:06:56 web01 sshd[54818]: Failed password for invalid user web from 203.0.113.182 port 39786 ssh2
+Mar  6 00:06:58 web01 sshd[54818]: Failed password for invalid user web from 203.0.113.182 port 39786 ssh2
+Mar  6 00:07:00 web01 sshd[54818]: Connection closed by invalid user web 203.0.113.182 port 39786 [preauth]
+Mar  6 00:18:14 web01 sshd[18823]: Failed password for root from 192.0.2.105 port 55274 ssh2
+Mar  6 00:18:18 web01 sshd[18823]: Failed password for root from 192.0.2.105 port 55274 ssh2
+Mar  6 00:18:21 web01 sshd[18823]: Connection closed by authenticating user root 192.0.2.105 port 55274 [preauth]
+Mar  6 00:38:17 web01 sshd[39230]: Invalid user deploy from 203.0.113.182 port 55799
+Mar  6 00:38:19 web01 sshd[39230]: Failed password for invalid user deploy from 203.0.113.182 port 55799 ssh2
+Mar  6 00:38:21 web01 sshd[39230]: Connection closed by invalid user deploy 203.0.113.182 port 55799 [preauth]
+Mar  6 01:30:05 files01 sshd[32195]: Accepted publickey for backup_svc from 10.20.0.40 port 56923 ssh2
+Mar  6 01:45:48 web01 sshd[58418]: Accepted publickey for backup_svc from 10.20.0.40 port 55412 ssh2
+Mar  6 01:47:58 web01 sshd[46344]: Failed password for root from 198.51.100.87 port 45788 ssh2
+Mar  6 01:48:02 web01 sshd[46344]: Failed password for root from 198.51.100.87 port 45788 ssh2
+Mar  6 01:48:07 web01 sshd[46344]: Failed password for root from 198.51.100.87 port 45788 ssh2
+Mar  6 01:48:11 web01 sshd[46344]: Connection closed by authenticating user root 198.51.100.87 port 45788 [preauth]
+Mar  6 03:00:22 vpn01 sshd[26450]: Connection closed by 10.20.0.25 port 48052 [preauth]
+Mar  6 03:00:40 web01 sshd[46086]: Connection closed by 10.20.0.25 port 36224 [preauth]
+Mar  6 03:46:31 web01 sshd[24751]: Failed password for root from 192.0.2.200 port 47730 ssh2
+Mar  6 03:46:36 web01 sshd[24751]: Connection closed by authenticating user root 192.0.2.200 port 47730 [preauth]
+Mar  6 03:50:46 web01 sshd[21928]: Invalid user dev from 203.0.113.208 port 49545
+Mar  6 03:50:46 web01 sshd[21928]: Failed password for invalid user dev from 203.0.113.208 port 49545 ssh2
+Mar  6 03:50:48 web01 sshd[21928]: Failed password for invalid user dev from 203.0.113.208 port 49545 ssh2
+Mar  6 03:50:51 web01 sshd[21928]: Connection closed by invalid user dev 203.0.113.208 port 49545 [preauth]
+Mar  6 04:39:50 web01 sshd[45209]: Connection closed by 203.0.113.8 port 35918 [preauth]
+Mar  6 06:00:18 vpn01 sshd[22234]: Connection closed by 10.20.0.25 port 52824 [preauth]
+Mar  6 06:00:25 web01 sshd[14542]: Connection closed by 10.20.0.25 port 39253 [preauth]
+Mar  6 06:35:05 vpn01 sshd[58470]: Invalid user demo from 198.51.100.211 port 54332
+Mar  6 06:35:06 vpn01 sshd[58470]: Failed password for invalid user demo from 198.51.100.211 port 54332 ssh2
+Mar  6 06:35:11 vpn01 sshd[58470]: Failed password for invalid user demo from 198.51.100.211 port 54332 ssh2
+Mar  6 06:35:14 vpn01 sshd[58470]: Failed password for invalid user demo from 198.51.100.211 port 54332 ssh2
+Mar  6 06:35:18 vpn01 sshd[58470]: Connection closed by invalid user demo 198.51.100.211 port 54332 [preauth]
+Mar  6 07:07:52 web01 sshd[25570]: Failed password for root from 192.0.2.105 port 41601 ssh2   
+Mar  6 07:07:57 web01 sshd[25570]: Connection closed by authenticating user root 192.0.2.105 port 41601 [preauth]
+Mar  6 09:00:13 web01 sshd[5198]: Connection closed by 10.20.0.25 port 58525 [preauth]
+Mar  6 09:00:18 vpn01 sshd[26869]: Connection closed by 10.20.0.25 port 53073 [preauth]
+Mar  6 09:45:01 backup01 sshd[10546]: Accepted password for dkowalski from 10.20.0.120 port 54111 ssh2
+Mar  6 09:50:33 backup01 sshd[24556]: Accepted password for dkowalski from 10.20.0.120 port 55865 ssh2
+Mar  6 10:45:54 vpn01 sshd[53029]: Invalid user office from 203.0.113.221 port 40859
+Mar  6 10:45:56 vpn01 sshd[53029]: Failed password for invalid user office from 203.0.113.221 port 40859 ssh2
+Mar  6 10:45:59 vpn01 sshd[53029]: Connection closed by invalid user office 203.0.113.221 port 40859 [preauth]
+Mar  6 10:54:59 web01 sshd[11472]: Invalid user temp from 203.0.113.208 port 56983
+Mar  6 10:54:59 web01 sshd[11472]: Failed password for invalid user temp from 203.0.113.208 port 56983 ssh2
+Mar  6 10:55:01 web01 sshd[11472]: Connection closed by invalid user temp 203.0.113.208 port 56983 [preauth]
+Mar  6 12:00:01 vpn01 sshd[6162]: Connection closed by 10.20.0.25 port 56749 [preauth]
+Mar  6 12:00:32 web01 sshd[3410]: Connection closed by 10.20.0.25 port 46891 [preauth]
+Mar  6 12:02:16 vpn01 sshd[11356]: Failed password for root from 198.51.100.211 port 59569 ssh2
+Mar  6 12:02:21 vpn01 sshd[11356]: Failed password for root from 198.51.100.211 port 59569 ssh2
+Mar  6 12:02:26 vpn01 sshd[11356]: Failed password for root from 198.51.100.211 port 59569 ssh2
+Mar  6 12:02:31 vpn01 sshd[11356]: Connection closed by authenticating user root 198.51.100.211 port 59569 [preauth]
+Mar  6 12:05:17 vpn01 sshd[5482]: Connection closed by 192.0.2.176 port 51740 [preauth]
+Mar  6 12:24:34 web01 sshd[14865]: Invalid user backup from 203.0.113.30 port 58258
+Mar  6 12:24:35 web01 sshd[14865]: Failed password for invalid user backup from 203.0.113.30 port 58258 ssh2
+Mar  6 12:24:37 web01 sshd[14865]: Connection closed by invalid user backup 203.0.113.30 port 58258 [preauth]
+Mar  6 15:00:30 vpn01 sshd[13507]: Connection closed by 10.20.0.25 port 35270 [preauth]
+Mar  6 15:00:34 web01 sshd[60480]: Connection closed by 10.20.0.25 port 53626 [preauth]
+Mar  6 15:20:01 web01 sshd[44961]: Invalid user test from 192.0.2.105 port 40295
+Mar  6 15:20:03 web01 sshd[44961]: Failed password for invalid user test from 192.0.2.105 port 40295 ssh2
+Mar  6 15:20:06 web01 sshd[44961]: Connection closed by invalid user test 192.0.2.105 port 40295 [preauth]
+Mar  6 15:26:36 files01 sshd[45684]: Accepted password for dkowalski from 10.20.0.120 port 38080 ssh2
+Mar  6 15:56:27 web01 sshd[37652]: Failed password for admin from 198.51.100.233 port 45184 ssh2
+Mar  6 15:56:32 web01 sshd[37652]: Connection closed by authenticating user admin 198.51.100.233 port 45184 [preauth]
+Mar  6 18:00:07 web01 sshd[35024]: Connection closed by 10.20.0.25 port 52353 [preauth]
+Mar  6 18:00:39 vpn01 sshd[38610]: Connection closed by 10.20.0.25 port 60822 [preauth]
+Mar  6 19:10:41 web01 sshd[27890]: Connection closed by 198.51.100.233 port 58034 [preauth]
+Mar  6 21:00:37 web01 sshd[3773]: Connection closed by 10.20.0.25 port 34409 [preauth]
+Mar  6 21:00:37 vpn01 sshd[36124]: Connection closed by 10.20.0.25 port 34869 [preauth]
+Mar  6 22:29:56 web01 sshd[7684]: Failed password for root from 192.0.2.200 port 56145 ssh2
+Mar  6 22:30:01 web01 sshd[7684]: Connection closed by authenticating user root 192.0.2.200 port 56145 [preauth]
+Mar  6 22:34:28 vpn01 sshd[60106]: Failed password for root from 198.51.100.211 port 49973 ssh2
+Mar  6 22:34:32 vpn01 sshd[60106]: Failed password for root from 198.51.100.211 port 49973 ssh2
+Mar  6 22:34:34 vpn01 sshd[60106]: Connection closed by authenticating user root 198.51.100.211 port 49973 [preauth]
+Mar  6 22:40:27 vpn01 sshd[15165]: Invalid user sysadmin from 203.0.113.221 port 47097
+Mar  6 22:40:28 vpn01 sshd[15165]: Failed password for invalid user sysadmin from 203.0.113.221 port 47097 ssh2
+Mar  6 22:40:30 vpn01 sshd[15165]: Failed password for invalid user sysadmin from 203.0.113.221 port 47097 ssh2
+Mar  6 22:40:34 vpn01 sshd[15165]: Connection closed by invalid user sysadmin 203.0.113.221 port 47097 [preauth]
+Mar  6 22:59:51 web01 sshd[53398]: Invalid user backup from 203.0.113.8 port 45527
+Mar  6 22:59:51 web01 sshd[53398]: Failed password for invalid user backup from 203.0.113.8 port 45527 ssh2
+Mar  6 22:59:55 web01 sshd[53398]: Connection closed by invalid user backup 203.0.113.8 port 45527 [preauth]
+Mar  6 23:13:34 vpn01 sshd[3796]: Invalid user web from 203.0.113.221 port 48533
+Mar  6 23:13:34 vpn01 sshd[3796]: Failed password for invalid user web from 203.0.113.221 port 48533 ssh2
+Mar  6 23:13:38 vpn01 sshd[3796]: Connection closed by invalid user web 203.0.113.221 port 48533 [preauth]
+Mar  6 23:33:33 web01 sshd[43129]: Invalid user training from 203.0.113.8 port 49442
+Mar  6 23:33:33 web01 sshd[43129]: Failed password for invalid user training from 203.0.113.8 port 49442 ssh2
+Mar  6 23:33:37 web01 sshd[43129]: Failed password for invalid user training from 203.0.113.8 port 49442 ssh2
+Mar  6 23:33:40 web01 sshd[43129]: Failed password for invalid user training from 203.0.113.8 port 49442 ssh2
+Mar  6 23:33:42 web01 sshd[43129]: Connection closed by invalid user training 203.0.113.8 port 49442 [preauth]
+Mar  7 00:00:04 vpn01 sshd[19581]: Connection closed by 10.20.0.25 port 38873 [preauth]
+Mar  7 00:00:18 web01 sshd[23258]: Connection closed by 10.20.0.25 port 59707 [preauth]
+Mar  7 00:07:53 vpn01 sshd[46887]: Connection closed by 203.0.113.9 port 53224 [preauth]
+Mar  7 01:14:18 web01 sshd[30694]: Failed password for root from 203.0.113.108 port 41389 ssh2
+Mar  7 01:14:22 web01 sshd[30694]: Failed password for root from 203.0.113.108 port 41389 ssh2
+Mar 7 01:14:27 web01 sshd[30694]: Failed password for root from 203.0.113.108 port 41389 ssh2
+Mar  7 01:14:29 web01 sshd[62480]: Invalid user user from 203.0.113.59 port 56767
+Mar  7 01:14:30 web01 sshd[62480]: Failed password for invalid user user from 203.0.113.59 port 56767 ssh2
+Mar  7 01:14:31 web01 sshd[30694]: Connection closed by authenticating user root 203.0.113.108 port 41389 [preauth]
+Mar  7 01:14:33 web01 sshd[62480]: Failed password for invalid user user from 203.0.113.59 port 56767 ssh2
+Mar  7 01:14:35 web01 sshd[62480]: Connection closed by invalid user user 203.0.113.59 port 56767 [preauth]
+Mar  7 01:14:56 web01 sshd[14418]: Failed password for root from 198.51.100.169 port 53893 ssh2
+Mar  7 01:14:59 web01 sshd[14418]: Connection closed by authenticating user root 198.51.100.169 port 53893 [preauth]
+Mar  7 01:19:43 web01 sshd[51510]: Invalid user pi from 203.0.113.213 port 48569
+Mar  7 01:19:43 web01 sshd[51510]: Failed password for invalid user pi from 203.0.113.213 port 48569 ssh2
+Mar  7 01:19:45 web01 sshd[51510]: Failed password for invalid user pi from 203.0.113.213 port 48569 ssh2
+Mar  7 01:19:49 web01 sshd[51510]: Connection closed by invalid user pi 203.0.113.213 port 48569 [preauth]
+Mar  7 01:30:02 files01 sshd[14518]: Accepted publickey for backup_svc from 10.20.0.40 port 47896 ssh2
+Mar  7 01:45:32 web01 sshd[35845]: Accepted publickey for backup_svc from 10.20.0.40 port 44824 ssh2
+Mar  7 01:54:18 web01 sshd[58200]: Connection closed by 203.0.113.74 port 35415 [preauth]
+Mar  7 02:44:33 web01 sshd[27186]: Failed password for admin from 198.51.100.50 port 56280 ssh2
+Mar  7 02:44:36 web01 sshd[27186]: Connection closed by authenticating user admin 198.51.100.50 port 56280 [preauth]
+Mar  7 03:00:01 web01 sshd[60691]: Connection closed by 10.20.0.25 port 51262 [preauth]
+Mar  7 03:00:16 vpn01 sshd[59932]: Connection closed by 10.20.0.25 port 41147 [preauth]
+Mar  7 03:34:02 web01 sshd[32755]: Invalid user www from 198.51.100.232 port 54123
+Mar  7 03:34:03 web01 sshd[32755]: Failed password for invalid user www from 198.51.100.232 port 54123 ssh2
+Mar  7 03:34:05 web01 sshd[32755]: Failed password for invalid user www from 198.51.100.232 port 54123 ssh2
+Mar  7 03:34:08 web01 sshd[32755]: Connection closed by invalid user www 198.51.100.232 port 54123 [preauth]
+Mar  7 04:38:23 web01 sshd[17512]: Connection closed by 203.0.113.59 port 46044 [preauth]
+Mar  7 05:46:04 web01 sshd[31738]: Connection closed by 203.0.113.59 port 41938 [preauth]
+Mar  7 06:00:02 vpn01 sshd[6093]: Connection closed by 10.20.0.25 port 53037 [preauth]
+Mar  7 06:00:07 web01 sshd[46382]: Connection closed by 10.20.0.25 port 40981 [preauth]
+Mar  7 07:00:03 vpn01 sshd[36867]: Connection closed by 203.0.113.9 port 41593 [preauth]
+Mar  7 07:56:23 web01 sshd[40852]: Invalid user sysadmin from 198.51.100.169 port 48895
+Mar  7 07:56:25 web01 sshd[40852]: Failed password for invalid user sysad
+Mar  7 07:56:28 web01 sshd[40852]: Connection closed by invalid user sysadmin 198.51.100.169 port 48895 [preauth]
+Mar  7 09:00:08 web01 sshd[26087]: Connection closed by 10.20.0.25 port 54325 [preauth]
+Mar  7 09:00:34 vpn01 sshd[25045]: Connection closed by 10.20.0.25 port 57600 [preauth]
+Mar  7 09:43:22 web01 sshd[33269]: Failed password for admin from 203.0.113.30 port 33903 ssh2
+Mar  7 09:43:26 web01 sshd[33269]: Connection closed by authenticating user admin 203.0.113.30 port 33903 [preauth]
+Mar  7 09:45:13 web01 sshd[46984]: Invalid user operator from 198.51.100.232 port 53944
+Mar  7 09:45:15 web01 sshd[46984]: Failed password for invalid user operator from 198.51.100.232 port 53944 ssh2
+Mar  7 09:45:20 web01 sshd[46984]: Connection closed by invalid user operator 198.51.100.232 port 53944 [preauth]
+Mar  7 10:22:05 vpn01 sshd[56521]: Invalid user operator from 198.51.100.69 port 49638
+Mar  7 10:22:05 vpn01 sshd[56521]: Failed password for invalid user operator from 198.51.100.69 port 49638 ssh2
+Mar  7 10:22:10 vpn01 sshd[56521]: Connection closed by invalid user operator 198.51.100.69 port 49638 [preauth]
+Mar  7 11:26:49 web01 sshd[16424]: Invalid user office from 192.0.2.216 port 59369
+Mar  7 11:26:50 web01 sshd[16424]: Failed password for invalid user office from 192.0.2.216 port 59369 ssh2
+Mar  7 11:26:52 web01 sshd[16424]: Connection closed by invalid user office 192.0.2.216 port 59369 [preauth]
+Mar  7 11:50:36 vpn01 sshd[44836]: Failed password for admin from 192.0.2.153 port 56118 ssh2
+Mar  7 11:50:41 vpn01 sshd[44836]: Connection closed by authenticating user admin 192.0.2.153 port 56118 [preauth]
+Mar  7 12:00:32 web01 sshd[48406]: Connection closed by 10.20.0.25 port 37177 [preauth]
+Mar  7 12:00:35 vpn01 sshd[2385]: Connection closed by 10.20.0.25 port 40226 [preauth]
+Mar  7 12:41:29 vpn01 sshd[51342]: Failed password for root from 198.51.100.69 port 45169 ssh2
+Mar  7 12:41:33 vpn01 sshd[51342]: Failed password for root from 198.51.100.69 port 45169 ssh2
+Mar  7 12:41:35 vpn01 sshd[51342]: Failed password for root from 198.51.100.69 port 45169 ssh2
+Mar  7 12:41:40 vpn01 sshd[51342]: Connection closed by authenticating user root 198.51.100.69 port 45169 [preauth]
+Mar  7 13:14:20 vpn01 sshd[25504]: Connection closed by 198.51.100.85 port 60650 [preauth]
+Mar  7 13:38:47 web01 sshd[38064]: Failed password for root from 192.0.2.200 port 60370 ssh2
+Mar  7 13:38:51 web01 sshd[38064]: Connection closed by authenticating user root 192.0.2.200 port 60370 [preauth]
+Mar  7 14:01:23 vpn01 sshd[23739]: Accepted password for jwhitfield from 198.51.100.64 port 38008 ssh2
+Mar  7 15:00:10 web01 sshd[6831]: Invalid user service from 192.0.2.216 port 33021
+Mar  7 15:00:11 web01 sshd[6831]: Failed password for invalid user service from 192.0.2.216 port 33021 ssh2
+Mar  7 15:00:15 vpn01 sshd[16029]: Connection closed by 10.20.0.25 port 49041 [preauth]
+Mar  7 15:00:15 web01 sshd[6831]: Connection closed by invalid user service 192.0.2.216 port 33021 [preauth]
+Mar  7 15:00:22 web01 sshd[41470]: Connection closed by 10.20.0.25 port 58357 [preauth]
+Mar  7 15:09:37 vpn01 sshd[40965]: Failed password for root from 192.0.2.153 port 38319 ssh2
+Mar  7 15:09:42 vpn01 sshd[40965]: Failed password for root from 192.0.2.153 port 38319 ssh2
+Mar  7 15:09:45 vpn01 sshd[40965]: Failed password for root from 192.0.2.153 port 38319 ssh2
+Mar  7 15:09:49 vpn01 sshd[40965]: Connection closed by authenticating user root 192.0.2.153 port 38319 [preauth]
+Mar  7 16:15:14 web01 sshd[40665]: Connection closed by 203.0.113.213 port 43980 [preauth]
+Mar  7 16:57:05 web01 sshd[16950]: Invalid user pi from 198.51.100.50 port 36490
+Mar  7 16:57:05 web01 sshd[16950]: Failed password for invalid user pi from 198.51.100.50 port 36490 ssh2
+Mar  7 16:57:09 web01 sshd[16950]: Connection closed by invalid user pi 198.51.100.50 port 36490 [preauth]
+Mar  7 18:00:02 web01 sshd[51445]: Connection closed by 10.20.0.25 port 57062 [preauth]
+Mar  7 18:00:30 vpn01 sshd[16347]: Connection closed by 10.20.0.25 port 53222 [preauth]
+Mar  7 18:09:25 vpn01 sshd[34040]: Accepted password for dkowalski from 10.20.0.120 port 52244 ssh2
+Mar  7 18:42:05 web01 sshd[51256]: Accepted password for dkowalski from 10.20.0.120 port 37633 ssh2
+Mar  7 19:17:10 vpn01 sshd[49944]: Connection closed by 198.51.100.69 port 42265 [preauth]
+Mar  7 19:30:21 files01 sshd[18622]: Accepted password for dkowalski from 10.20.0.120 port 60029 ssh2
+Mar  7 19:44:50 web01 sshd[12269]: Connection closed by 198.51.100.50 port 49419 [preauth]
+Mar  7 20:36:58 vpn01 sshd[15976]: Accepted password for dkowalski from 10.20.0.120 port 55643 ssh2
+Mar  7 21:00:27 vpn01 sshd[32930]: Connection closed by 10.20.0.25 port 41639 [preauth]
+Mar  7 21:00:30 web01 sshd[38930]: Connection closed by 10.20.0.25 port 57787 [preauth]
+Mar  7 21:03:53 web01 sshd[11777]: Failed password for root from 192.0.2.200 port 48891 ssh2
+Mar  7 21:03:58 web01 sshd[11777]: Connection closed by authenticating user root 192.0.2.200 port 48891 [preauth]
+Mar  7 21:15:47 web01 sshd[48755]: Failed password for root from 203.0.113.74 port 60194 ssh2
+Mar  7 21:15:51 web01 sshd[48755]: Connection closed by authenticating user root 203.0.113.74 port 60194 [preauth]
+Mar  7 21:38:58 web01 sshd[52251]: Connection closed by 203.0.113.74 port 38513 [preauth]
+Mar  7 21:40:29 vpn01 sshd[38363]: Failed password for admin from 192.0.2.153 port 59452 ssh2
+Mar  7 21:40:31 vpn01 sshd[38363]: Failed password for admin from 192.0.2.153 port 59452 ssh2
+Mar  7 21:40:34 vpn01 sshd[38363]: Connection closed by authenticating user admin 192.0.2.153 port 59452 [preauth]
+Mar  7 23:01:13 vpn01 sshd[61432]: Failed password for pvenkat from 192.0.2.77 port 56608 ssh2
+Mar  7 23:01:15 vpn01 sshd[61432]: Connection closed by authenticating user pvenkat 192.0.2.77 port 56608 [preauth]
+Mar  7 23:02:50 vpn01 sshd[29392]: Failed password for fdelgado from 192.0.2.77 port 38816 ssh2
+Mar  7 23:02:54 vpn01 sshd[29392]: Connection closed by authenticating user fdelgado 192.0.2.77 port 38816 [preauth]
+Mar  7 23:04:26 vpn01 sshd[34725]: Failed password for lromero from 192.0.2.77 port 57904 ssh2
+Mar  7 23:04:31 vpn01 sshd[34725]: Connection closed by authenticating user lromero 192.0.2.77 port 57904 [preauth]
+Mar  7 23:05:40 vpn01 sshd[6736]: Failed password for nhaddad from 192.0.2.77 port 57125 ssh2
+Mar  7 23:05:45 vpn01 sshd[6736]: Connection closed by authenticating user nhaddad 192.0.2.77 port 57125 [preauth]
+Mar  7 23:07:11 vpn01 sshd[51050]: Invalid user reception from 192.0.2.77 port 40571
+Mar  7 23:07:11 vpn01 sshd[51050]: Failed password for invalid user reception from 192.0.2.77 port 40571 ssh2
+Mar  7 23:07:13 vpn01 sshd[51050]: Connection closed by invalid user reception 192.0.2.77 port 40571 [preauth]
+Mar  7 23:09:03 vpn01 sshd[19726]: Failed password for radebayo from 192.0.2.77 port 33241 ssh2
+Mar  7 23:09:07 vpn01 sshd[19726]: Connection closed by authenticating user radebayo 192.0.2.77 port 33241 [preauth]
+Mar  7 23:10:50 vpn01 sshd[7844]: Failed password for creyes from 192.0.2.77 port 58477 ssh2
+Mar  7 23:10:54 vpn01 sshd[7844]: Connection closed by authenticating user creyes 192.0.2.77 port 58477 [preauth]
+Mar  7 23:12:44 vpn01 sshd[18805]: Failed password for hbrooks from 192.0.2.77 port 50711 ssh2
+Mar  7 23:12:49 vpn01 sshd[18805]: Connection closed by authenticating user hbrooks 192.0.2.77 port 50711 [preauth]
+Mar  7 23:13:27 vpn01 sshd[22089]: Failed password for dkowalski from 192.0.2.77 port 37133 ssh2
+Mar  7 23:13:32 vpn01 sshd[22089]: Connection closed by authenticating user dkowalski 192.0.2.77 port 37133 [preauth]
+Mar  7 23:14:41 vpn01 sshd[21374]: Failed password for vhale from 192.0.2.77 port 58289 ssh2
+Mar  7 23:14:43 vpn01 sshd[21374]: Connection closed by authenticating user vhale 192.0.2.77 port 58289 [preauth]
+Mar  7 23:15:42 vpn01 sshd[21763]: Failed password for gnolan from 192.0.2.77 port 34300 ssh2
+Mar  7 23:15:47 vpn01 sshd[21763]: Connection closed by authenticating user gnolan 192.0.2.77 port 34300 [preauth]
+Mar  7 23:17:16 vpn01 sshd[53602]: Failed password for frontdesk from 192.0.2.77 port 44757 ssh2
+Mar  7 23:17:20 vpn01 sshd[53602]: Connection closed by authenticating user frontdesk 192.0.2.77 port 44757 [preauth]
+Mar  7 23:18:08 vpn01 sshd[58174]: Failed password for slindqvist from 192.0.2.77 port 51438 ssh2
+Mar  7 23:18:10 vpn01 sshd[58174]: Connection closed by authenticating user slindqvist 192.0.2.77 port 51438 [preauth]
+Mar  7 23:19:06 vpn01 sshd[59224]: Failed password for jwhitfield from 192.0.2.77 port 51610 ssh2
+Mar  7 23:19:11 vpn01 sshd[59224]: Connection closed by authenticating user jwhitfield 192.0.2.77 port 51610 [preauth]
+Mar  7 23:20:28 vpn01 sshd[34918]: Failed password for abello from 192.0.2.77 port 45029 ssh2
+Mar  7 23:20:33 vpn01 sshd[34918]: Connection closed by authenticating user abello 192.0.2.77 port 45029 [preauth]
+Mar  7 23:21:56 vpn01 sshd[33195]: Failed password for tbanks from 192.0.2.77 port 49804 ssh2
+Mar  7 23:22:01 vpn01 sshd[33195]: Connection closed by authenticating user tbanks 192.0.2.77 port 49804 [preauth]
+Mar  7 23:23:06 vpn01 sshd[29269]: Failed password for kmori from 192.0.2.77 port 59557 ssh2
+Mar  7 23:23:08 vpn01 sshd[29269]: Connection closed by authenticating user kmori 192.0.2.77 port 59557 [preauth]
+Mar  7 23:23:48 vpn01 sshd[43384]: Invalid user manager from 192.0.2.77 port 48339
+Mar  7 23:23:48 vpn01 sshd[43384]: Failed password for invalid user manager from 192.0.2.77 port 48339 ssh2
+Mar  7 23:23:51 vpn01 sshd[43384]: Connection closed by invalid user manager 192.0.2.77 port 48339 [preauth]
+Mar  7 23:24:26 vpn01 sshd[61945]: Invalid user drmarsh from 192.0.2.77 port 55412
+Mar  7 23:24:28 vpn01 sshd[61945]: Failed password for invalid user drmarsh from 192.0.2.77 port 55412 ssh2
+Mar  7 23:24:33 vpn01 sshd[61945]: Connection closed by invalid user drmarsh 192.0.2.77 port 55412 [preauth]
+Mar  7 23:26:03 vpn01 sshd[34269]: Failed password for mlee from 192.0.2.77 port 51234 ssh2
+Mar  7 23:26:07 vpn01 sshd[34269]: Connection closed by authenticating user mlee 192.0.2.77 port 51234 [preauth]
+Mar  7 23:27:19 vpn01 sshd[27781]: Failed password for acastillo from 192.0.2.77 port 38156 ssh2
+Mar  7 23:27:23 vpn01 sshd[27781]: Connection closed by authenticating user acastillo 192.0.2.77 port 38156 [preauth]
+Mar  7 23:28:17 vpn01 sshd[55756]: Invalid user billing from 192.0.2.77 port 40951
+Mar  7 23:28:17 vpn01 sshd[55756]: Failed password for invalid user billing from 192.0.2.77 port 40951 ssh2
+Mar  7 23:28:22 vpn01 sshd[55756]: Connection closed by invalid user billing 192.0.2.77 port 40951 [preauth]
+Mar  7 23:29:02 vpn01 sshd[13759]: Invalid user jsmith from 192.0.2.77 port 49507
+Mar  7 23:29:03 vpn01 sshd[13759]: Failed password for invalid user jsmith from 192.0.2.77 port 49507 ssh2
+Mar  7 23:29:06 vpn01 sshd[13759]: Connection closed by invalid user jsmith 192.0.2.77 port 49507 [preauth]
+Mar  7 23:30:14 vpn01 sshd[46551]: Invalid user office from 192.0.2.77 port 55646
+Mar  7 23:30:16 vpn01 sshd[46551]: Failed password for invalid user office from 192.0.2.77 port 55646 ssh2
+Mar  7 23:30:18 vpn01 sshd[46551]: Connection closed by invalid user office 192.0.2.77 port 55646 [preauth]
+Mar  7 23:31:42 vpn01 sshd[16619]: Failed password for jford from 192.0.2.77 port 51732 ssh2
+Mar  7 23:31:45 vpn01 sshd[16619]: Connection closed by authenticating user jford 192.0.2.77 port 51732 [preauth]
+Mar  8 00:00:10 vpn01 sshd[46287]: Connection closed by 10.20.0.25 port 45049 [preauth]
+Mar  8 00:00:29 web01 sshd[55631]: Connection closed by 10.20.0.25 port 47070 [preauth]
+Mar  8 00:40:29 vpn01 sshd[39744]: Invalid user training from 203.0.113.233 port 51261
+Mar  8 00:40:31 vpn01 sshd[39744]: Failed password for invalid user training from 203.0.113.233 port 51261 ssh2
+Mar  8 00:40:34 vpn01 sshd[39744]: Connection closed by invalid user training 203.0.113.233 port 51261 [preauth]
+Mar  8 00:46:39 web01 sshd[12401]: Invalid user guest from 192.0.2.3 port 47271
+Mar  8 00:46:41 web01 sshd[12401]: Failed password for invalid user guest from 192.0.2.3 port 47271 ssh2
+Mar  8 00:46:45 web01 sshd[12401]: Failed password for invalid user guest from 192.0.2.3 port 47271 ssh2
+Mar  8 00:46:48 web01 sshd[12401]: Connection closed by invalid user guest 192.0.2.3 port 47271 [preauth]
+Mar  8 01:30:19 files01 sshd[41884]: Accepted publickey for backup_svc from 10.20.0.40 port 43916 ssh2
+Mar  8 01:45:47 web01 sshd[60665]: Accepted publickey for backup_svc from 10.20.0.40 port 45795 ssh2
+Mar  8 03:00:08 vpn01 sshd[7064]: Connection closed by 10.20.0.25 port 50624 [preauth]
+Mar  8 03:00:22 web01 sshd[34846]: Connection closed by 10.20.0.25 port 48103 [preauth]
+Mar  8 03:18:40 vpn01 kernel: [868550.637] eth0: link is down
+Mar  8 03:18:46 vpn01 kernel: [624426.644] eth0: link is up, 1000 Mbps full duplex
+Mar  8 05:31:00 vpn01 sshd[34856]: Connection closed by 198.51.100.13 port 49186 [preauth]
+Mar  8 06:00:19 web01 sshd[46008]: Connection closed by 10.20.0.25 port 59857 [preauth]
+Mar  8 06:00:31 vpn01 sshd[47717]: Connection closed by 10.20.0.25 port 43175 [preauth]
+Mar  8 08:30:20 web01 sshd[61645]: Connection closed by 192.0.2.3 port 35130 [preauth]
+Mar  8 09:00:02 web01 sshd[24340]: Connection closed by 10.20.0.25 port 52584 [preauth]
+Mar  8 09:00:16 vpn01 sshd[55050]: Connection closed by 10.20.0.25 port 54212 [preauth]
+Mar  8 11:50:02 vpn01 sshd[19556]: Connection closed by 192.0.2.191 port 53647 [preauth]
+Mar  8 11:50:05 vpn01 sshd[45680]: Failed password for root from 203.0.113.109 port 49928 ssh2
+ Mar  8 11:50:10 vpn01 sshd[45680]: Failed password for root from 203.0.113.109 port 49928 ssh2
+Mar  8 11:50:15 vpn01 sshd[45680]: Failed password for root from 203.0.113.109 port 49928 ssh2
+Mar  8 11:50:20 vpn01 sshd[45680]: Connection closed by authenticating user root 203.0.113.109 port 49928 [preauth]
+Mar  8 12:00:03 web01 sshd[2333]: Connection closed by 10.20.0.25 port 55827 [preauth]
+Mar  8 12:00:19 vpn01 sshd[35886]: Connection closed by 10.20.0.25 port 57451 [preauth]
+Mar  8 13:00:27 vpn01 sshd[23499]: Invalid user sysadmin from 203.0.113.233 port 43343
+Mar  8 13:00:27 vpn01 sshd[23499]: Failed password for invalid user sysadmin from 203.0.113.233 port 43343 ssh2
+Mar  8 13:00:30 vpn01 sshd[23499]: Connection closed by invalid user sysadmin 203.0.113.233 port 43343 [preauth]
+Mar  8 14:02:13 vpn01 sshd[12278]: Invalid user service from 192.0.2.191 port 42078
+Mar  8 14:02:15 vpn01 sshd[12278]: Failed password for invalid user service from 192.0.2.191 port 42078 ssh2
+Mar  8 14:02:17 vpn01 sshd[12278]: Connection closed by invalid user service 192.0.2.191 port 42078 [preauth]
+Mar  8 15:00:18 web01 sshd[33321]: Connection closed by 10.20.0.25 port 48950 [preauth]
+Mar  8 15:00:24 vpn01 sshd[43006]: Connection closed by 10.20.0.25 port 33663 [preauth]
+Mar  8 16:29:20 vpn01 sshd[12456]: Connection closed by 203.0.113.109 port 44401 [preauth]
+Mar  8 16:41:02 web01 sshd[44736]: Connection closed by 198.51.100.188 port 54783 [preauth]
+Mar  8 18:00:29 vpn01 sshd[41144]: Connection closed by 10.20.0.25 port 43575 [preauth]
+Mar  8 18:00:37 web01 sshd[13084]: Connection closed by 10.20.0.25 port 36732 [preauth]
+Mar  8 18:42:00 web01 sshd[26613]: Failed password for root from 198.51.100.190 port 59950 ssh2
+Mar  8 18:42:02 web01 sshd[26613]: Failed password for root from 198.51.100.190 port 59950 ssh2
+Mar  8 18:42:07 web01 sshd[26613]: Failed password for root from 198.51.100.190 port 59950 ssh2
+Mar  8 18:42:12 web01 sshd[26613]: Connection closed by authenticating user root 198.51.100.190 port 59950 [preauth]
+Mar  8 18:50:29 web01 sshd[19123]: Failed password for admin from 198.51.100.188 port 38033 ssh2
+Mar  8 18:50:33 web01 sshd[19123]: Failed password for admin from 198.51.100.188 port 38033 ssh2
+Mar  8 18:50:35 web01 sshd[19123]: Failed password for admin from 198.51.100.188 port 38033 ssh2
+Mar  8 18:50:39 web01 sshd[19123]: Connection closed by authenticating user admin 198.51.100.188 port 38033 [preauth]
+Mar  8 19:43:22 vpn01 sshd[52399]: Failed password for root from 198.51.100.13 port 51841 ssh2
+Mar  8 19:43:24 vpn01 sshd[52399]: Failed password for root from 198.51.100.13 port 51841 ssh2
+Mar  8 19:43:26 vpn01 sshd[52399]: Failed password for root from 198.51.100.13 port 51841 ssh2
+Mar  8 19:43:30 vpn01 sshd[52399]: Connection closed by authenticating user root 198.51.100.13 port 51841 [preauth]
+Mar  8 21:00:08 web01 sshd[1354]: Connection closed by 10.20.0.25 port 33680 [preauth]
+Mar  8 21:00:37 vpn01 sshd[55575]: Connection closed by 10.20.0.25 port 35504 [preauth]
+Mar  8 21:59:57 web01 sshd[3835]: Connection closed by 198.51.100.188 port 50085 [preauth]
+Mar  8 22:12:06 vpn01 sshd[48218]: Invalid user temp from 198.51.100.13 port 58231
+Mar  8 22:12:06 vpn01 sshd[48218]: Failed password for invalid user temp from 198.51.100.13 port 58231 ssh2
+Mar  8 22:12:09 vpn01 sshd[48218]: Connection closed by invalid user temp 198.51.100.13 port 58231 [preauth]
+Mar  9 00:00:06 web01 sshd[25074]: Connection closed by 10.20.0.25 port 36198 [preauth]
+Mar  9 00:00:13 vpn01 sshd[47054]: Connection closed by 10.20.0.25 port 35873 [preauth]
+Mar  9 01:17:11 web01 sshd[40547]: Failed password for root from 192.0.2.200 port 36707 ssh2
+Mar  9 01:17:16 web01 sshd[40547]: Connection closed by authenticating user root 192.0.2.200 port 36707 [preauth]
+Mar  9 01:30:35 files01 sshd[21504]: Accepted publickey for backup_svc from 10.20.0.40 port 56846 ssh2
+Mar  9 01:45:23 web01 sshd[33297]: Accepted publickey for backup_svc from 10.20.0.40 port 40315 ssh2
+Mar  9 02:20:38 web01 sshd[63967]: Connection closed by 203.0.113.59 port 34757 [preauth]
+Mar  9 03:00:04 vpn01 sshd[9638]: Connection closed by 10.20.0.25 port 53599 [preauth]
+Mar  9 03:00:39 web01 sshd[32376]: Connection closed by 10.20.0.25 port 35517 [preauth]
+Mar  9 05:12:12 web01 sshd[6744]: Failed password for root from 192.0.2.200 port 46168 ssh2
+Mar  9 05:12:17 web01 sshd[6744]: Connection closed by authenticating user root 192.0.2.200 port 46168 [preauth]
+Mar  9 05:16:15 web01 sshd[9866]: Invalid user user from 203.0.113.59 port 37340
+Mar  9 05:16:17 web01 sshd[9866]: Failed password for invalid user user from 203.0.113.59 port 37340 ssh2
+Mar  9 05:16:22 web01 sshd[9866]: Failed password for invalid user user from 203.0.113.59 port 37340 ssh2
+Mar  9 05:16:24 web01 sshd[9866]: Connection closed by invalid user user 203.0.113.59 port 37340 [preauth]
+Mar  9 05:54:07 vpn01 sshd[32858]: Invalid user backup from 198.51.100.35 port 40221
+Mar  9 05:54:08 vpn01 sshd[32858]: Failed password for invalid user backup from 198.51.100.35 port 40221 ssh2
+Mar  9 05:54:10 vpn01 sshd[32858]: Failed password for invalid user backup from 198.51.100.35 port 40221 ssh2
+Mar  9 05:54:15 vpn01 sshd[32858]: Connection closed by invalid user backup 198.51.100.35 port 40221 [preauth]
+Mar  9 06:00:20 web01 sshd[26074]: Connection closed by 10.20.0.25 port 49381 [preauth]
+Mar  9 06:00:39 vpn01 sshd[52373]: Connection closed by 10.20.0.25 port 55201 [preauth]
+Mar  9 06:21:51 web01 sshd[2379]: Failed password for root from 198.51.100.233 port 44587 ssh2
+Mar  9 06:21:55 web01 sshd[2379]: Failed password for root from 198.51.100.233 port 44587 ssh2
+Mar  9 06:21:58 web01 sshd[2379]: Failed password for root from 198.51.100.233 port 44587 ssh2
+Mar  9 06:22:02 web01 sshd[2379]: Connection closed by authenticating user root 198.51.100.233 port 44587 [preauth]
+Mar  9 08:13:38 web01 sshd[8131]: Connection closed by 203.0.113.74 port 58897 [preauth]
+Mar  9 08:22:53 vpn01 sshd[13272]: Failed password for admin from 198.51.100.35 port 35248 ssh2
+Mar  9 08:22:57 vpn01 sshd[13272]: Failed password for admin from 198.51.100.35 port 35248 ssh2
+Mar  9 08:23:01 vpn01 sshd[13272]: Failed password for admin from 198.51.100.35 port 35248 ssh2
+Mar  9 08:23:03 vpn01 sshd[13272]: Connection closed by authenticating user admin 198.51.100.35 port 35248 [preauth]
+Mar  9 09:00:08 vpn01 sshd[46672]: Connection closed by 10.20.0.25 port 55188 [preauth]
+Mar  9 09:00:09 web01 sshd[20324]: Connection closed by 10.20.0.25 port 52177 [preauth]
+Mar  9 11:02:33 web01 sshd[11176]: Connection closed by 198.51.100.65 port 35934 [preauth]
+Mar  9 11:07:13 vpn01 sshd[35153]: Accepted password for dkowalski from 10.20.0.120 port 58226 ssh2
+Mar  9 11:47:32 vpn01 sshd[38293]: Accepted password for dkowalski from 10.20.0.120 port 39250 ssh2
+Mar  9 12:00:21 vpn01 sshd[57314]: Connection closed by 10.20.0.25 port 56378 [preauth]
+Mar  9 12:00:37 web01 sshd[50042]: Connection closed by 10.20.0.25 port 43036 [preauth]
+Mar  9 13:05:02 vpn01 sshd[15073]: Failed password for admin from 198.51.100.23 port 40244 ssh2
+Mar  9 13:05:03 vpn01 sshd[15073]: Failed password for admin from 198.51.100.23 port 40244 ssh2
+Mar  9 13:05:06 vpn01 sshd[15073]: Failed password for admin from 198.51.100.23 port 40244 ssh2
+Mar  9 13:05:07 vpn01 sshd[15073]: Connection closed by authenticating user admin 198.51.100.23 port 40244 [preauth]
+Mar  9 13:05:16 vpn01 sshd[54356]: Invalid user vpn from 198.51.100.23 port 38103
+Mar  9 13:05:18 vpn01 sshd[54356]: Failed password for invalid user vpn from 198.51.100.23 port 38103 ssh2
+Mar  9 13:05:19 vpn01 sshd[54356]: Failed password for invalid user vpn from 198.51.100.23 port 38103 ssh2
+Mar  9 13:05:20 vpn01 sshd[54356]: Failed password for invalid user vpn from 198.51.100.23 port 38103 ssh2
+Mar  9 13:05:23 vpn01 sshd[54356]: Failed password for invalid user vpn from 198.51.100.23 port 38103 ssh2
+Mar  9 13:05:27 vpn01 sshd[54356]: Connection closed by invalid user vpn 198.51.100.23 port 38103 [preauth]
+Mar  9 13:05:34 vpn01 sshd[55975]: Failed password for admin from 198.51.100.23 port 35175 ssh2
+Mar  9 13:05:38 vpn01 sshd[55975]: Failed password for admin from 198.51.100.23 port 35175 ssh2
+Mar  9 13:05:41 vpn01 sshd[55975]: Failed password for admin from 198.51.100.23 port 35175 ssh2
+Mar  9 13:05:43 vpn01 sshd[55975]: Failed password for admin from 198.51.100.23 port 35175 ssh2
+Mar  9 13:05:45 vpn01 sshd[55975]: Failed password for admin from 198.51.100.23 port 35175 ssh2
+Mar  9 13:05:46 vpn01 sshd[55975]: Failed password for admin from 198.51.100.23 port 35175 ssh2
+Mar  9 13:05:49 vpn01 sshd[55975]: Connection closed by authenticating user admin 198.51.100.23 port 35175 [preauth]
+Mar  9 13:05:55 vpn01 sshd[13273]: Invalid user it from 198.51.100.23 port 47438
+Mar  9 13:05:55 vpn01 sshd[13273]: Failed password for invalid user it from 198.51.100.23 port 47438 ssh2
+Mar  9 13:05:59 vpn01 sshd[13273]: Failed password for invalid user it from 198.51.100.23 port 47438 ssh2
+Mar  9 13:06:03 vpn01 sshd[13273]: Failed password for invalid user it from 198.51.100.23 port 47438 ssh2
+Mar  9 13:06:07 vpn01 sshd[13273]: Failed password for invalid user it from 198.51.100.23 port 47438 ssh2
+Mar  9 13:06:09 vpn01 sshd[13273]: Connection closed by invalid user it 198.51.100.23 port 47438 [preauth]
+Mar  9 13:06:16 vpn01 sshd[7100]: Failed password for admin from 198.51.100.23 port 48135 ssh2
+Mar  9 13:06:20 vpn01 sshd[7100]: Failed password for admin from 198.51.100.23 port 48135 ssh2
+Mar  9 13:06:21 vpn01 sshd[7100]: Failed password for admin from 198.51.100.23 port 48135 ssh2
+Mar  9 13:06:25 vpn01 sshd[7100]: Failed password for admin from 198.51.100.23 port 48135 ssh2
+Mar  9 13:06:27 vpn01 sshd[7100]: Failed password for admin from 198.51.100.23 port 48135 ssh2
+Mar  9 13:06:30 vpn01 sshd[7100]: Connection closed by authenticating user admin 198.51.100.23 port 48135 [preauth]
+Mar  9 13:06:36 vpn01 sshd[56761]: Failed password for admin from 198.51.100.23 port 50941 ssh2
+Mar  9 13:06:38 vpn01 sshd[56761]: Failed password for admin from 198.51.100.23 port 50941 ssh2
+Mar  9 13:06:42 vpn01 sshd[56761]: Failed password for admin from 198.51.100.23 port 50941 ssh2
+Mar  9 13:06:43 vpn01 sshd[56761]: Connection closed by authenticating user admin 198.51.100.23 port 50941 [preauth]
+Mar  9 13:06:51 vpn01 sshd[11230]: Invalid user support from 198.51.100.23 port 39143
+Mar  9 13:06:51 vpn01 sshd[11230]: Failed password for invalid user support from 198.51.100.23 port 39143 ssh2
+Mar  9 13:06:52 vpn01 sshd[11230]: Failed password for invalid user support from 198.51.100.23 port 39143 ssh2
+Mar  9 13:06:54 vpn01 sshd[11230]: Failed password for invalid user support from 198.51.100.23 port 39143 ssh2
+Mar  9 13:06:56 vpn01 sshd[11230]: Failed password for invalid user support from 198.51.100.23 port 39143 ssh2
+Mar  9 13:06:57 vpn01 sshd[11230]: Failed password for invalid user support from 198.51.100.23 port 39143 ssh2
+Mar  9 13:06:59 vpn01 sshd[11230]: Connection closed by invalid user support 198.51.100.23 port 39143 [preauth]
+Mar  9 13:07:05 vpn01 sshd[41186]: Invalid user vpn from 198.51.100.23 port 37698
+Mar  9 13:07:06 vpn01 sshd[41186]: Failed password for invalid user vpn from 198.51.100.23 port 37698 ssh2
+Mar  9 13:07:08 vpn01 sshd[41186]: Failed password for invalid user vpn from 198.51.100.23 port 37698 ssh2
+Mar  9 13:07:10 vpn01 sshd[41186]: Failed password for invalid user vpn from 198.51.100.23 port 37698 ssh2
+Mar  9 13:07:12 vpn01 sshd[41186]: Failed password for invalid user vpn from 198.51.100.23 port 37698 ssh2
+Mar  9 13:07:14 vpn01 sshd[41186]: Failed password for invalid user vpn from 198.51.100.23 port 37698 ssh2
+Mar  9 13:07:15 vpn01 sshd[41186]: Failed password for invalid user vpn from 198.51.100.23 port 37698 ssh2
+Mar  9 13:07:18 vpn01 sshd[41186]: Connection closed by invalid user vpn 198.51.100.23 port 37698 [preauth]
+Mar  9 13:07:25 vpn01 sshd[1851]: Failed password for root from 198.51.100.23 port 54641 ssh2
+Mar  9 13:07:27 vpn01 sshd[1851]: Failed password for root from 198.51.100.23 port 54641 ssh2
+Mar  9 13:07:31 vpn01 sshd[1851]: Failed password for root from 198.51.100.23 port 54641 ssh2
+Mar  9 13:07:35 vpn01 sshd[1851]: Connection closed by authenticating user root 198.51.100.23 port 54641 [preauth]
+Mar  9 13:07:43 vpn01 sshd[46090]: Failed password for admin from 198.51.100.23 port 45185 ssh2
+Mar  9 13:07:44 vpn01 sshd[46090]: Failed password for admin from 198.51.100.23 port 45185 ssh2
+Mar  9 13:07:47 vpn01 sshd[46090]: Failed password for admin from 198.51.100.23 port 45185 ssh2
+Mar  9 13:07:49 vpn01 sshd[46090]: Failed password for admin from 198.51.100.23 port 45185 ssh2
+Mar  9 13:07:50 vpn01 sshd[46090]: Connection closed by authenticating user admin 198.51.100.23 port 45185 [preauth]
+Mar  9 13:08:01 vpn01 sshd[2841]: Failed password for admin from 198.51.100.23 port 33728 ssh2
+Mar  9 13:08:04 vpn01 sshd[2841]: Failed password for admin from 198.51.100.23 port 33728 ssh2
+Mar  9 13:08:08 vpn01 sshd[2841]: Failed password for admin from 198.51.100.23 port 33728 ssh2
+Mar  9 13:08:09 vpn01 sshd[2841]: Failed password for admin from 198.51.100.23 port 33728 ssh2
+Mar  9 13:08:11 vpn01 sshd[2841]: Connection closed by authenticating user admin 198.51.100.23 port 33728 [preauth]
+Mar  9 13:08:22 vpn01 sshd[49867]: Failed password for admin from 198.51.100.23 port 46885 ssh2
+Mar  9 13:08:23 vpn01 sshd[49867]: Failed password for admin from 198.51.100.23 port 46885 ssh2
+Mar  9 13:08:25 vpn01 sshd[49867]: Failed password for admin from 198.51.100.23 port 46885 ssh2
+Mar  9 13:08:28 vpn01 sshd[49867]: Connection closed by authenticating user admin 198.51.100.23 port 46885 [preauth]
+Mar  9 13:08:33 vpn01 sshd[47708]: Invalid user vpn from 198.51.100.23 port 36711
+Mar  9 13:08:34 vpn01 sshd[47708]: Failed password for invalid user vpn from 198.51.100.23 port 36711 ssh2
+Mar  9 13:08:35 vpn01 sshd[47708]: Failed password for invalid user vpn from 198.51.100.23 port 36711 ssh2
+Mar  9 13:08:36 vpn01 sshd[47708]: Failed password for invalid user vpn from 198.51.100.23 port 36711 ssh2
+Mar  9 13:08:38 vpn01 sshd[47708]: Connection closed by invalid user vpn 198.51.100.23 port 36711 [preauth]
+Mar  9 13:08:50 vpn01 sshd[11004]: Failed password for root from 198.51.100.23 port 57453 ssh2
+Mar  9 13:08:51 vpn01 sshd[11004]: Failed password for root from 198.51.100.23 port 57453 ssh2
+Mar  9 13:08:54 vpn01 sshd[11004]: Failed password for root from 198.51.100.23 port 57453 ssh2
+Mar  9 13:08:58 vpn01 sshd[11004]: Failed password for root from 198.51.100.23 port 57453 ssh2
+Mar  9 13:09:02 vpn01 sshd[11004]: Failed password for root from 198.51.100.23 port 57453 ssh2
+Mar  9 13:09:05 vpn01 sshd[11004]: Connection closed by authenticating user root 198.51.100.23 port 57453 [preauth]
+Mar  9 13:09:15 vpn01 sshd[58714]: Failed password for admin from 198.51.100.23 port 45479 ssh2
+Mar  9 13:09:19 vpn01 sshd[58714]: Failed password for admin from 198.51.100.23 port 45479 ssh2
+Mar  9 13:09:23 vpn01 sshd[58714]: Failed password for admin from 198.51.100.23 port 45479 ssh2
+Mar  9 13:09:26 vpn01 sshd[58714]: Connection closed by authenticating user admin 198.51.100.23 port 45479 [preauth]
+Mar  9 13:09:33 vpn01 sshd[5409]: Failed password for admin from 198.51.100.23 port 57834 ssh2
+Mar  9 13:09:34 vpn01 sshd[5409]: Failed password for admin from 198.51.100.23 port 57834 ssh2
+Mar  9 13:09:36 vpn01 sshd[5409]: Failed password for admin from 198.51.100.23 port 57834 ssh2
+Mar  9 13:09:37 vpn01 sshd[5409]: Connection closed by authenticating user admin 198.51.100.23 port 57834 [preauth]
+Mar  9 13:09:47 vpn01 sshd[41605]: Invalid user support from 198.51.100.23 port 50664
+Mar  9 13:09:47 vpn01 sshd[41605]: Failed password for invalid user support from 198.51.100.23 port 50664 ssh2
+Mar  9 13:09:50 vpn01 sshd[41605]: Failed password for invalid user support from 198.51.100.23 port 50664 ssh2
+Mar  9 13:09:54 vpn01 sshd[41605]: Failed password for invalid user support from 198.51.100.23 port 50664 ssh2
+Mar  9 13:09:55 vpn01 sshd[41605]: Failed password for invalid user support from 198.51.100.23 port 50664 ssh2
+Mar  9 13:09:56 vpn01 sshd[41605]: Failed password for invalid user support from 198.51.100.23 port 50664 ssh2
+Mar  9 13:09:57 vpn01 sshd[41605]: Failed password for invalid user support from 198.51.100.23 port 50664 ssh2
+Mar  9 13:09:58 vpn01 sshd[41605]: Connection closed by invalid user support 198.51.100.23 port 50664 [preauth]
+Mar  9 13:10:08 vpn01 sshd[48037]: Failed password for admin from 198.51.100.23 port 42176 ssh2
+Mar  9 13:10:11 vpn01 sshd[48037]: Failed password for admin from 198.51.100.23 port 42176 ssh2
+Mar  9 13:10:14 vpn01 sshd[48037]: Failed password for admin from 198.51.100.23 port 42176 ssh2
+Mar  9 13:10:15 vpn01 sshd[48037]: Failed password for admin from 198.51.100.23 port 42176 ssh2
+Mar  9 13:10:17 vpn01 sshd[48037]: Failed password for admin from 198.51.100.23 port 42176 ssh2
+Mar  9 13:10:19 vpn01 sshd[48037]: Connection closed by authenticating user admin 198.51.100.23 port 42176 [preauth]
+Mar  9 13:10:27 vpn01 sshd[24826]: Failed password for admin from 198.51.100.23 port 40931 ssh2
+Mar  9 13:10:29 vpn01 sshd[24826]: Failed password for admin from 198.51.100.23 port 40931 ssh2
+Mar  9 13:10:31 vpn01 sshd[24826]: Failed password for admin from 198.51.100.23 port 40931 ssh2
+Mar  9 13:10:32 vpn01 sshd[24826]: Failed password for admin from 198.51.100.23 port 40931 ssh2
+Mar  9 13:10:36 vpn01 sshd[24826]: Connection closed by authenticating user admin 198.51.100.23 port 40931 [preauth]
+Mar  9 13:10:40 vpn01 sshd[8313]: Failed password for admin from 198.51.100.23 port 53239 ssh2
+Mar  9 13:10:41 vpn01 sshd[8313]: Failed password for admin from 198.51.100.23 port 53239 ssh2
+Mar  9 13:10:42 vpn01 sshd[8313]: Failed password for admin from 198.51.100.23 port 53239 ssh2
+Mar  9 13:10:45 vpn01 sshd[8313]: Failed password for admin from 198.51.100.23 port 53239 ssh2
+Mar  9 13:10:49 vpn01 sshd[8313]: Connection closed by authenticating user admin 198.51.100.23 port 53239 [preauth]
+Mar  9 13:10:53 vpn01 sshd[22540]: Failed password for admin from 198.51.100.23 port 34031 ssh2
+Mar  9 13:10:54 vpn01 sshd[22540]: Failed password for admin from 198.51.100.23 port 34031 ssh2
+Mar  9 13:10:55 vpn01 sshd[22540]: Failed password for admin from 198.51.100.23 port 34031 ssh2
+Mar  9 13:10:56 vpn01 sshd[22540]: Failed password for admin from 198.51.100.23 port 34031 ssh2
+Mar  9 13:10:59 vpn01 sshd[22540]: Connection closed by authenticating user admin 198.51.100.23 port 34031 [preauth]
+Mar  9 13:11:06 vpn01 sshd[40965]: Failed password for admin from 198.51.100.23 port 47178 ssh2
+Mar  9 13:11:09 vpn01 sshd[40965]: Failed password for admin from 198.51.100.23 port 47178 ssh2
+Mar  9 13:11:12 vpn01 sshd[40965]: Failed password for admin from 198.51.100.23 port 47178 ssh2
+Mar  9 13:11:14 vpn01 sshd[40965]: Failed password for admin from 198.51.100.23 port 47178 ssh2
+Mar  9 13:11:17 vpn01 sshd[40965]: Failed password for admin from 198.51.100.23 port 47178 ssh2
+Mar  9 13:11:21 vpn01 sshd[40965]: Failed password for admin from 198.51.100.23 port 47178 ssh2
+Mar  9 13:11:25 vpn01 sshd[40965]: Connection closed by authenticating user admin 198.51.100.23 port 47178 [preauth]
+Mar  9 13:11:31 vpn01 sshd[46772]: Invalid user it from 198.51.100.23 port 49588
+Mar  9 13:11:32 vpn01 sshd[46772]: Failed password for invalid user it from 198.51.100.23 port 49588 ssh2
+Mar  9 13:11:34 vpn01 sshd[46772]: Failed password for invalid user it from 198.51.100.23 port 49588 ssh2
+Mar  9 13:11:37 vpn01 sshd[46772]: Failed password for invalid user it from 198.51.100.23 port 49588 ssh2
+Mar  9 13:11:40 vpn01 sshd[46772]: Failed password for invalid user it from 198.51.100.23 port 49588 ssh2
+Mar  9 13:11:43 vpn01 sshd[46772]: Failed password for invalid user it from 198.51.100.23 port 49588 ssh2
+Mar  9 13:11:44 vpn01 sshd[46772]: Connection closed by invalid user it 198.51.100.23 port 49588 [preauth]
+Mar  9 13:11:52 vpn01 sshd[33640]: Failed password for root from 198.51.100.23 port 59754 ssh2
+Mar  9 13:11:53 vpn01 sshd[33640]: Failed password for root from 198.51.100.23 port 59754 ssh2
+Mar  9 13:11:56 vpn01 sshd[33640]: Failed password for root from 198.51.100.23 port 59754 ssh2
+Mar  9 13:11:57 vpn01 sshd[33640]: Connection closed by authenticating user root 198.51.100.23 port 59754 [preauth]
+Mar  9 13:12:04 vpn01 sshd[14543]: Failed password for admin from 198.51.100.23 port 47253 ssh2
+Mar  9 13:12:08 vpn01 sshd[14543]: Failed password for admin from 198.51.100.23 port 47253 ssh2
+Mar  9 13:12:10 vpn01 sshd[14543]: Failed password for admin from 198.51.100.23 port 47253 ssh2
+Mar  9 13:12:13 vpn01 sshd[14543]: Failed password for admin from 198.51.100.23 port 47253 ssh2
+Mar  9 13:12:14 vpn01 sshd[14543]: Failed password for admin from 198.51.100.23 port 47253 ssh2
+Mar  9 13:12:16 vpn01 sshd[14543]: Failed password for admin from 198.51.100.23 port 47253 ssh2
+Mar  9 13:12:19 vpn01 sshd[14543]: Connection closed by authenticating user admin 198.51.100.23 port 47253 [preauth]
+Mar  9 13:12:31 vpn01 sshd[54122]: Failed password for admin from 198.51.100.23 port 42370 ssh2
+Mar  9 13:12:35 vpn01 sshd[54122]: Failed password for admin from 198.51.100.23 port 42370 ssh2
+Mar  9 13:12:36 vpn01 sshd[54122]: Failed password for admin from 198.51.100.23 port 42370 ssh2
+Mar  9 13:12:38 vpn01 sshd[54122]: Failed password for admin from 198.51.100.23 port 42370 ssh2
+Mar  9 13:12:40 vpn01 sshd[54122]: Failed password for admin from 198.51.100.23 port 42370 ssh2
+Mar  9 13:12:41 vpn01 sshd[54122]: Connection closed by authenticating user admin 198.51.100.23 port 42370 [preauth]
+Mar  9 13:12:53 vpn01 sshd[13941]: Failed password for root from 198.51.100.23 port 47814 ssh2
+Mar  9 13:12:57 vpn01 sshd[13941]: Failed password for root from 198.51.100.23 port 47814 ssh2
+Mar  9 13:13:00 vpn01 sshd[13941]: Failed password for root from 198.51.100.23 port 47814 ssh2
+Mar  9 13:13:04 vpn01 sshd[13941]: Failed password for root from 198.51.100.23 port 47814 ssh2
+Mar  9 13:13:08 vpn01 sshd[13941]: Connection closed by authenticating user root 198.51.100.23 port 47814 [preauth]
+Mar  9 13:13:19 vpn01 sshd[29744]: Failed password for root from 198.51.100.23 port 48430 ssh2
+Mar  9 13:13:20 vpn01 sshd[29744]: Failed password for root from 198.51.100.23 port 48430 ssh2
+Mar  9 13:13:21 vpn01 sshd[29744]: Failed password for root from 198.51.100.23 port 48430 ssh2
+Mar  9 13:13:23 vpn01 sshd[29744]: Failed password for root from 198.51.100.23 port 48430 ssh2
+Mar  9 13:13:26 vpn01 sshd[29744]: Failed password for root from 198.51.100.23 port 48430 ssh2
+Mar  9 13:13:28 vpn01 sshd[29744]: Connection closed by authenticating user root 198.51.100.23 port 48430 [preauth]
+Mar  9 13:13:37 vpn01 sshd[27770]: Failed password for admin from 198.51.100.23 port 46777 ssh2
+Mar  9 13:13:39 vpn01 sshd[27770]: Failed password for admin from 198.51.100.23 port 46777 ssh2
+Mar  9 13:13:41 vpn01 sshd[27770]: Failed password for admin from 198.51.100.23 port 46777 ssh2
+Mar  9 13:13:43 vpn01 sshd[27770]: Failed password for admin from 198.51.100.23 port 46777 ssh2
+Mar  9 13:13:46 vpn01 sshd[27770]: Connection closed by authenticating user admin 198.51.100.23 port 46777 [preauth]
+Mar  9 13:13:58 vpn01 sshd[63384]: Invalid user vpn from 198.51.100.23 port 56863
+Mar  9 13:13:59 vpn01 sshd[63384]: Failed password for invalid user vpn from 198.51.100.23 port 56863 ssh2
+Mar  9 13:14:03 vpn01 sshd[63384]: Failed password for invalid user vpn from 198.51.100.23 port 56863 ssh2
+Mar  9 13:14:07 vpn01 sshd[63384]: Failed password for invalid user vpn from 198.51.100.23 port 56863 ssh2
+Mar  9 13:14:11 vpn01 sshd[63384]: Connection closed by invalid user vpn 198.51.100.23 port 56863 [preauth]
+Mar  9 13:14:18 vpn01 sshd[16488]: Failed password for admin from 198.51.100.23 port 59385 ssh2
+Mar  9 13:14:21 vpn01 sshd[16488]: Failed password for admin from 198.51.100.23 port 59385 ssh2
+Mar  9 13:14:23 vpn01 sshd[16488]: Failed password for admin from 198.51.100.23 port 59385 ssh2
+Mar  9 13:14:26 vpn01 sshd[16488]: Failed password for admin from 198.51.100.23 port 59385 ssh2
+Mar  9 13:14:28 vpn01 sshd[16488]: Failed password for admin from 198.51.100.23 port 59385 ssh2
+Mar  9 13:14:29 vpn01 sshd[16488]: Failed password for admin from 198.51.100.23 port 59385 ssh2
+Mar  9 13:14:30 vpn01 sshd[16488]: Connection closed by authenticating user admin 198.51.100.23 port 59385 [preauth]
+Mar  9 13:14:34 vpn01 sshd[36445]: Invalid user it from 198.51.100.23 port 50689
+Mar  9 13:14:34 vpn01 sshd[36445]: Failed password for invalid user it from 198.51.100.23 port 50689 ssh2
+Mar  9 13:14:36 vpn01 sshd[36445]: Failed password for invalid user it from 198.51.100.23 port 50689 ssh2
+Mar  9 13:14:38 vpn01 sshd[36445]: Failed password for invalid user it from 198.51.100.23 port 50689 ssh2
+Mar  9 13:14:40 vpn01 sshd[36445]: Connection closed by invalid user it 198.51.100.23 port 50689 [preauth]
+Mar  9 13:14:51 vpn01 sshd[19892]: Invalid user it from 198.51.100.23 port 57374
+Mar  9 13:14:53 vpn01 sshd[19892]: Failed password for invalid user it from 198.51.100.23 port 57374 ssh2
+Mar  9 13:14:56 vpn01 sshd[19892]: Failed password for invalid user it from 198.51.100.23 port 57374 ssh2
+Mar  9 13:14:57 vpn01 sshd[19892]: Failed password for invalid user it from 198.51.100.23 port 57374 ssh2
+Mar  9 13:15:00 vpn01 sshd[19892]: Connection closed by invalid user it 198.51.100.23 port 57374 [preauth]
+Mar  9 13:15:11 vpn01 sshd[62276]: Failed password for admin from 198.51.100.23 port 43600 ssh2
+Mar  9 13:15:13 vpn01 sshd[62276]: Failed password for admin from 198.51.100.23 port 43600 ssh2
+Mar  9 13:15:17 vpn01 sshd[62276]: Failed password for admin from 198.51.100.23 port 43600 ssh2
+Mar  9 13:15:21 vpn01 sshd[62276]: Failed password for admin from 198.51.100.23 port 43600 ssh2
+Mar  9 13:15:24 vpn01 sshd[62276]: Connection closed by authenticating user admin 198.51.100.23 port 43600 [preauth]
+Mar  9 13:15:30 vpn01 sshd[62231]: Failed password for root from 198.51.100.23 port 55158 ssh2
+Mar  9 13:15:31 vpn01 sshd[62231]: Failed password for root from 198.51.100.23 port 55158 ssh2
+Mar  9 13:15:35 vpn01 sshd[62231]: Failed password for root from 198.51.100.23 port 55158 ssh2
+Mar  9 13:15:37 vpn01 sshd[62231]: Failed password for root from 198.51.100.23 port 55158 ssh2
+Mar  9 13:15:39 vpn01 sshd[62231]: Failed password for root from 198.51.100.23 port 55158 ssh2
+Mar  9 13:15:42 vpn01 sshd[62231]: Failed password for root from 198.51.100.23 port 55158 ssh2
+Mar  9 13:15:45 vpn01 sshd[62231]: Connection closed by authenticating user root 198.51.100.23 port 55158 [preauth]
+Mar  9 13:15:51 vpn01 sshd[42383]: Failed password for root from 198.51.100.23 port 50338 ssh2
+Mar  9 13:15:54 vpn01 sshd[42383]: Failed password for root from 198.51.100.23 port 50338 ssh2
+Mar  9 13:15:57 vpn01 sshd[42383]: Failed password for root from 198.51.100.23 port 50338 ssh2
+Mar  9 13:15:58 vpn01 sshd[42383]: Failed password for root from 198.51.100.23 port 50338 ssh2
+Mar  9 13:16:00 vpn01 sshd[42383]: Connection closed by authenticating user root 198.51.100.23 port 50338 [preauth]
+Mar  9 13:16:09 vpn01 sshd[53790]: Failed password for admin from 198.51.100.23 port 45665 ssh2
+Mar  9 13:16:12 vpn01 sshd[53790]: Failed password for admin from 198.51.100.23 port 45665 ssh2
+Mar  9 13:16:15 vpn01 sshd[53790]: Failed password for admin from 198.51.100.23 port 45665 ssh2
+Mar  9 13:16:17 vpn01 sshd[53790]: Connection closed by authenticating user admin 198.51.100.23 port 45665 [preauth]
+Mar  9 13:16:24 vpn01 sshd[52635]: Failed password for root from 198.51.100.23 port 57993 ssh2
+Mar  9 13:16:28 vpn01 sshd[52635]: Failed password for root from 198.51.100.23 port 57993 ssh2
+Mar  9 13:16:30 vpn01 sshd[52635]: Failed password for root from 198.51.100.23 port 57993 ssh2
+Mar  9 13:16:31 vpn01 sshd[52635]: Failed password for root from 198.51.100.23 port 57993 ssh2
+Mar  9 13:16:33 vpn01 sshd[52635]: Failed password for root from 198.51.100.23 port 57993 ssh2
+Mar  9 13:16:35 vpn01 sshd[52635]: Connection closed by authenticating user root 198.51.100.23 port 57993 [preauth]
+Mar  9 13:16:44 vpn01 sshd[60295]: Failed password for admin from 198.51.100.23 port 41192 ssh2
+Mar  9 13:16:48 vpn01 sshd[60295]: Failed password for admin from 198.51.100.23 port 41192 ssh2
+Mar  9 13:16:50 vpn01 sshd[60295]: Failed password for admin from 198.51.100.23 port 41192 ssh2
+Mar  9 13:16:53 vpn01 sshd[60295]: Failed password for admin from 198.51.100.23 port 41192 ssh2
+Mar  9 13:16:54 vpn01 sshd[60295]: Failed password for admin from 198.51.100.23 port 41192 ssh2
+Mar  9 13:16:55 vpn01 sshd[60295]: Connection closed by authenticating user admin 198.51.100.23 port 41192 [preauth]
+Mar  9 13:17:05 vpn01 sshd[40036]: Invalid user vpn from 198.51.100.23 port 47762
+Mar  9 13:17:05 vpn01 sshd[40036]: Failed password for invalid user vpn from 198.51.100.23 port 47762 ssh2
+Mar  9 13:17:06 vpn01 sshd[40036]: Failed password for invalid user vpn from 198.51.100.23 port 47762 ssh2
+Mar  9 13:17:10 vpn01 sshd[40036]: Failed password for invalid user vpn from 198.51.100.23 port 47762 ssh2
+Mar  9 13:17:11 vpn01 sshd[40036]: Failed password for invalid user vpn from 198.51.100.23 port 47762 ssh2
+Mar  9 13:17:12 vpn01 sshd[40036]: Failed password for invalid user vpn from 198.51.100.23 port 47762 ssh2
+Mar  9 13:17:15 vpn01 sshd[40036]: Failed password for invalid user vpn from 198.51.100.23 port 47762 ssh2
+Mar  9 13:17:17 vpn01 sshd[40036]: Connection closed by invalid user vpn 198.51.100.23 port 47762 [preauth]
+Mar  9 13:17:23 vpn01 sshd[41051]: Failed password for root from 198.51.100.23 port 47417 ssh2
+Mar  9 13:17:25 vpn01 sshd[41051]: Failed password for root from 198.51.100.23 port 47417 ssh2
+Mar  9 13:17:28 vpn01 sshd[41051]: Failed password for root from 198.51.100.23 port 47417 ssh2
+Mar  9 13:17:30 vpn01 sshd[41051]: Failed password for root from 198.51.100.23 port 47417 ssh2
+Mar  9 13:17:33 vpn01 sshd[41051]: Failed password for root from 198.51.100.23 port 47417 ssh2
+Mar  9 13:17:37 vpn01 sshd[41051]: Failed password for root from 198.51.100.23 port 47417 ssh2
+Mar  9 13:17:39 vpn01 sshd[41051]: Connection closed by authenticating user root 198.51.100.23 port 47417 [preauth]
+Mar  9 13:17:44 vpn01 sshd[42912]: Failed password for root from 198.51.100.23 port 34452 ssh2
+Mar  9 13:17:46 vpn01 sshd[42912]: Connection closed by authenticating user root 198.51.100.23 port 34452 [preauth]
+Mar  9 13:53:53 vpn01 sshd[34731]: Accepted password for dkowalski from 10.20.0.120 port 35415 ssh2
+Mar  9 15:00:11 web01 sshd[11420]: Connection closed by 10.20.0.25 port 55491 [preauth]
+Mar  9 15:00:23 vpn01 sshd[13055]: Connection closed by 10.20.0.25 port 41485 [preauth]
+Mar  9 15:16:18 vpn01 sshd[52602]: Failed password for root from 198.51.100.163 port 41185 ssh2
+Mar  9 15:16:23 vpn01 sshd[52602]: Failed password for root from 198.51.100.163 port 41185 ssh2
+Mar  9 15:16:25 vpn01 sshd[52602]: Connection closed by authenticating user root 198.51.100.163 port 41185 [preauth]
+Mar  9 15:30:19 web01 sshd[22572]: Failed password for admin from 192.0.2.235 port 53996 ssh2
+Mar  9 15:30:23 web01 sshd[22572]: Connection closed by authenticating user admin 192.0.2.235 port 53996 [preauth]
+Mar  9 15:40:36 vpn01 sshd[33070]: Accepted password for dkowalski from 10.20.0.120 port 39986 ssh2
+Mar  9 16:17:52 web01 sshd[36866]: Invalid user operator from 198.51.100.233 port 50054
+Mar  9 16:17:53 web01 sshd[36866]: Failed password for invalid user operator from 198.51.100.233 port 50054 ssh2
+Mar  9 16:17:57 web01 sshd[36866]: Failed password for invalid user operator from 198.51.100.233 port 50054 ssh2
+Mar  9 16:18:01 web01 sshd[36866]: Connection closed by invalid user operator 198.51.100.233 port 50054 [preauth]
+Mar  9 17:49:45 web01 sshd[54182]: Invalid user ftp from 198.51.100.65 port 60976
+Mar  9 17:49:47 web01 sshd[54182]: Failed password for invalid user ftp from 198.51.100.65 port 60976 ssh2
+Mar  9 17:49:49 web01 sshd[54182]: Failed password for invalid user ftp from 198.51.100.65 port 60976 ssh2
+Mar  9 17:49:53 web01 sshd[54182]: Connection closed by invalid user ftp 198.51.100.65 port 60976 [preauth]
+Mar  9 18:00:13 web01 sshd[38141]: Connection closed by 10.20.0.25 port 48157 [preauth]
+Mar  9 18:00:29 vpn01 sshd[57739]: Connection closed by 10.20.0.25 port 51109 [preauth]
+Mar  9 18:37:36 vpn01 sshd[8398]: Accepted password for vhale from 198.51.100.66 port 52441 ssh2
+Mar  9 19:37:59 web01 sshd[20659]: Failed password for root from 198.51.100.233 port 55365 ssh2
+Mar  9 19:38:02 web01 sshd[20659]: Connection closed by authenticating user root 198.51.100.233 port 55365 [preauth]
+Mar  9 21:00:12 web01 sshd[29479]: Connection closed by 10.20.0.25 port 52864 [preauth]
+Mar  9 21:00:22 vpn01 sshd[25070]: Connection closed by 10.20.0.25 port 35108 [preauth]
+Mar  9 21:11:25 vpn01 sshd[8450]: Invalid user ftp from 203.0.113.249 port 45359
+Mar  9 21:11:25 vpn01 sshd[8450]: Failed password for invalid user ftp from 203.0.113.249 port 45359 ssh2
+Mar  9 21:11:30 vpn01 sshd[8450]: Failed password for invalid user ftp from 203.0.113.249 port 45359 ssh2
+Mar  9 21:11:33 vpn01 sshd[8450]: Connection closed by invalid user ftp 203.0.113.249 port 45359 [preauth]
+Mar  9 21:14:53 vpn01 sshd[2967]: Connection closed by 198.51.100.35 port 34515 [preauth]
+Mar  9 21:18:00 web01 sshd[8358]: Invalid user service from 192.0.2.235 port 58495
+Mar  9 21:18:02 web01 sshd[8358]: Failed password for invalid user service from 192.0.2.235 port 58495 ssh2
+Mar  9 21:18:06 web01 sshd[8358]: Connection closed by invalid user service 192.0.2.235 port 58495 [preauth]
+Mar  9 21:18:55 vpn01 sshd[14055]: Invalid user sysadmin from 203.0.113.249 port 48004
+Mar  9 21:18:55 vpn01 sshd[14055]: Failed password for invalid user sysadmin from 203.0.113.249 port 48004 ssh2
+Mar  9 21:18:59 vpn01 sshd[14055]: Connection closed by invalid user sysadmin 203.0.113.249 port 48004 [preauth]
+Mar  9 23:11:38 web01 sshd[36229]: Connection closed by 198.51.100.65 port 50731 [preauth]
+Mar 10 00:00:26 web01 sshd[41149]: Connection closed by 10.20.0.25 port 35545 [preauth]
+Mar 10 00:00:32 vpn01 sshd[38041]: Connection closed by 10.20.0.25 port 55018 [preauth]
+Mar 10 01:06:41 web01 sshd[4987]: Invalid user ftp from 198.51.100.167 port 59421
+Mar 10 01:06:43 web01 sshd[4987]: Failed password for invalid user ftp from 198.51.100.167 port 59421 ssh2
+Mar 10 01:06:48 web01 sshd[4987]: Connection closed by invalid user ftp 198.51.100.167 port 59421 [preauth]
+Mar 10 01:30:25 files01 sshd[54210]: Accepted publickey for backup_svc from 10.20.0.40 port 36264 ssh2
+Mar 10 01:45:13 web01 sshd[38265]: Accepted publickey for backup_svc from 10.20.0.40 port 51578 ssh2
+
+Mar 10 01:45:41 vpn01 sshd[35716]: Invalid user temp from 192.0.2.108 port 42645
+Mar 10 01:45:42 vpn01 sshd[35716]: Failed password for invalid user temp from 192.0.2.108 port 42645 ssh2
+Mar 10 01:45:47 vpn01 sshd[35716]: Failed password for invalid user temp from 192.0.2.108 port 42645 ssh2
+Mar 10 01:45:49 vpn01 sshd[35716]: Connection closed by invalid user temp 192.0.2.108 port 42645 [preauth]
+Mar 10 03:00:03 vpn01 sshd[60138]: Connection closed by 10.20.0.25 port 55401 [preauth]
+Mar 10 03:00:18 web01 sshd[1914]: Connection closed by 10.20.0.25 port 49889 [preauth]
+Mar 10 06:00:20 vpn01 sshd[26092]: Connection closed by 10.20.0.25 port 53918 [preauth]
+Mar 10 06:00:37 web01 sshd[35112]: Connection closed by 10.20.0.25 port 43352 [preauth]
+Mar 10 06:03:01 vpn01 sshd[40785]: Invalid user office from 198.51.100.9 port 34181
+Mar 10 06:03:01 vpn01 sshd[40785]: Failed password for invalid user office from 198.51.100.9 port 34181 ssh2
+Mar 10 06:03:04 vpn01 sshd[40785]: Failed password for invalid user office from 198.51.100.9 port 34181 ssh2
+Mar 10 06:03:09 vpn01 sshd[40785]: Connection closed by invalid user office 198.51.100.9 port 34181 [preauth]
+Mar 10 06:40:19 web01 sshd[61549]: Invalid user ftpuser from 192.0.2.89 port 54679
+Mar 10 06:40:21 web01 sshd[61549]: Failed password for invalid user ftpuser from 192.0.2.89 port 54679 ssh2
+Mar 10 06:40:25 web01 sshd[61549]: Connection closed by invalid user ftpuser 192.0.2.89 port 54679 [preauth]
+Mar 10 07:11:40 web01 sshd[61993]: Failed password for root from 192.0.2.137 port 40127 ssh2
+Mar 10 07:11:43 web01 sshd[61993]: Connection closed by authenticating user root 192.0.2.137 port 40127 [preauth]
+Mar 10 08:10:44 backup01 sshd[5720]: Accepted password for dkowalski from 10.20.0.120 port 48287 ssh2
+Mar 10 09:00:07 web01 sshd[24097]: Connection closed by 10.20.0.25 port 47106 [preauth]
+Mar 10 09:00:24 vpn01 sshd[48244]: Connection closed by 10.20.0.25 port 41505 [preauth]
+Mar 10 09:19:42 files01 sshd[39740]: Failed password for dkowalski from 10.20.0.120 port 55987 ssh2
+Mar 10 09:19:56 files01 sshd[42689]: Accepted password for dkowalski from 10.20.0.120 port 52756 ssh2
+Mar 10 09:43:46 web01 sshd[38956]: Invalid user deploy from 192.0.2.137 port 36508
+Mar 10 09:43:47 web01 sshd[38956]: Failed password for invalid user deploy from 192.0.2.137 port 36508 ssh2
+Mar 10 09:43:52 web01 sshd[38956]: Failed password for invalid user deploy from 192.0.2.137 port 36508 ssh2
+Mar 10 09:43:57 web01 sshd[38956]: Connection closed by invalid user deploy 192.0.2.137 port 36508 [preauth]
+Mar 10 09:48:56 web01 sshd[41151]: Failed password for root from 192.0.2.137 port 56034 ssh2
+Mar 10 09:49:01 web01 sshd[41151]: Failed password for root from 192.0.2.137 port 56034 ssh2
+Mar 10 09:49:05 web01 sshd[41151]: Failed password for root from 192.0.2.137 port 56034 ssh2
+Mar 10 09:49:09 web01 sshd[41151]: Connection closed by authenticating user root 192.0.2.137 port 56034 [preauth]
+Mar 10 10:07:27 files01 sudo: dkowalski : TTY=pts/0 ; PWD=/home/dkowalski ; USER=root ; COMMAND=/usr/bin/systemctl restart sshd
+Mar 10 10:09:27 web01 sshd[25853]: Failed password for root from 192.0.2.200 port 50990 ssh2
+Mar 10 10:09:29 web01 sshd[25853]: Connection closed by authenticating user root 192.0.2.200 port 50990 [preauth]
+Mar 10 12:00:20 web01 sshd[48404]: Connection closed by 10.20.0.25 port 50426 [preauth]
+Mar 10 12:00:40 vpn01 sshd[52588]: Connection closed by 10.20.0.25 port 54040 [preauth]
+Mar 10 12:05:02 web01 sshd[39405]: Failed password for root from 192.0.2.200 port 57953 ssh2
+Mar 10 12:05:04 web01 sshd[39405]: Connection closed by authenticating user root 192.0.2.200 port 57953 [preauth]
+Mar 10 13:11:42 files01 sshd[36242]: Accepted password for mlee from 10.20.0.121 port 39503 ssh2
+Mar 10 13:52:57 files01 sshd[57144]: Failed password for dkowalski from 10.20.0.120 port 50742 ssh2
+Mar 10 13:53:06 files01 sshd[26904]: Accepted password for dkowalski from 10.20.0.120 port 42264 ssh2
+Mar 10 13:58:00 vpn01 sshd[57450]: Invalid user pi from 198.51.100.9 port 37147
+Mar 10 13:58:02 vpn01 sshd[57450]: Failed password for invalid user pi from 198.51.100.9 port 37147 ssh2
+Mar 10 13:58:05 vpn01 sshd[57450]: Failed password for invalid user pi from 198.51.100.9 port 37147 ssh2
+Mar 10 13:58:07 vpn01 sshd[57450]: Connection closed by invalid user pi 198.51.100.9 port 37147 [preauth]
+Mar 10 15:00:02 vpn01 sshd[24528]: Connection closed by 10.20.0.25 port 55575 [preauth]
+Mar 10 15:00:35 web01 sshd[2324]: Connection closed by 10.20.0.25 port 50829 [preauth]
+Mar 10 15:18:13 web01 sshd[59633]: Failed password for root from 198.51.100.167 port 46116 ssh2
+Mar 10 15:18:15 web01 sshd[59633]: Connection closed by authenticating user root 198.51.100.167 port 46116 [preauth]
+Mar 10 15:35:23 vpn01 sshd[28615]: Failed password for root from 203.0.113.233 port 56885 ssh2
+Mar 10 15:35:26 vpn01 sshd[28615]: Connection closed by authenticating user root 203.0.113.233 port 56885 [preauth]
+Mar 10 16:24:19 web01 sshd[1483]: Invalid user www from 203.0.113.142 port 46847
+Mar 10 16:24:19 web01 sshd[1483]: Failed password for invalid user www from 203.0.113.142 port 46847 ssh2
+Mar 10 16:24:22 web01 sshd[1483]: Failed password for invalid user www from 203.0.113.142 port 46847 ssh2
+Mar 10 16:24:24 web01 sshd[1483]: Failed password for invalid user www from 203.0.113.142 port 46847 ssh2
+Mar 10 16:24:26 web01 sshd[1483]: Connection closed by invalid user www 203.0.113.142 port 46847 [preauth]
+Mar 10 16:28:54 web01 sshd[31700]: Connection closed by 198.51.100.244 port 36004 [preauth]
+Mar 10 17:23:48 vpn01 sshd[13384]: Invalid user demo from 203.0.113.233 port 41362
+Mar 10 17:23:49 vpn01 sshd[13384]: Failed password for invalid user demo from 203.0.113.233 port 41362 ssh2
+Mar 10 17:23:53 vpn01 sshd[13384]: Connection closed by invalid user demo 203.0.113.233 port 41362 [preauth]
+Mar 10 18:00:07 web01 sshd[26225]: Connection closed by 10.20.0.25 port 56810 [preauth]
+Mar 10 18:00:22 vpn01 sshd[58896]: Connection closed by 10.20.0.25 port 47662 [preauth]
+Mar 10 18:03:47 web01 sshd[47396]: Invalid user ftp from 198.51.100.167 port 46593
+Mar 10 18:03:49 web01 sshd[47396]: Failed password for invalid user ftp from 198.51.100.167 port 46593 ssh2
+Mar 10 18:03:53 web01 sshd[47396]: Connection closed by invalid user ftp 198.51.100.167 port 46593 [preauth]
+Mar 10 19:50:35 web01 sshd[11151]: Connection closed by 192.0.2.89 port 51998 [preauth]
+Mar 10 20:41:38 vpn01 sshd[47857]: Failed password for emarsh from 198.51.100.61 port 34056 ssh2
+Mar 10 20:41:53 vpn01 sshd[3543]: Accepted password for emarsh from 198.51.100.61 port 50152 ssh2
+Mar 10 21:00:14 vpn01 sshd[40447]: Connection closed by 10.20.0.25 port 57454 [preauth]
+Mar 10 21:00:19 web01 sshd[58108]: Connection closed by 10.20.0.25 port 40559 [preauth]
+Mar 10 21:32:30 vpn01 sshd[28456]: Failed password for root from 198.51.100.9 port 59764 ssh2
+Mar 10 21:32:35 vpn01 sshd[28456]: Failed password for root from 198.51.100.9 port 59764 ssh2
+Mar 10 21:32:38 vpn01 sshd[28456]: Failed password for root from 198.51.100.9 port 59764 ssh2
+Mar 10 21:32:43 vpn01 sshd[28456]: Connection closed by authenticating user root 198.51.100.9 port 59764 [preauth]
+Mar 10 22:35:06 web01 sshd[63081]: Invalid user backup from 192.0.2.89 port 41553
+Mar 10 22:35:07 web01 sshd[63081]: Failed password for invalid user backup from 192.0.2.89 port 41553 ssh2
+Mar 10 22:35:12 web01 sshd[63081]: Failed password for invalid user backup from 192.0.2.89 port 41553 ssh2
+Mar 10 22:35:16 web01 sshd[63081]: Connection closed by invalid user backup 192.0.2.89 port 41553 [preauth]
+Mar 11 00:00:15 web01 sshd[50637]: Connection closed by 10.20.0.25 port 37486 [preauth]
+Mar 11 00:00:22 vpn01 sshd[39187]: Connection closed by 10.20.0.25 port 60431 [preauth]
+Mar 11 00:31:58 vpn01 sshd[41712]: Connection closed by 192.0.2.253 port 56301 [preauth]
+Mar 11 01:07:22 web01 sshd[38716]: Failed password for root from 192.0.2.200 port 42340 ssh2
+Mar 11 01:07:27 web01 sshd[38716]: Connection closed by authenticating user root 192.0.2.200 port 42340 [preauth]
+Mar 11 01:30:43 files01 sshd[17619]: Accepted publickey for backup_svc from 10.20.0.40 port 54996 ssh2
+Mar 11 01:45:37 web01 sshd[1929]: Accepted publickey for backup_svc from 10.20.0.40 port 51709 ssh2
+Mar 11 03:00:27 web01 sshd[51569]: Connection closed by 10.20.0.25 port 35988 [preauth]
+Mar 11 03:00:28 vpn01 sshd[36812]: Connection closed by 10.20.0.25 port 39239 [preauth]
+Mar 11 03:54:06 web01 sshd[59197]: Invalid user ftpuser from 192.0.2.185 port 46193
+Mar 11 03:54:08 web01 sshd[59197]: Failed password for invalid user ftpuser from 192.0.2.185 port 46193 ssh2
+Mar 11 03:54:10 web01 sshd[59197]: Connection closed by invalid user ftpuser 192.0.2.185 port 46193 [preauth]
+Mar 11 06:00:05 vpn01 sshd[24958]: Connection closed by 10.20.0.25 port 55632 [preauth]
+Mar 11 06:00:12 web01 sshd[8667]: Connection closed by 10.20.0.25 port 50358 [preauth]
+Mar 11 06:28:40 vpn01 sshd[11306]: Failed password for admin from 192.0.2.108 port 57415 ssh2
+Mar 11 06:28:45 vpn01 sshd[11306]: Failed password for admin from 192.0.2.108 port 57415 ssh2
+Mar 11 06:28:50 vpn01 sshd[11306]: Failed password for admin from 192.0.2.108 port 57415 ssh2
+Mar 11 06:28:53 vpn01 sshd[11306]: Connection closed by authenticating user admin 192.0.2.108 port 57415 [preauth]
+Mar 11 06:51:01 vpn01 sshd[37259]: Connection closed by 192.0.2.191 port 47622 [preauth]
+Mar 11 07:11:18 vpn01 sshd[31530]: Failed password for root from 192.0.2.176 port 41319 ssh2
+Mar 11 07:11:21 vpn01 sshd[31530]: Failed password for root from 192.0.2.176 port 41319 ssh2
+Mar 11 07:11:24 vpn01 sshd[31530]: Connection closed by authenticating user root 192.0.2.176 port 41319 [preauth]
+Mar 11 08:02:55 vpn01 sshd[57202]: Invalid user temp from 192.0.2.176 port 52326
+Mar 11 08:02:57 vpn01 sshd[57202]: Failed password for invalid user temp from 192.0.2.176 port 52326 ssh2
+Mar 11 08:03:01 vpn01 sshd[57202]: Failed password for invalid user temp from 192.0.2.176 port 52326 ssh2
+Mar 11 08:03:04 vpn01 sshd[57202]: Failed password for invalid user temp from 192.0.2.176 port 52326 ssh2
+Mar 11 08:03:08 vpn01 sshd[57202]: Connection closed by invalid user temp 192.0.2.176 port 52326 [preauth]
+Mar 11 09:00:12 web01 sshd[9346]: Connection closed by 10.20.0.25 port 34933 [preauth]
+Mar 11 09:00:30 vpn01 sshd[37189]: Connection closed by 10.20.0.25 port 53365 [preauth]
+Mar 11 09:15:36 vpn01 sshd[16438]: Invalid user ftpuser from 198.51.100.9 port 45422
+Mar 11 09:15:36 vpn01 sshd[16438]: Failed password for invalid user ftpuser from 198.51.100.9 port 45422 ssh2
+Mar 11 09:15:38 vpn01 sshd[16438]: Connection closed by invalid user ftpuser 198.51.100.9 port 45422 [preauth]
+Mar 11 10:12:41 vpn01 sshd[20806]: Accepted password for dkowalski from 10.20.0.120 port 42526 ssh2
+Mar 11 11:38:43 vpn01 sshd[48656]: Accepted password for dkowalski from 10.20.0.120 port 51343 ssh2
+Mar 11 12:00:02 vpn01 sshd[30792]: Connection closed by 10.20.0.25 port 44028 [preauth]
+Mar 11 12:00:04 vpn01 sshd[28557]: Accepted password for dkowalski from 10.20.0.120 port 56253 ssh2
+Mar 11 12:00:24 web01 sshd[44597]: Connection closed by 10.20.0.25 port 47523 [preauth]
+Mar 11 13:05:41 vpn01 sshd[3405]: Connection closed by 192.0.2.108 port 60675 [preauth]
+Mar 11 13:21:14 web01 sshd[31503]: Failed password for root from 192.0.2.200 port 45104 ssh2
+Mar 11 13:21:19 web01 sshd[31503]: Connection closed by authenticating user root 192.0.2.200 port 45104 [preauth]
+Mar 11 13:28:38 vpn01 sshd[5336]: Failed password for root from 192.0.2.253 port 52052 ssh2
+Mar 11 13:28:43 vpn01 sshd[5336]: Connection closed by authenticating user root 192.0.2.253 port 52052 [preauth]
+Mar 11 13:34:35 web01 sshd[41702]: Invalid user backup from 203.0.113.38 port 33066
+Mar 11 13:34:37 web01 sshd[41702]: Failed password for invalid user backup from 203.0.113.38 port 33066 ssh2
+Mar 11 13:34:41 web01 sshd[41702]: Failed password for invalid user backup from 203.0.113.38 port 33066 ssh2
+Mar 11 13:34:45 web01 sshd[41702]: Connection closed by invalid user backup 203.0.113.38 port 33066 [preauth]
+Mar 11 13:45:56 vpn01 sshd[44569]: Accepted password for dkowalski from 10.20.0.120 port 54131 ssh2
+Mar 11 14:42:16 vpn01 sshd[27180]: Invalid user ftp from 192.0.2.108 port 53248
+Mar 11 14:42:18 vpn01 sshd[27180]: Failed password for invalid user ftp from 192.0.2.108 port 53248 ssh2
+Mar 11 14:42:23 vpn01 sshd[27180]: Failed password for invalid user ftp from 192.0.2.108 port 53248 ssh2
+Mar 11 14:42:27 vpn01 sshd[27180]: Connection closed by invalid user ftp 192.0.2.108 port 53248 [preauth]
+Mar 11 15:00:05 vpn01 sshd[2867]: Connection closed by 10.20.0.25 port 35981 [preauth]
+Mar 11 15:00:38 web01 sshd[4589]: Connection closed by 10.20.0.25 port 35993 [preauth]
+Mar 11 15:31:37 web01 sshd[32669]: Invalid user user from 192.0.2.185 port 59902
+Mar 11 15:31:38 web01 sshd[32669]: Failed password for invalid user user from 192.0.2.185 port 59902 ssh2
+Mar 11 15:31:40 web01 sshd[32669]: Connection closed by invalid user user 192.0.2.185 port 59902 [preauth]
+Mar 11 16:17:21 web01 sshd[20379]: Failed password for root from 203.0.113.38 port 51068 ssh2
+Mar 11 16:17:25 web01 sshd[20379]: Failed password for root from 203.0.113.38 port 51068 ssh2
+Mar 11 16:17:30 web01 sshd[20379]: Connection closed by authenticating user root 203.0.113.38 port 51068 [preauth]
+Mar 11 16:51:33 web01 sshd[22022]: Invalid user deploy from 203.0.113.74 port 51590
+Mar 11 16:51:34 web01 sshd[22022]: Failed password for invalid user deploy from 203.0.113.74 port 51590 ssh2
+Mar 11 16:51:39 web01 sshd[22022]: Failed password for invalid user deploy from 203.0.113.74 port 51590 ssh2
+Mar 11 16:51:42 web01 sshd[22022]: Failed password for invalid user deploy from 203.0.113.74 port 51590 ssh2
+Mar 11 16:51:46 web01 sshd[22022]: Connection closed by invalid user deploy 203.0.113.74 port 51590 [preauth]
+Mar 11 17:01:56 web01 sshd[27360]: Failed password for admin from 198.51.100.37 port 59457 ssh2
+Mar 11 17:02:00 web01 sshd[27360]: Failed password for admin from 198.51.100.37 port 59457 ssh2
+Mar 11 17:02:05 web01 sshd[27360]: Failed password for admin from 198.51.100.37 port 59457 ssh2
+Mar 11 17:02:07 web01 sshd[27360]: Connection closed by authenticating user admin 198.51.100.37 port 59457 [preauth]
+Mar 11 17:02:49 vpn01 sshd[56939]: Failed password for root from 192.0.2.187 port 48130 ssh2
+Mar 11 17:02:53 vpn01 sshd[56939]: Failed password for root from 192.0.2.187 port 48130 ssh2
+Mar 11 17:02:55 vpn01 sshd[56939]: Connection closed by authenticating user root 192.0.2.187 port 48130 [preauth]
+Mar 11 17:04:09 web01 sshd[49761]: Invalid user service from 203.0.113.74 port 41622
+Mar 11 17:04:09 web01 sshd[49761]: Failed password for invalid user service from 203.0.113.74 port 41622 ssh2
+Mar 11 17:04:12 web01 sshd[49761]: Failed password for invalid user service from 203.0.113.74 port 41622 ssh2
+Mar 11 17:04:15 web01 sshd[49761]: Failed password for invalid user service from 203.0.113.74 port 41622 ssh2
+Mar 11 17:04:19 web01 sshd[49761]: Connection closed by invalid user service 203.0.113.74 port 41622 [preauth]
+Mar 11 17:05:30 web01 sshd[39535]: Invalid user web from 203.0.113.38 port 57203
+Mar 11 17:05:32 web01 sshd[39535]: Failed password for invalid user web from 203.0.113.38 port 57203 ssh2
+Mar 11 17:05:35 web01 sshd[39535]: Connection closed by invalid user web 203.0.113.38 port 57203 [preauth]
+Mar 11 17:54:50 web01 sshd[29181]: Failed password for root from 198.51.100.37 port 54676 ssh2
+Mar 11 17:54:53 web01 sshd[29181]: Connection closed by authenticating user root 198.51.100.37 port 54676 [preauth]
+Mar 11 18:00:13 vpn01 sshd[34608]: Connection closed by 10.20.0.25 port 43528 [preauth]
+Mar 11 18:00:28 web01 sshd[37891]: Connection closed by 10.20.0.25 port 41866 [preauth]
+Mar 11 19:37:55 vpn01 sshd[34661]: Accepted password for mlee from 198.51.100.62 port 47218 ssh2
+Mar 11 20:20:27 vpn01 sshd[61056]: Invalid user guest from 192.0.2.187 port 55781
+Mar 11 20:20:28 vpn01 sshd[61056]: Failed password for invalid user guest from 192.0.2.187 port 55781 ssh2
+Mar 11 20:20:31 vpn01 sshd[61056]: Connection closed by invalid user guest 192.0.2.187 port 55781 [preauth]
+Mar 11 21:00:21 vpn01 sshd[28109]: Connection closed by 10.20.0.25 port 45158 [preauth]
+Mar 11 21:00:35 web01 sshd[58699]: Connection closed by 10.20.0.25 port 41335 [preauth]
+Mar 11 21:07:35 web01 sshd[13325]: Invalid user support from 198.51.100.37 port 46393
+Mar 11 21:07:36 web01 sshd[13325]: Failed password for invalid user support from 198.51.100.37 port 46393 ssh2
+Mar 11 21:07:41 web01 sshd[13325]: Failed password for invalid user support from 198.51.100.37 port 46393 ssh2
+Mar 11 21:07:44 web01 sshd[13325]: Connection closed by invalid user support 198.51.100.37 port 46393 [preauth]
+Mar 11 21:15:18 web01 sshd[22960]: Invalid user deploy from 203.0.113.74 port 60862
+Mar 11 21:15:19 web01 sshd[22960]: Failed password for invalid user deploy from 203.0.113.74 port 60862 ssh2
+Mar 11 21:15:23 web01 sshd[22960]: Failed password for invalid user deploy from 203.0.113.74 port 60862 ssh2
+Mar 11 21:15:27 web01 sshd[22960]: Connection closed by invalid user deploy 203.0.113.74 port 60862 [preauth]
+Mar 11 21:39:17 vpn01 sshd[61952]: Failed password for kvaughn from 198.51.100.150 port 38687 ssh2
+Mar 11 21:39:38 vpn01 sshd[61832]: Accepted password for kvaughn from 198.51.100.150 port 50864 ssh2
+Mar 11 21:44:00 vpn01 sshd[6068]: Connection closed by 198.51.100.9 port 60572 [preauth]
+Mar 11 22:38:40 vpn01 sshd[11578]: Invalid user sysadmin from 192.0.2.187 port 38888
+Mar 11 22:38:42 vpn01 sshd[11578]: Failed password for invalid user sysadmin from 192.0.2.187 port 38888 ssh2
+Mar 11 22:38:46 vpn01 sshd[11578]: Failed password for invalid user sysadmin from 192.0.2.187 port 38888 ssh2
+Mar 11 22:38:50 vpn01 sshd[11578]: Failed password for invalid user sysadmin from 192.0.2.187 port 38888 ssh2
+Mar 11 22:38:52 vpn01 sshd[11578]: Connection closed by invalid user sysadmin 192.0.2.187 port 38888 [preauth]
+Mar 12 00:00:03 vpn01 sshd[63630]: Connection closed by 10.20.0.25 port 46447 [preauth]
+Mar 12 00:00:15 web01 sshd[56227]: Connection closed by 10.20.0.25 port 34332 [preauth]
+Mar 12 01:21:55 vpn01 sshd[40526]: Invalid user test from 192.0.2.108 port 58042
+Mar 12 01:21:56 vpn01 sshd[40526]: Failed password for invalid user test from 192.0.2.108 port 58042 ssh2
+Mar 12 01:21:59 vpn01 sshd[40526]: Connection closed by invalid user test 192.0.2.108 port 58042 [preauth]
+Mar 12 01:30:37 files01 sshd[48734]: Accepted publickey for backup_svc from 10.20.0.40 port 37957 ssh2
+Mar 12 01:34:42 vpn01 sshd[22976]: Failed password for admin from 203.0.113.238 port 57658 ssh2
+Mar 12 01:34:44 vpn01 sshd[22976]: Failed password for admin from 203.0.113.238 port 57658 ssh2
+Mar 12 01:34:46 vpn01 sshd[22976]: Failed password for admin from 203.0.113.238 port 57658 ssh2
+Mar 12 01:34:48 vpn01 sshd[22976]: Connection closed by authenticating user admin 203.0.113.238 port 57658 [preauth]
+Mar 12 01:43:47 web01 sshd[5370]: Connection closed by 192.0.2.151 port 39324 [preauth]
+Mar 12 01:45:01 web01 sshd[9530]: Accepted publickey for backup_svc from 10.20.0.40 port 36077 ssh2
+Mar 12 02:34:46 web01 sshd[43197]: Connection closed by 198.51.100.50 port 54338 [preauth]
+Mar 12 03:00:06 web01 sshd[18974]: Connection closed by 10.20.0.25 port 43469 [preauth]
+Mar 12 03:00:23 vpn01 sshd[50296]: Connection closed by 10.20.0.25 port 59967 [preauth]
+Mar 12 03:18:37 web01 sshd[23738]: Failed password for admin from 192.0.2.143 port 57910 ssh2
+Mar 12 03:18:41 web01 sshd[23738]: Failed password for admin from 192.0.2.143 port 57910 ssh2
+Mar 12 03:18:44 web01 sshd[23738]: Connection closed by authenticating user admin 192.0.2.143 port 57910 [preauth]
+Mar 12 04:11:22 vpn01 sshd[9230]: Failed password for admin from 192.0.2.108 port 34684 ssh2
+Mar 12 04:11:24 vpn01 sshd[9230]: Failed password for admin from 192.0.2.108 port 34684 ssh2
+Mar 12 04:11:26 vpn01 sshd[9230]: Connection closed by authenticating user admin 192.0.2.108 port 34684 [preauth]
+Mar 12 04:22:15 vpn01 sshd[29078]: Connection closed by 203.0.113.76 port 44718 [preauth]
+Mar 12 04:28:13 web01 sshd[63791]: Failed password for admin from 203.0.113.124 port 43750 ssh2
+Mar 12 04:28:17 web01 sshd[63791]: Failed password for admin from 203.0.113.124 port 43750 ssh2
+Mar 12 04:28:22 web01 sshd[63791]: Failed password for admin from 203.0.113.124 port 43750 ssh2
+Mar 12 04:28:26 web01 sshd[63791]: Connection closed by authenticating user admin 203.0.113.124 port 43750 [preauth]
+Mar 12 05:30:17 web01 sshd[32620]: Invalid user guest from 198.51.100.6 port 42566
+Mar 12 05:30:19 web01 sshd[32620]: Failed password for invalid user guest from 198.51.100.6 port 42566 ssh2
+Mar 12 05:30:22 web01 sshd[32620]: Connection closed by invalid user guest 198.51.100.6 port 42566 [preauth]
+Mar 12 05:33:56 web01 sshd[9078]: Failed password for root from 203.0.113.72 port 33266 ssh2
+Mar 12 05:34:01 web01 sshd[9078]: Connection closed by authenticating user root 203.0.113.72 port 33266 [preauth]
+Mar 12 06:00:05 web01 sshd[23951]: Connection closed by 10.20.0.25 port 47346 [preauth]
+Mar 12 06:00:26 vpn01 sshd[28365]: Connection closed by 10.20.0.25 port 45826 [preauth]
+Mar 12 06:06:51 web01 sshd[47422]: Connection closed by 198.51.100.100 port 38227 [preauth]
+Mar 12 06:16:28 vpn01 sshd[36031]: Invalid user deploy from 192.0.2.108 port 39669
+Mar 12 06:16:30 vpn01 sshd[36031]: Failed password for invalid user deploy from 192.0.2.108 port 39669 ssh2
+Mar 12 06:16:33 vpn01 sshd[36031]: Failed password for invalid user deploy from 192.0.2.108 port 39669 ssh2
+Mar 12 06:16:37 vpn01 sshd[36031]: Failed password for invalid user deploy from 192.0.2.108 port 39669 ssh2
+Mar 12 06:16:40 vpn01 sshd[36031]: Connection closed by invalid user deploy 192.0.2.108 port 39669 [preauth]
+Mar 12 07:30:18 web01 sshd[21727]: Failed password for root from 198.51.100.100 port 49874 ssh2
+Mar 12 07:30:22 web01 sshd[21727]: Failed password for root from 198.51.100.100 port 49874 ssh2
+Mar 12 07:30:27 web01 sshd[21727]: Failed password for root from 198.51.100.100 port 49874 ssh2
+Mar 12 07:30:30 web01 sshd[21727]: Connection closed by authenticating user root 198.51.100.100 port 49874 [preauth]
+Mar 12 07:34:14 web01 sshd[2520]: Invalid user pi from 198.51.100.247 port 52816
+Mar 12 07:34:15 web01 sshd[2520]: Failed password for invalid user pi from 198.51.100.247 port 52816 ssh2
+Mar 12 07:34:17 web01 sshd[2520]: Failed password for invalid user pi from 198.51.100.247 port 52816 ssh2
+Mar 12 07:34:21 web01 sshd[2520]: Failed password for invalid user pi from 198.51.100.247 port 52816 ssh2
+Mar 12 07:34:25 web01 sshd[2520]: Connection closed by invalid user pi 198.51.100.247 port 52816 [preauth]
+Mar 12 07:39:17 web01 sshd[40284]: Invalid user dev from 192.0.2.110 port 57152
+Mar 12 07:39:17 web01 sshd[40284]: Failed password for invalid user dev from 192.0.2.110 port 57152 ssh2
+Mar 12 07:39:22 web01 sshd[40284]: Connection closed by invalid user dev 192.0.2.110 port 57152 [preauth]
+Mar 12 07:51:34 web01 sshd[53745]: Failed password for admin from 203.0.113.121 port 36528 ssh2
+Mar 12 07:51:36 web01 sshd[53745]: Connection closed by authenticating user admin 203.0.113.121 port 36528 [preauth]
+Mar 12 08:19:29 vpn01 sshd[13283]: Invalid user sysadmin from 203.0.113.247 port 38128
+Mar 12 08:19:30 vpn01 sshd[13283]: Failed password for invalid user sysadmin from 203.0.113.247 port 38128 ssh2
+Mar 12 08:19:32 vpn01 sshd[13283]: Connection closed by invalid user sysadmin 203.0.113.247 port 38128 [preauth]
+Mar 12 08:21:06 vpn01 sshd[30644]: Accepted password for dkowalski from 10.20.0.120 port 56421 ssh2
+Mar 12 08:30:34 web01 sshd[12564]: Failed password for root from 192.0.2.200 port 47833 ssh2
+Mar 12 08:30:36 web01 sshd[12564]: Connection closed by authenticating user root 192.0.2.200 port 47833 [preauth]
+Mar 12 08:51:15 web01 sshd[28981]: Invalid user operat
+Mar 12 08:51:17 web01 sshd[28981]: Failed password for invalid user operator from 192.0.2.143 port 43200 ssh2
+Mar 12 08:51:22 web01 sshd[28981]: Connection closed by invalid user operator 192.0.2.143 port 43200 [preauth]
+Mar 12 08:58:58 web01 sshd[33079]: Invalid user temp from 192.0.2.143 port 58818
+Mar 12 08:58:58 web01 sshd[33079]: Failed password for invalid user temp from 192.0.2.143 port 58818 ssh2
+Mar 12 08:59:02 web01 sshd[33079]: Failed password for invalid user temp from 192.0.2.143 port 58818 ssh2
+Mar 12 08:59:07 web01 sshd[33079]: Failed password for invalid user temp from 192.0.2.143 port 58818 ssh2
+Mar 12 08:59:11 web01 sshd[33079]: Connection closed by invalid user temp 192.0.2.143 port 58818 [preauth]
+Mar 12 09:00:36 web01 sshd[25177]: Connection closed by 10.20.0.25 port 56653 [preauth]
+Mar 12 09:00:38 vpn01 sshd[50127]: Connection closed by 10.20.0.25 port 33009 [preauth]
+Mar 12 09:30:08 vpn01 sshd[58369]: Accepted password for dkowalski from 10.20.0.120 port 56109 ssh2
+Mar 12 09:36:07 web01 sshd[49632]: Failed password for root from 203.0.113.121 port 47356 ssh2
+Mar 12 09:36:11 web01 sshd[49632]: Failed password for root from 203.0.113.121 port 47356 ssh2
+Mar 12 09:36:16 web01 sshd[49632]: Connection closed by authenticating user root 203.0.113.121 port 47356 [preauth]
+Mar 12 09:53:22 vpn01 sshd[8662]: Failed password for root from 192.0.2.135 port 43584 ssh2
+Mar 12 09:53:27 vpn01 sshd[8662]: Connection closed by authenticating user root 192.0.2.135 port 43584 [preauth]
+Mar 12 10:05:52 vpn01 sshd[28449]: Invalid user user from 203.0.113.238 port 40020
+Mar 12 10:05:54 vpn01 sshd[28449]: Failed password for invalid user user from 203.0.113.238 port 40020 ssh2
+Mar 12 10:05:58 vpn01 sshd[28449]: Connection closed by invalid user user 203.0.113.238 port 40020 [preauth]
+Mar 12 10:39:56 web01 sshd[37572]: Failed password for root from 198.51.100.247 port 34925 ssh2
+Mar 12 10:39:58 web01 sshd[37572]: Failed password for root from 198.51.100.247 port 34925 ssh2
+Mar 12 10:40:03 web01 sshd[37572]: Failed password for root from 198.51.100.247 port 34925 ssh2
+Mar 12 10:40:05 web01 sshd[37572]: Connection closed by authenticating user root 198.51.100.247 port 34925 [preauth]
+Mar 12 11:29:06 web01 sshd[1532]: Failed password for root from 203.0.113.72 port 52901 ssh2
+Mar 12 11:29:09 web01 sshd[1532]: Failed password for root from 203.0.113.72 port 52901 ssh2
+Mar 12 11:29:14 web01 sshd[1532]: Failed password for root from 203.0.113.72 port 52901 ssh2
+Mar 12 11:29:16 web01 sshd[1532]: Connection closed by authenticating user root 203.0.113.72 port 52901 [preauth]
+Mar 12 12:00:14 web01 sshd[41282]: Connection closed by 10.20.0.25 port 38591 [preauth]
+Mar 12 12:00:37 vpn01 sshd[14339]: Connection closed by 10.20.0.25 port 49916 [preauth]
+Mar 12 12:27:54 vpn01 sshd[32111]: Accepted password for dkowalski from 10.20.0.120 port 51114 ssh2
+Mar 12 13:27:45 web01 sshd[19797]: Connection closed by 198.51.100.247 port 33093 [preauth]
+Mar 12 14:32:53 web01 sshd[14023]: Invalid user office from 198.51.100.6 port 60460
+Mar 12 14:32:54 web01 sshd[14023]: Failed password for invalid user office from 198.51.100.6 port 60460 ssh2
+Mar 12 14:32:56 web01 sshd[14023]: Connection closed by invalid user office 198.51.100.6 port 60460 [preauth]
+Mar 12 15:00:24 web01 sshd[3243]: Connection closed by 10.20.0.25 port 57179 [preauth]
+Mar 12 15:00:32 vpn01 sshd[17516]: Connection closed by 10.20.0.25 port 49550 [preauth]
+Mar 12 15:08:17 vpn01 sshd[55118]: Failed password for root from 203.0.113.238 port 41918 ssh2
+Mar 12 15:08:19 vpn01 sshd[55118]: Failed password for root from 203.0.113.238 port 41918 ssh2
+Mar 12 15:08:22 vpn01 sshd[55118]: Connection closed by authenticating user root 203.0.113.238 port 41918 [preauth]
+Mar 12 16:21:37 backup01 sshd[41469]: Accepted password for mlee from 10.20.0.121 port 50946 ssh2
+Mar 12 16:49:34 web01 sshd[39645]: Failed password for root from 192.0.2.151 port 37140 ssh2
+Mar 12 16:49:39 web01 sshd[39645]: Failed password for root from 192.0.2.151 port 37140 ssh2
+Mar 12 16:49:42 web01 sshd[39645]: Connection closed by authenticating user root 192.0.2.151 port 37140 [preauth]
+Mar 12 16:51:16 vpn01 sshd[30983]: Connection closed by 203.0.113.247 port 39420 [preauth]
+Mar 12 17:05:35 web01 sshd[41714]: Failed password for root from 198.51.100.38 port 33537 ssh2
+Mar 12 17:05:39 web01 sshd[41714]: Connection closed by authenticating user root 198.51.100.38 port 33537 [preauth]
+Mar 12 18:00:13 vpn01 sshd[63302]: Connection closed by 10.20.0.25 port 34294 [preauth]
+Mar 12 18:00:33 web01 sshd[34612]: Connection closed by 10.20.0.25 port 48228 [preauth]
+Mar 12 18:33:39 vpn01 sshd[39926]: Accepted password for vhale from 198.51.100.66 port 46785 ssh2
+Mar 12 18:54:54 web01 sshd[51236]: Failed password for root from 192.0.2.200 port 33679 ssh2
+Mar 12 18:54:58 web01 sshd[51236]: Connection closed by authenticating user root 192.0.2.200 port 33679 [preauth]
+Mar 12 19:30:06 vpn01 sshd[53927]: Connection closed by 192.0.2.135 port 38636 [preauth]
+Mar 12 20:22:04 web01 sshd[47128]: Invalid user sysadmin from 198.51.100.100 port 59123
+Mar 12 20:22:06 web01 sshd[47128]: Failed password for invalid user sysadmin from 198.51.100.100 port 59123 ssh2
+Mar 12 20:22:11 web01 sshd[47128]: Failed password for invalid user sysadmin from 198.51.100.100 port 59123 ssh2
+Mar 12 20:22:13 web01 sshd[47128]: Connection closed by invalid user sysadmin 198.51.100.100 port 59123 [preauth]
+Mar 12 20:34:51 vpn01 sshd[33860]: Accepted password for emarsh from 198.51.100.61 port 57660 ssh2
+Mar 12 21:00:34 web01 sshd[32728]: Connection closed by 10.20.0.25 port 53795 [preauth]
+Mar 12 21:00:35 vpn01 sshd[16442]: Connection closed by 10.20.0.25 port 52704 [preauth]
+Mar 12 21:09:06 vpn01 sshd[52205]: Failed password for root from 203.0.113.76 port 41201 ssh2
+Mar 12 21:09:10 vpn01 sshd[52205]: Failed password for root from 203.0.113.76 port 41201 ssh2
+Mar 12 21:09:14 vpn01 sshd[52205]: Connection closed by authenticating user root 203.0.113.76 port 41201 [preauth]
+Mar 12 22:29:44 web01 sshd[3423]: Connection closed by 192.0.2.110 port 45222 [preauth]
+Mar 12 23:00:05 vpn01 sshd[52695]: Connection closed by 198.51.100.109 port 35515 [preauth]
+Mar 12 23:01:31 web01 sshd[16271]: Connection closed by 192.0.2.89 port 42922 [preauth]
+Mar 12 23:10:20 vpn01 sshd[53530]: Failed password for tbanks from 203.0.113.99 port 52111 ssh2
+Mar 12 23:10:24 vpn01 sshd[53530]: Failed password for tbanks from 203.0.113.99 port 52111 ssh2
+Mar 12 23:10:28 vpn01 sshd[53530]: Failed password for tbanks from 203.0.113.99 port 52111 ssh2
+Mar 12 23:10:31 vpn01 sshd[53530]: Failed password for tbanks from 203.0.113.99 port 52111 ssh2
+Mar 12 23:10:34 vpn01 sshd[53530]: Failed password for tbanks from 203.0.113.99 port 52111 ssh2
+Mar 12 23:10:41 vpn01 sshd[53530]: Connection closed by authenticating user tbanks 203.0.113.99 port 52111 [preauth]
+Mar 12 23:11:31 vpn01 sshd[14987]: Failed password for tbanks from 203.0.113.99 port 53919 ssh2
+Mar 12 23:11:37 vpn01 sshd[14987]: Failed password for tbanks from 203.0.113.99 port 53919 ssh2
+
+Mar 12 23:11:40 vpn01 sshd[14987]: Failed password for tbanks from 203.0.113.99 port 53919 ssh2
+Mar 12 23:11:45 vpn01 sshd[14987]: Connection closed by authenticating user tbanks 203.0.113.99 port 53919 [preauth]
+Mar 12 23:12:53 vpn01 sshd[56765]: Failed password for tbanks from 203.0.113.99 port 58518 ssh2
+Mar 12 23:12:56 vpn01 sshd[56765]: Failed password for tbanks from 203.0.113.99 port 58518 ssh2
+Mar 12 23:13:02 vpn01 sshd[56765]: Failed password for tbanks from 203.0.113.99 port 58518 ssh2
+Mar 12 23:13:09 vpn01 sshd[56765]: Failed password for tbanks from 203.0.113.99 port 58518 ssh2
+Mar 12 23:13:16 vpn01 sshd[56765]: Connection closed by authenticating user tbanks 203.0.113.99 port 58518 [preauth]
+Mar 12 23:14:04 vpn01 sshd[28067]: Failed password for tbanks from 203.0.113.99 port 48663 ssh2
+Mar 12 23:14:07 vpn01 sshd[28067]: Failed password for tbanks from 203.0.113.99 port 48663 ssh2
+Mar 12 23:14:14 vpn01 sshd[28067]: Failed password for tbanks from 203.0.113.99 port 48663 ssh2
+Mar 12 23:14:18 vpn01 sshd[28067]: Failed password for tbanks from 203.0.113.99 port 48663 ssh2
+Mar 12 23:14:22 vpn01 sshd[28067]: Failed password for tbanks from 203.0.113.99 port 48663 ssh2
+Mar 12 23:14:28 vpn01 sshd[28067]: Connection closed by authenticating user tbanks 203.0.113.99 port 48663 [preauth]
+Mar 12 23:15:27 vpn01 sshd[62709]: Failed password for tbanks from 203.0.113.99 port 56703 ssh2
+Mar 12 23:15:32 vpn01 sshd[62709]: Failed password for tbanks from 203.0.113.99 port 56703 ssh2
+Mar 12 23:15:37 vpn01 sshd[62709]: Failed password for tbanks from 203.0.113.99 port 56703 ssh2
+Mar 12 23:15:44 vpn01 sshd[62709]: Failed password for tbanks from 203.0.113.99 port 56703 ssh2
+Mar 12 23:15:51 vpn01 sshd[62709]: Failed password for tbanks from 203.0.113.99 port 56703 ssh2
+Mar 12 23:15:56 vpn01 sshd[62709]: Connection closed by authenticating user tbanks 203.0.113.99 port 56703 [preauth]
+Mar 12 23:17:07 vpn01 sshd[12454]: Failed password for tbanks from 203.0.113.99 port 52427 ssh2
+Mar 12 23:17:13 vpn01 sshd[12454]: Failed password for tbanks from 203.0.113.99 port 52427 ssh2
+Mar 12 23:17:20 vpn01 sshd[12454]: Failed password for tbanks from 203.0.113.99 port 52427 ssh2
+Mar 12 23:17:23 vpn01 sshd[12454]: Failed password for tbanks from 203.0.113.99 port 52427 ssh2
+Mar 12 23:17:29 vpn01 sshd[12454]: Connection closed by authenticating user tbanks 203.0.113.99 port 52427 [preauth]
+Mar 12 23:18:40 vpn01 sshd[43550]: Failed password for tbanks from 203.0.113.99 port 45586 ssh2
+Mar 12 23:18:46 vpn01 sshd[43550]: Failed password for tbanks from 203.0.113.99 port 45586 ssh2
+Mar 12 23:18:50 vpn01 sshd[43550]: Failed password for tbanks from 203.0.113.99 port 45586 ssh2
+Mar 12 23:18:53 vpn01 sshd[43550]: Failed password for tbanks from 203.0.113.99 port 45586 ssh2
+Mar 12 23:18:57 vpn01 sshd[43550]: Connection closed by authenticating user tbanks 203.0.113.99 port 45586 [preauth]
+Mar 12 23:19:44 vpn01 sshd[1965]: Failed password for tbanks from 203.0.113.99 port 58891 ssh2
+Mar 12 23:19:47 vpn01 sshd[1965]: Failed password for tbanks from 203.0.113.99 port 58891 ssh2
+Mar 12 23:19:51 vpn01 sshd[1965]: Failed password for tbanks from 203.0.113.99 port 58891 ssh2
+Mar 12 23:19:57 vpn01 sshd[1965]: Connection closed by authenticating user tbanks 203.0.113.99 port 58891 [preauth]
+Mar 12 23:20:49 vpn01 sshd[47697]: Failed password for tbanks from 203.0.113.99 port 46874 ssh2
+Mar 12 23:20:53 vpn01 sshd[47697]: Failed password for tbanks from 203.0.113.99 port 46874 ssh2
+Mar 12 23:20:58 vpn01 sshd[47697]: Failed password for tbanks from 203.0.113.99 port 46874 ssh2
+Mar 12 23:21:05 vpn01 sshd[47697]: Failed password for tbanks from 203.0.113.99 port 46874 ssh2
+Mar 12 23:21:11 vpn01 sshd[47697]: Connection closed by authenticating user tbanks 203.0.113.99 port 46874 [preauth]
+Mar 12 23:22:23 vpn01 sshd[62600]: Failed password for tbanks from 203.0.113.99 port 41067 ssh2
+Mar 12 23:22:30 vpn01 sshd[62600]: Connection closed by authenticating user tbanks 203.0.113.99 port 41067 [preauth]
+Mar 12 23:23:41 vpn01 sshd[47549]: Accepted password for tbanks from 203.0.113.99 port 58205 ssh2
+Mar 12 23:28:11 vpn01 sshd[6036]: Failed password for root from 203.0.113.247 port 38891 ssh2
+Mar 12 23:28:13 vpn01 sshd[6036]: Failed password for root from 203.0.113.247 port 38891 ssh2
+Mar 12 23:28:15 vpn01 sshd[6036]: Connection closed by authenticating user root 203.0.113.247 port 38891 [preauth]
+Mar 12 23:28:55 vpn01 sshd[28875]: Invalid user backup from 192.0.2.135 port 58217
+Mar 12 23:28:56 vpn01 sshd[28875]: Failed password for invalid user backup from 192.0.2.135 port 58217 ssh2
+Mar 12 23:28:59 vpn01 sshd[28875]: Failed password for invalid user backup from 192.0.2.135 port 58217 ssh2
+Mar 12 23:29:01 vpn01 sshd[28875]: Failed password for invalid user backup from 192.0.2.135 port 58217 ssh2
+Mar 12 23:29:03 vpn01 sshd[28875]: Connection closed by invalid user backup 192.0.2.135 port 58217 [preauth]
+Mar 13 00:00:31 vpn01 sshd[15482]: Connection closed by 10.20.0.25 port 40563 [preauth]
+Mar 13 00:00:32 web01 sshd[37383]: Connection closed by 10.20.0.25 port 33599 [preauth]
+Mar 13 00:11:21 vpn01 sshd[49494]: Failed password for root from 192.0.2.176 port 53333 ssh2
+Mar 13 00:11:23 vpn01 sshd[49494]: Failed password for root from 192.0.2.176 port 53333 ssh2
+Mar 13 00:11:28 vpn01 sshd[49494]: Connection closed by authenticating user root 192.0.2.176 port 53333 [preauth]
+Mar 13 00:21:08 files01 sshd[4135]: Accepted password for tbanks from 10.20.0.240 port 43629 ssh2
+Mar 13 01:30:06 files01 sshd[31718]: Accepted publickey for backup_svc from 10.20.0.40 port 43179 ssh2
+Mar 13 01:36:11 web01 sshd[60391]: Failed password for root from 192.0.2.200 port 43362 ssh2
+Mar 13 01:36:13 web01 sshd[60391]: Connection closed by authenticating user root 192.0.2.200 port 43362 [preauth]
+Mar 13 01:45:09 web01 sshd[35153]: Accepted publickey for backup_svc from 10.20.0.40 port 53963 ssh2
+Mar 13 01:52:15 vpn01 sshd[26166]: Invalid user www from 198.51.100.101 port 49043
+Mar 13 01:52:15 vpn01 sshd[26166]: Failed password for invalid user www from 198.51.100.101 port 49043 ssh2
+Mar 13 01:52:20 vpn01 sshd[26166]: Failed password for invalid user www from 198.51.100.101 port 49043 ssh2
+Mar 13 01:52:22 vpn01 sshd[26166]: Connection closed by invalid user www 198.51.100.101 port 49043 [preauth]
+Mar 13 02:18:55 web01 sshd[37672]: Invalid user training from 203.0.113.59 port 57274
+Mar 13 02:18:56 web01 sshd[37672]: Failed password for invalid user training from 203.0.113.59 port 57274 ssh2
+Mar 13 02:19:00 web01 sshd[37672]: Failed password for invalid user training from 203.0.113.59 port 57274 ssh2
+Mar 13 02:19:03 web01 sshd[37672]: Connection closed by invalid user training 203.0.113.59 port 57274 [preauth]
+Mar 13 02:28:21 web01 sshd[37743]: Failed password for root from 192.0.2.151 port 38850 ssh2
+Mar 13 02:28:25 web01 sshd[37743]: Failed password for root from 192.0.2.151 port 38850 ssh2
+Mar 13 02:28:29 web01 sshd[37743]: Failed password for root from 192.0.2.151 port 38850 ssh2
+Mar 13 02:28:32 web01 sshd[37743]: Connection closed by authenticating user root 192.0.2.151 port 38850 [preauth]
+Mar 13 02:32:51 web01 sshd[22670]: Invalid user web from 192.0.2.105 port 48324
+Mar 13 02:32:51 web01 sshd[22670]: Failed password for invalid user web from 192.0.2.105 port 48324 ssh2
+Mar 13 02:32:55 web01 sshd[22670]: Failed password for invalid user web from 192.0.2.105 port 48324 ssh2
+Mar 13 02:32:57 web01 sshd[22670]: Connection closed by invalid user web 192.0.2.105 port 48324 [preauth]
+Mar 13 03:00:22 web01 sshd[21623]: Connection closed by 10.20.0.25 port 38907 [preauth]
+Mar 13 03:00:31 vpn01 sshd[24551]: Connection closed by 10.20.0.25 port 52558 [preauth]
+Mar 13 03:04:58 web01 sshd[14161]: Invalid user git from 192.0.2.151 port 35577
+Mar 13 03:04:59 web01 sshd[14161]: Failed password for invalid user git from 192.0.2.151 port 35577 ssh2
+Mar 13 03:05:04 web01 sshd[14161]: Failed password for invalid user git from 192.0.2.151 port 35577 ssh2
+Mar 13 03:05:08 web01 sshd[14161]: Connection closed by invalid user git 192.0.2.151 port 35577 [preauth]
+Mar 13 04:50:20 web01 sshd[21545]: Failed password for root from 192.0.2.105 port 56259 ssh2
+Mar 13 04:50:22 web01 sshd[21545]: Failed password for root from 192.0.2.105 port 56259 ssh2
+Mar 13 04:50:27 web01 sshd[21545]: Failed password for root from 192.0.2.105 port 56259 ssh2
+Mar 13 04:50:29 web01 sshd[21545]: Connection closed by authenticating user root 192.0.2.105 port 56259 [preauth]
+Mar 13 05:11:23 web01 sshd[21971]: Invalid user user from 203.0.113.44 port 38895
+Mar 13 05:11:25 web01 sshd[21971]: Failed password for invalid user user from 203.0.113.44 port 38895 ssh2
+Mar 13 05:11:28 web01 sshd[21971]: Failed password for invalid user user from 203.0.113.44 port 38895 ssh2
+Mar 13 05:11:31 web01 sshd[21971]: Connection closed by invalid user user 203.0.113.44 port 38895 [preauth]
+Mar 13 06:00:32 vpn01 sshd[37297]: Connection closed by 10.20.0.25 port 50698 [preauth]
+Mar 13 06:00:34 web01 sshd[33378]: Connection closed by 10.20.0.25 port 56820 [preauth]
+Mar 13 09:00:14 web01 sshd[50303]: Connection closed by 10.20.0.25 port 44117 [preauth]
+Mar 13 09:00:17 vpn01 sshd[1799]: Connection closed by 10.20.0.25 port 51544 [preauth]
+Mar 13 10:13:09 web01 sshd[16202]: Connection closed by 192.0.2.151 port 59490 [preauth]
+Mar 13 10:15:45 web01 sshd[45627]: Failed password for root from 192.0.2.200 port 59912 ssh2
+Mar 13 10:15:50 web01 sshd[45627]: Connection closed by authenticating user root 192.0.2.200 port 59912 [preauth]
+Mar 13 10:39:51 vpn01 sshd[33798]: Invalid user support from 203.0.113.86 port 41187
+Mar 13 10:39:52 vpn01 sshd[33798]: Failed password for invalid user support from 203.0.113.86 port 41187 ssh2
+Mar 13 10:39:56 vpn01 sshd[33798]: Failed password for invalid user support from 203.0.113.86 port 41187 ssh2
+Mar 13 10:40:00 vpn01 sshd[33798]: Connection closed by invalid user support 203.0.113.86 port 41187 [preauth]
+Mar 13 11:57:33 vpn01 sshd[32665]: Invalid user operator from 198.51.100.101 port 33591
+Mar 13 11:57:33 vpn01 sshd[32665]: Failed password for invalid user operator from 198.51.100.101 port 33591 ssh2
+Mar 13 11:57:35 vpn01 sshd[32665]: Failed password for invalid user operator from 198.51.100.101 port 33591 ssh2
+Mar 13 11:57:40 vpn01 sshd[32665]: Connection closed by invalid user operator 198.51.100.101 port 33591 [preauth]
+Mar 13 12:00:17 web01 sshd[56290]: Connection closed by 10.20.0.25 port 60062 [preauth]
+Mar 13 12:00:34 vpn01 sshd[25115]: Connection closed by 10.20.0.25 port 37632 [preauth]
+Mar 13 12:27:15 web01 sshd[5673]: Connection closed by 198.51.100.232 port 58278 [preauth]
+Mar 13 12:43:15 vpn01 sshd[39618]: Accepted password for dkowalski from 10.20.0.120 port 48960 ssh2
+Mar 13 13:05:00 backup01 sshd[20323]: Accepted password for dkowalski from 10.20.0.120 port 39974 ssh2
+Mar 13 15:00:28 vpn01 sshd[12261]: Connection closed by 10.20.0.25 port 53724 [preauth]
+Mar 13 15:00:30 web01 sshd[2266]: Connection closed by 10.20.0.25 port 59271 [preauth]
+Mar 13 15:16:35 files01 sshd[49436]: Accepted password for dkowalski from 10.20.0.120 port 48997 ssh2
+Mar 13 15:32:38 web01 sshd[35576]: Invalid user sysadmin from 192.0.2.195 port 57870
+Mar 13 15:32:38 web01 sshd[35576]: Failed password for invalid user sysadmin from 192.0.2.195 port 57870 ssh2
+Mar 13 15:32:41 web01 sshd[35576]: Failed password for invalid user sysadmin from 192.0.2.195 port 57870 ssh2
+Mar 13 15:32:46 web01 sshd[35576]: Failed password for invalid user sysadmin from 192.0.2.195 port 57870 ssh2
+Mar 13 15:32:51 web01 sshd[35576]: Connection closed by invalid user sysadmin 192.0.2.195 port 57870 [preauth]
+Mar 13 16:13:07 backup01 sshd[38868]: Accepted password for dkowalski from 10.20.0.120 port 60655 ssh2
+Mar 13 17:30:33 vpn01 sshd[50970]: Failed password for admin from 203.0.113.86 port 55478 ssh2
+Mar 13 17:30:35 vpn01 sshd[50970]: Connection closed by authenticating user admin 203.0.113.86 port 55478 [preauth]
+Mar 13 17:33:34 web01 sshd[54689]: Invalid user service from 192.0.2.105 port 45879
+Mar 13 17:33:35 web01 sshd[54689]: Failed password for invalid user service from 192.0.2.105 port 45879 ssh2
+Mar 13 17:33:37 web01 sshd[54689]: Failed password for invalid user service from 192.0.2.105 port 45879 ssh2
+Mar 13 17:33:41 web01 sshd[54689]: Failed password for invalid user service from 192.0.2.105 port 45879 ssh2
+Mar 13 17:33:44 web01 sshd[54689]: Connection closed by invalid user service 192.0.2.105 port 45879 [preauth]
+Mar 13 18:00:10 web01 sshd[32231]: Connection closed by 10.20.0.25 port 42229 [preauth]
+Mar 13 18:00:14 vpn01 sshd[14345]: Connection closed by 10.20.0.25 port 40363 [preauth]
+Mar 13 18:16:23 web01 sshd[4406]: Connection closed by 203.0.113.44 port 41270 [preauth]
+Mar 13 18:41:24 web01 sshd[49010]: Invalid user operator from 203.0.113.59 port 33168
+Mar 13 18:41:24 web01 sshd[49010]: Failed password for invalid user operator from 203.0.113.59 port 33168 ssh2
+Mar 13 18:41:27 web01 sshd[49010]: Failed password for invalid user operator from 203.0.113.59 port 33168 ssh2
+Mar 13 18:41:30 web01 sshd[49010]: Connection closed by invalid user operator 203.0.113.59 port 33168 [preauth]
+Mar 13 19:58:10 web01 sshd[12516]: Invalid user git from 198.51.100.232 port 33551
+Mar 13 19:58:10 web01 sshd[12516]: Failed password for invalid user git from 198.51.100.232 port 33551 ssh2
+Mar 13 19:58:12 web01 sshd[12516]: Connection closed by invalid user git 198.51.100.232 port 33551 [preauth]
+Mar 13 20:01:35 web01 sshd[55134]: Invalid user guest from 203.0.113.44 port 53378
+Mar 13 20:01:37 web01 sshd[55134]: Failed password for invalid user guest from 203.0.113.44 port 53378 ssh2
+Mar 13 20:01:41 web01 sshd[55134]: Failed password for invalid user guest from 203.0.113.44 port 53378 ssh2
+Mar 13 20:01:46 web01 sshd[55134]: Connection closed by invalid user guest 203.0.113.44 port 53378 [preauth]
+Mar 13 20:15:28 vpn01 sshd[25008]: Accepted password for kvaughn from 198.51.100.150 port 53615 ssh2
+Mar 13 21:00:29 vpn01 sshd[63674]: Connection closed by 10.20.0.25 port 43318 [preauth]
+Mar 13 21:00:40 web01 sshd[46078]: Connection closed by 10.20.0.25 port 34717 [preauth]
+Mar 13 23:09:25 web01 sshd[41148]: Invalid user office from 192.0.2.195 port 48523
+Mar 13 23:09:25 web01 sshd[41148]: Failed password for invalid user office from 192.0.2.195 port 48523 ssh2
+Mar 13 23:09:27 web01 sshd[41148]: Failed password for invalid user office from 192.0.2.195 port 48523 ssh2
+Mar 13 23:09:32 web01 sshd[41148]: Connection closed by invalid user office 192.0.2.195 port 48523 [preauth]
+Mar 14 00:00:05 vpn01 sshd[30364]: Connection closed by 10.20.0.25 port 49778 [preauth]
+Mar 14 00:00:14 web01 sshd[10911]: Connection closed by 10.20.0.25 port 60650 [preauth]
+Mar 14 00:10:44 vpn01 sshd[10876]: Invalid user user from 203.0.113.233 port 41432
+Mar 14 00:10:45 vpn01 sshd[10876]: Failed password for invalid user user from 203.0.113.233 port 41432 ssh2
+Mar 14 00:10:49 vpn01 sshd[10876]: Connection closed by invalid user user 203.0.113.233 port 41432 [preauth]
+Mar 14 00:31:06 web01 sshd[47702]: Invalid user w
+Mar 14 00:31:06 web01 sshd[47702]: Failed password for invalid user www from 198.51.100.87 port 39536 ssh2
+Mar 14 00:31:11 web01 sshd[47702]: Failed password for invalid user www from 198.51.100.87 port 39536 ssh2
+Mar 14 00:31:14 web01 sshd[47702]: Connection closed by invalid user www 198.51.100.87 port 39536 [preauth]
+Mar 14 01:30:39 files01 sshd[32844]: Accepted publickey for backup_svc from 10.20.0.40 port 56460 ssh2
+Mar 14 01:45:49 web01 sshd[33656]: Accepted publickey for backup_svc from 10.20.0.40 port 34048 ssh2
+Mar 14 02:56:31 web01 sshd[55399]: Invalid user ftp from 192.0.2.181 port 34759
+Mar 14 02:56:33 web01 sshd[55399]: Failed password for invalid user ftp from 192.0.2.181 port 34759 ssh2
+Mar 14 02:56:37 web01 sshd[55399]: Failed password for invalid user ftp from 192.0.2.181 port 34759 ssh2
+Mar 14 02:56:41 web01 sshd[55399]: Failed password for invalid user ftp from 192.0.2.181 port 34759 ssh2
+Mar 14 02:56:45 web01 sshd[55399]: Connection closed by invalid user ftp 192.0.2.181 port 34759 [preauth]
+Mar 14 03:00:10 vpn01 sshd[35333]: Connection closed by 10.20.0.25 port 53423 [preauth]
+Mar 14 03:00:25 web01 sshd[5667]: Connection closed by 10.20.0.25 port 49933 [preauth]
+Mar 14 03:54:47 vpn01 sshd[10225]: Failed password for root from 203.0.113.247 port 45364 ssh2
+Mar 14 03:54:51 vpn01 sshd[10225]: Connection closed by authenticating user root 203.0.113.247 port 45364 [preauth]
+Mar 14 05:03:39 web01 sshd[10345]: Invalid user guest from 192.0.2.181 port 56704
+Mar 14 05:03:41 web01 sshd[10345]: Failed password for invalid user guest from 192.0.2.181 port 56704 ssh2
+Mar 14 05:03:44 web01 sshd[10345]: Failed password for invalid user guest from 192.0.2.181 port 56704 ssh2
+Mar 14 05:03:47 web01 sshd[10345]: Connection closed by invalid user guest 192.0.2.181 port 56704 [preauth]
+Mar 14 06:00:26 web01 sshd[5781]: Connection closed by 10.20.0.25 port 40148 [preauth]
+Mar 14 06:00:32 vpn01 sshd[32555]: Connection closed by 10.20.0.25 port 42055 [preauth]
+Mar 14 09:00:15 web01 sshd[7202]: Connection closed by 10.20.0.25 port 41339 [preauth]
+Mar 14 09:00:28 vpn01 sshd[46534]: Connection closed by 10.20.0.25 port 60472 [preauth]
+Mar 14 09:03:48 web01 systemd-logind[5573]: New session 41 of user dkowalski.
+Mar 14 09:05:37 vpn01 sshd[34071]: Connection closed by 192.0.2.187 port 57430 [preauth]
+Mar 14 09:09:57 web01 sshd[52051]: Invalid user temp from 198.51.100.242 port 33703
+Mar 14 09:09:58 web01 sshd[52051]: Failed password for invalid user temp from 198.51.100.242 port 33703 ssh2
+Mar 14 09:10:03 web01 sshd[52051]: Failed password for invalid user temp from 198.51.100.242 port 33703 ssh2
+Mar 14 09:10:06 web01 sshd[52051]: Connection closed by invalid user temp 198.51.100.242 port 33703 [preauth]
+Mar 14 09:21:50 web01 sshd[22923]: Invalid user service from 198.51.100.87 port 48148
+Mar 14 09:21:51 web01 sshd[22923]: Failed password for invalid user service from 198.51.100.87 port 48148 ssh2
+Mar 14 09:21:54 web01 sshd[22923]: Connection closed by invalid user service 198.51.100.87 port 48148 [preauth]
+Mar 14 09:33:45 vpn01 sshd[35941]: Failed password for admin from 203.0.113.249 port 47794 ssh2
+Mar 14 09:33:49 vpn01 sshd[35941]: Connection closed by authenticating user admin 203.0.113.249 port 47794 [preauth]
+Mar 14 09:37:36 vpn01 sshd[3015]: Connection closed by 198.51.100.101 port 52364 [preauth]
+Mar 14 09:48:29 vpn01 sshd[15759]: Connection closed by 198.51.100.101 port 48511 [preauth]
+Mar 14 10:03:21 web01 sshd[21840]: Invalid user demo from 192.0.2.244 port 57442
+Mar 14 10:03:23 web01 sshd[21840]: Failed password for invalid user demo from 192.0.2.244 port 57442 ssh2
+Mar 14 10:03:26 web01 sshd[21840]: Connection closed by invalid user demo 192.0.2.244 port 57442 [preauth]
+Mar 14 10:10:25 vpn01 sshd[55607]: Invalid user operator from 203.0.113.238 port 47820
+Mar 14 10:10:26 vpn01 sshd[55607]: Failed password for invalid user operator from 203.0.113.238 port 47820 ssh2
+Mar 14 10:10:28 vpn01 sshd[55607]: Failed password for invalid user operator from 203.0.113.238 port 47820 ssh2
+Mar 14 10:10:30 vpn01 sshd[55607]: Failed password for invalid user operator from 203.0.113.238 port 47820 ssh2
+Mar 14 10:10:32 vpn01 sshd[55607]: Connection closed by invalid user operator 203.0.113.238 port 47820 [preauth]
+Mar 14 10:15:39 web01 sshd[13789]: Invalid user temp from 192.0.2.181 port 41076
+Mar 14 10:15:41 web01 sshd[13789]: Failed password for invalid user temp from 192.0.2.181 port 41076 ssh2
+Mar 14 10:15:44 web01 sshd[13789]: Failed password for invalid user temp from 192.0.2.181 port 41076 ssh2
+Mar 14 10:15:47 web01 sshd[13789]: Failed password for invalid user temp from 192.0.2.181 port 41076 ssh2
+Mar 14 10:15:52 web01 sshd[13789]: Connection closed by invalid user temp 192.0.2.181 port 41076 [preauth]
+Mar 14 10:46:28 vpn01 sshd[25994]: Connection closed by 203.0.113.9 port 52911 [preauth]
+Mar 14 11:04:28 web01 sshd[15845]: Invalid user support from 203.0.113.37 port 59646
+Mar 14 11:04:29 web01 sshd[15845]: Failed password for invalid user support from 203.0.113.37 port 59646 ssh2
+Mar 14 11:04:32 web01 sshd[15845]: Failed password for invalid user support from 203.0.113.37 port 59646 ssh2
+Mar 14 11:04:37 web01 sshd[15845]: Failed password for invalid user support from 203.0.113.37 port 59646 ssh2
+Mar 14 11:04:39 web01 sshd[15845]: Connection closed by invalid user support 203.0.113.37 port 59646 [preauth]
+Mar 14 11:24:42 vpn01 sshd[12458]: Invalid user operator from 203.0.113.249 port 43190
+Mar 14 11:24:42 vpn01 sshd[12458]: Failed password for invalid user operator from 203.0.113.249 port 43190 ssh2
+Mar 14 11:24:45 vpn01 sshd[12458]: Failed password for invalid user operator from 203.0.113.249 port 43190 ssh2
+Mar 14 11:24:50 vpn01 sshd[12458]: Failed password for invalid user operator from 203.0.113.249 port 43190 ssh2
+Mar 14 11:24:55 vpn01 sshd[12458]: Connection closed by invalid user operator 203.0.113.249 port 43190 [preauth]
+Mar 14 11:39:23 vpn01 sshd[14995]: Invalid user backup from 203.0.113.247 port 49760
+Mar 14 11:39:24 vpn01 sshd[14995]: Failed password for invalid user backup from 203.0.113.247 port 49760 ssh2
+Mar 14 11:39:26 vpn01 sshd[14995]: Failed password for invalid user backup from 203.0.113.247 port 49760 ssh2
+Mar 14 11:39:28 vpn01 sshd[14995]: Connection closed by invalid user backup 203.0.113.247 port 49760 [preauth]
+Mar 14 12:00:30 web01 sshd[14388]: Connection closed by 10.20.0.25 port 48417 [preauth]
+Mar 14 12:00:37 vpn01 sshd[41753]: Connection closed by 10.20.0.25 port 46406 [preauth]
+Mar 14 13:13:42 vpn01 sshd[20502]: Connection closed by 192.0.2.187 port 39640 [preauth]
+Mar 14 13:41:48 web01 sshd[45613]: Invalid user ftpuser from 192.0.2.244 port 43857
+Mar 14 13:41:50 web01 sshd[45613]: Failed password for invalid user ftpuser from 192.0.2.244 port 43857 ssh2
+Mar 14 13:41:55 web01 sshd[45613]: Failed password for invalid user ftpuser from 192.0.2.244 port 43857 ssh2
+Mar 14 13:41:57 web01 sshd[45613]: Connection closed by invalid user ftpuser 192.0.2.244 port 43857 [preauth]
+Mar 14 15:00:18 vpn01 sshd[42469]: Connection closed by 10.20.0.25 port 45842 [preauth]
+Mar 14 15:00:31 web01 sshd[19928]: Connection closed by 10.20.0.25 port 55268 [preauth]
+Mar 14 15:03:23 web01 sshd[22436]: Connection closed by 203.0.113.37 port 55107 [preauth]
+Mar 14 16:12:20 web01 sshd[11044]: Invalid user ftpuser from 203.0.113.37 port 52213
+Mar 14 16:12:22 web01 sshd[11044]: Failed password for invalid user ftpuser from 203.0.113.37 port 52213 ssh2
+Mar 14 16:12:25 web01 sshd[11044]: Failed password for invalid user ftpuser from 203.0.113.37 port 52213 ssh2
+Mar 14 16:12:29 web01 sshd[11044]: Connection closed by invalid user ftpuser 203.0.113.37 port 52213 [preauth]
+Mar 14 17:46:46 vpn01 sshd[19012]: Failed password for root from 203.0.113.9 port 37695 ssh2
+Mar 14 17:46:48 vpn01 sshd[19012]: Connection closed by authenticating user root 203.0.113.9 port 37695 [preauth]
+Mar 14 18:00:04 web01 sshd[52725]: Connection closed by 10.20.0.25 port 51937 [preauth]
+Mar 14 18:00:13 vpn01 sshd[23176]: Connection closed by 10.20.0.25 port 55408 [preauth]
+Mar 14 20:01:31 vpn01 sshd[12503]: Connection closed by 198.51.100.101 port 50208 [preauth]
+Mar 14 21:00:15 vpn01 sshd[62379]: Connection closed by 10.20.0.25 port 44263 [preauth]
+Mar 14 21:00:23 web01 sshd[36100]: Connection closed by 10.20.0.25 port 40393 [preauth]
+Mar 14 21:11:36 web01 sshd[13886]: Failed password for root from 203.0.113.68 port 40496 ssh2
+Mar 14 21:11:39 web01 sshd[13886]: Failed password for root from 203.0.113.68 port 40496 ssh2
+Mar 14 21:11:41 web01 sshd[13886]: Failed password for root from 203.0.113.68 port 40496 ssh2
+Mar 14 21:11:46 web01 sshd[13886]: Connection closed by authenticating user root 203.0.113.68 port 40496 [preauth]
+Mar 14 21:54:22 vpn01 sshd[8660]: Connection closed by 192.0.2.187 port 35416 [preauth]
+Mar 14 22:21:01 web01 sshd[33679]: Connection closed by 198.51.100.87 port 40389 [preauth]
+Mar 14 22:35:13 vpn01 sshd[57243]: Invalid user temp from 203.0.113.249 port 40523
+Mar 14 22:35:14 vpn01 sshd[57243]: Failed password for invalid user temp from 203.0.113.249 port 40523 ssh2
+Mar 14 22:35:18 vpn01 sshd[57243]: Failed password for invalid user temp from 203.0.113.249 port 40523 ssh2
+Mar 14 22:35:20 vpn01 sshd[57243]: Failed password for invalid user temp from 203.0.113.249 port 40523 ssh2
+Mar 14 22:35:22 vpn01 sshd[57243]: Connection closed by invalid user temp 203.0.113.249 port 40523 [preauth]
+Mar 15 00:00:17 web01 sshd[24954]: Connection closed by 203.0.113.211 port 57434 [preauth]
+Mar 15 00:00:21 vpn01 sshd[7608]: Connection closed by 10.20.0.25 port 40821 [preauth]
+Mar 15 00:00:31 web01 sshd[21019]: Connection closed by 10.20.0.25 port 38196 [preauth]
+Mar 15 00:09:47 web01 sshd[1340]: Failed password for admin from 192.0.2.57 port 35856 ssh2
+Mar 15 00:09:52 web01 sshd[1340]: Failed password for admin from 192.0.2.57 port 35856 ssh2
+Mar 15 00:09:54 web01 sshd[1340]: Connection closed by authenticating user admin 192.0.2.57 port 35856 [preauth]
+Mar 15 00:57:40 vpn01 sshd[40387]: Failed password for admin from 198.51.100.69 port 48270 ssh2
+Mar 15 00:57:42 vpn01 sshd[40387]: Failed password for admin from 198.51.100.69 port 48270 ssh2
+Mar 15 00:57:46 vpn01 sshd[40387]: Failed password for admin from 198.51.100.69 port 48270 ssh2
+Mar 15 00:57:49 vpn01 sshd[40387]: Connection closed by authenticating user admin 198.51.100.69 port 48270 [preauth]
+Mar 15 01:20:23 web01 sshd[29115]: Failed password for root from 192.0.2.200 port 47724 ssh2
+Mar 15 01:20:26 web01 sshd[29115]: Connection closed by authenticating user root 192.0.2.200 port 47724 [preauth]
+Mar 15 01:30:01 files01 sshd[59473]: Accepted publickey for backup_svc from 10.20.0.40 port 44932 ssh2
+Mar 15 01:45:35 web01 sshd[13091]: Accepted publickey for backup_svc from 10.20.0.40 port 36301 ssh2
+Mar 15 02:04:47 web01 sshd[54498]: Invalid user temp from 203.0.113.211 port 37573
+Mar 15 02:04:49 web01 sshd[54498]: Failed password for invalid user temp from 203.0.113.211 port 37573 ssh2
+Mar 15 02:04:52 web01 sshd[54498]: Connection closed by invalid user temp 203.0.113.211 port 37573 [preauth]
+Mar 15 03:00:03 vpn01 sshd[2644]: Connection closed by 10.20.0.25 port 46853 [preauth]
+Mar 15 03:00:16 web01 sshd[13528]: Connection closed by 10.20.0.25 port 34943 [preauth]
+Mar 15 06:00:36 vpn01 sshd[18529]: Connection closed by 10.20.0.25 port 50362 [preauth]
+Mar 15 06:00:38 web01 sshd[7667]: Connection closed by 10.20.0.25 port 34334 [preauth]
+Mar 15 08:50:24 vpn01 sshd[28899]: Invalid user office from 198.51.100.69 port 55028
+Mar 15 08:50:25 vpn01 sshd[28899]: Failed password for invalid user office from 198.51.100.69 port 55028 ssh2
+Mar 15 08:50:27 vpn01 sshd[28899]: Connection closed by invalid user office 198.51.100.69 port 55028 [preauth]
+Mar 15 09:00:06 web01 sshd[5951]: Connection closed by 10.20.0.25 port 59616 [preauth]
+Mar 15 09:00:32 vpn01 sshd[20826]: Connection closed by 10.20.0.25 port 42946 [preauth]
+Mar 15 09:16:14 vpn01 sshd[4126]: Connection closed by 192.0.2.153 port 57377 [preauth]
+Mar 15 09:17:09 web01 sshd[53860]: Connection closed by 203.0.113.211 port 34075 [preauth]
+Mar 15 10:19:17 vpn01 sshd[61768]: Connection closed by 198.51.100.9 port 54348 [preauth]
+Mar 15 11:13:05 vpn01 sshd[15391]: Connection closed by 198.51.100.9 port 45532 [preauth]
+Mar 15 11:36:50 web01 sshd[46966]: Invalid user temp from 198.51.100.204 port 44179
+Mar 15 11:36:52 web01 sshd[46966]: Failed password for invalid user temp from 198.51.100.204 port 44179 ssh2
+Mar 15 11:36:55 web01 sshd[46966]: Failed password for invalid user temp from 198.51.100.204 port 44179 ssh2
+Mar 15 11:37:00 web01 sshd[46966]: Connection closed by invalid user temp 198.51.100.204 port 44179 [preauth]
+Mar 15 12:00:14 web01 sshd[46783]: Connection closed by 10.20.0.25 port 37182 [preauth]
+Mar 15 12:00:17 vpn01 sshd[24838]: Connection closed by 10.20.0.25 port 55019 [preauth]
+Mar 15 12:57:35 vpn01 sshd[31915]: Invalid user dev from 192.0.2.153 port 39733
+Mar 15 12:57:36 vpn01 sshd[31915]: Failed password for invalid user dev from 192.0.2.153 port 39733 ssh2
+Mar 15 12:57:40 vpn01 sshd[31915]: Failed password for invalid user dev from 192.0.2.153 port 39733 ssh2
+Mar 15 12:57:44 vpn01 sshd[31915]: Failed password for invalid user dev from 192.0.2.153 port 39733 ssh2
+Mar 15 12:57:46 vpn01 sshd[31915]: Connection closed by invalid user dev 192.0.2.153 port 39733 [preauth]
+Mar 15 13:17:04 vpn01 sshd[40195]: Failed password for root from 192.0.2.153 port 36099 ssh2
+Mar 15 13:17:07 vpn01 sshd[40195]: Failed password for root from 192.0.2.153 port 36099 ssh2
+Mar 15 13:17:10 vpn01 sshd[40195]: Failed password for root from 192.0.2.153 port 36099 ssh2
+Mar 15 13:17:12 vpn01 sshd[40195]: Connection closed by authenticating user root 192.0.2.153 port 36099 [preauth]
+Mar 15 13:20:50 web01 sshd[5845]: Connection closed by 192.0.2.105 port 46333 [preauth]
+Mar 15 13:58:02 web01 sshd[9187]: Failed password for root from 203.0.113.30 port 41897 ssh2
+Mar 15 13:58:05 web01 sshd[9187]: Failed password for root from 203.0.113.30 port 41897 ssh2
+Mar 15 13:58:10 web01 sshd[9187]: Connection closed by authenticating user root 203.0.113.30 port 41897 [preauth]
+Mar 15 15:00:30 web01 sshd[8603]: Connection closed by 10.20.0.25 port 46098 [preauth]
+Mar 15 15:00:40 vpn01 sshd[34362]: Connection closed by 10.20.0.25 port 47283 [preauth]
+Mar 15 15:06:24 web01 sshd[12907]: Connection closed by 192.0.2.105 port 51672 [preauth]
+Mar 15 15:24:44 vpn01 sshd[54614]: Accepted password for jwhitfield from 198.51.100.64 port 35173 ssh2
+Mar 15 18:00:03 vpn01 sshd[4793]: Connection closed by 10.20.0.25 port 50010 [preauth]
+Mar 15 18:00:39 web01 sshd[15972]: Connection closed by 10.20.0.25 port 45718 [preauth]
+Mar 15 18:44:08 vpn01 sshd[24562]: Failed password for admin from 198.51.100.13 port 38586 ssh2
+Mar 15 18:44:10 vpn01 sshd[24562]: Connection closed by authenticating user admin 198.51.100.13 port 38586 [preauth]
+Mar 15 19:27:54 vpn01 sshd[49045]: Failed password for admin from 198.51.100.13 port 45716 ssh2
+Mar 15 19:27:59 vpn01 sshd[49045]: Connection closed by authenticating user admin 198.51.100.13 port 45716 [preauth]
+Mar 15 20:52:43 web01 sshd[50786]: Failed password for root from 192.0.2.200 port 59229 ssh2
+Mar 15 20:52:48 web01 sshd[50786]: Connection closed by authenticating user root 192.0.2.200 port 59229 [preauth]
+Mar 15 21:00:10 vpn01 sshd[29143]: Connection closed by 10.20.0.25 port 47866 [preauth]
+Mar 15 21:00:16 web01 sshd[30475]: Connection closed by 10.20.0.25 port 55993 [preauth]
+Mar 15 22:40:55 web01 sshd[44269]: Invalid user guest from 198.51.100.204 port 54273
+Mar 15 22:40:55 web01 sshd[44269]: Failed password for invalid user guest from 198.51.100.204 port 54273 ssh2
+Mar 15 22:40:58 web01 sshd[44269]: Failed password for invalid user guest from 198.51.100.204 port 54273 ssh2
+Mar 15 22:41:01 web01 sshd[44269]: Failed password for invalid user guest from 198.51.100.204 port 54273 ssh2
+Mar 15 22:41:05 web01 sshd[44269]: Connection closed by invalid user guest 198.51.100.204 port 54273 [preauth]
+Mar 15 23:21:51 vpn01 sshd[14479]: Failed password for root from 198.51.100.9 port 34836 ssh2
+Mar 15 23:21:55 vpn01 sshd[14479]: Failed password for root from 198.51.100.9 port 34836 ssh2
+Mar 15 23:21:57 vpn01 sshd[14479]: Connection closed by authenticating user root 198.51.100.9 port 34836 [preauth]
+Mar 15 23:33:48 web01 sshd[11305]: Connection closed by 192.0.2.57 port 49066 [preauth]

@@ -1,0 +1,10 @@
+{
+  "about": "Test fixture: one full run that uses every read tool and one safe action. Matches the real data pack (seed 1377).",
+  "decisions": [
+    {"tool": "read_alerts", "args": {"status": "open", "limit": 5}, "why": "Look first."},
+    {"tool": "lookup_ip", "args": {"ip": "203.0.113.99"}, "why": "Check the outside IP in the break-in alert."},
+    {"tool": "get_asset", "args": {"hostname": "vpn01.ckd.test"}, "why": "How important is the target?"},
+    {"tool": "open_ticket", "args": {"title": "tbanks broken into on vpn01", "details": "203.0.113.99 got in after 38 failures (ALRT-0239).", "severity": "high"}},
+    {"final": "1 ticket opened for ALRT-0239."}
+  ]
+}

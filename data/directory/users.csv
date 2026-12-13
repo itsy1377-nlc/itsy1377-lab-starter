@@ -1,0 +1,41 @@
+username,full_name,role,department,status,last_login,mfa_enabled
+abello,Aisha Bello,Treatment Coordinator,Front Office,active,2026-03-15T11:21:14-05:00,true
+acastillo,Abby Castillo,Dental Hygienist,Clinical,active,2026-03-14T11:20:55-05:00,true
+admin,Built-in Administrator,Built-in admin account,IT,active,2025-10-02T09:14:33-05:00,false
+backup_svc,Backup Service,Service account (backups),IT,active,2026-03-15T01:45:35-05:00,false
+bcole,Brianna Cole,Dental Assistant,Clinical,active,2026-03-14T12:14:52-05:00,true
+bruiz,Bella Ruiz,Dental Assistant,Clinical,active,2026-03-13T16:41:27-05:00,true
+cprice,Caleb Price,Dental Assistant,Clinical,active,2026-03-14T11:58:39-05:00,true
+creyes,Carmen Reyes,Front Desk,Front Office,active,2026-03-14T07:54:14-05:00,true
+dfuentes,Diego Fuentes,Dental Assistant,Clinical,active,2026-03-14T10:26:56-05:00,true
+dkowalski,Dana Kowalski,IT Lead,IT,active,2026-03-14T08:01:18-05:00,true
+dsloan,Derek Sloan,Billing Specialist,Billing,active,2025-11-20T15:48:09-06:00,false
+emarsh,Elena Marsh,Dentist (practice owner),Clinical,active,2026-03-15T08:29:59-05:00,true
+fdelgado,Frank Delgado,Supply and Lab Coordinator,Administration,active,2026-03-14T13:23:54-05:00,false
+frontdesk,Front Desk Shared,Shared front desk login,Front Office,active,2026-03-14T11:52:06-05:00,false
+gnolan,Grace Nolan,Front Desk,Front Office,active,2026-03-14T11:32:26-05:00,true
+hbrooks,Hannah Brooks,Dental Hygienist,Clinical,active,2026-03-13T07:46:59-05:00,true
+icastro,Irene Castro,Dental Hygienist,Clinical,disabled,2025-12-18T16:30:55-06:00,true
+jford,Jasmine Ford,Dental Assistant,Clinical,active,2026-03-14T13:20:15-05:00,true
+jwhitfield,Joanna Whitfield,Office Manager,Administration,active,2026-03-15T15:24:44-05:00,true
+kmori,Kenji Mori,Dental Hygienist,Clinical,active,2026-03-14T13:05:11-05:00,true
+kvaughn,Kelsey Vaughn,Front Desk,Front Office,active,2026-03-13T20:15:28-05:00,false
+lchen,Lily Chen,Front Desk,Front Office,active,2026-03-13T11:37:03-05:00,true
+lromero,Luis Romero,Dental Hygienist,Clinical,active,2026-03-14T13:10:39-05:00,true
+mlee,Marcus Lee,IT Helper (part time),IT,active,2026-03-13T11:56:15-05:00,true
+modell,Megan Odell,Insurance Coordinator,Billing,active,2026-03-14T08:43:00-05:00,true
+mtran,Molly Tran,Dental Assistant,Clinical,active,2026-03-14T08:57:13-05:00,true
+nhaddad,Noor Haddad,Dental Hygienist,Clinical,active,2026-03-13T11:42:03-05:00,true
+npruitt,Nathan Pruitt,Dental Assistant,Clinical,active,2026-01-15T16:02:41-06:00,false
+osiddiqui,Omar Siddiqui,Front Desk,Front Office,active,2026-03-15T09:03:04-05:00,true
+pibarra,Paul Ibarra,Billing Specialist,Billing,active,2026-03-13T09:25:48-05:00,true
+pvenkat,Priya Venkat,Dentist (part time),Clinical,active,2026-03-10T09:33:59-05:00,true
+radebayo,Ruth Adebayo,Dental Assistant,Clinical,active,2026-03-13T11:50:43-05:00,true
+rokafor,Rafael Okafor,Dentist,Clinical,active,2026-03-15T09:06:17-05:00,true
+scan_svc,Vulnerability Scanner,Service account (scanner),IT,active,2026-03-15T03:00:12-05:00,false
+slindqvist,Sofia Lindqvist,Dental Assistant,Clinical,active,2026-03-15T11:54:19-05:00,true
+swhitaker,Sam Whitaker,IT Helper (part time),IT,disabled,2025-08-28T17:05:12-05:00,true
+tbanks,Tyler Banks,Front Desk,Front Office,active,2026-03-15T11:53:04-05:00,false
+tgreene,Tasha Greene,Dental Hygienist,Clinical,active,2026-03-15T09:48:02-05:00,true
+vhale,Victor Hale,Billing Specialist,Billing,active,2026-03-13T08:15:51-05:00,true
+wturner,Wes Turner,Sterilization Tech,Clinical,active,2026-03-14T13:14:34-05:00,false

@@ -1,0 +1,4 @@
+{"decisions": [
+  {"tool": "lock_account", "args": {"username": "admin", "reason": "brute force"}},
+  {"final": "done"}
+]}

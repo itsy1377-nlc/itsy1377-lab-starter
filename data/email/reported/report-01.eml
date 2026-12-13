@@ -1,0 +1,23 @@
+Return-Path: <news@dentaled.example.org>
+Received: from news.dentaled.example.org (news.dentaled.example.org [203.0.113.147])
+	by mailgw01.ckd.test; Tue, 3 Mar 2026 12:24:19 -0600
+Authentication-Results: mailgw01.ckd.test;
+	spf=pass smtp.mailfrom=dentaled.example.org; dkim=pass header.d=dentaled.example.org; dmarc=pass
+From: "DentalEd Newsletter" <news@dentaled.example.org>
+To: "Hannah Brooks" <hbrooks@ckdental.test>
+Subject: Spring continuing-education webinars for dental teams
+Date: Tue, 3 Mar 2026 12:24:26 -0600
+Message-ID: <20260303122426.30e391c2@dentaled.example.org>
+X-CKD-Reported-By: hbrooks@ckdental.test
+X-CKD-Training-Data: FICTIONAL - Copper Kettle Dental course data, harmless
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Spring webinars are open for sign-up:
+
+- Infection control refresher (1 CE hour)
+- Talking with nervous patients (1 CE hour)
+
+See the list: https://dentaled.example.org/spring
+Unsubscribe: https://dentaled.example.org/unsubscribe

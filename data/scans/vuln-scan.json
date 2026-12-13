@@ -1,0 +1,299 @@
+[
+  {
+    "id": "SCAN-0001",
+    "host": "backup01.ckd.test",
+    "finding_id": "CKD-VULN-0010",
+    "title": "Backup share readable by every staff account",
+    "cvss": 6.5,
+    "exploit_known": false,
+    "patch_available": true
+  },
+  {
+    "id": "SCAN-0002",
+    "host": "dc01.ckd.test",
+    "finding_id": "CKD-VULN-0006",
+    "title": "File sharing does not require message signing",
+    "cvss": 5.9,
+    "exploit_known": false,
+    "patch_available": true
+  },
+  {
+    "id": "SCAN-0003",
+    "host": "dc01.ckd.test",
+    "finding_id": "CKD-VULN-0013",
+    "title": "Directory server accepts a legacy weak sign-in protocol",
+    "cvss": 7.4,
+    "exploit_known": true,
+    "patch_available": true
+  },
+  {
+    "id": "SCAN-0004",
+    "host": "fd-pc01.ckd.test",
+    "finding_id": "CKD-VULN-0005",
+    "title": "Missing operating system security update: privilege escalation",
+    "cvss": 7.8,
+    "exploit_known": true,
+    "patch_available": true
+  },
+  {
+    "id": "SCAN-0005",
+    "host": "fd-pc01.ckd.test",
+    "finding_id": "CKD-VULN-0016",
+    "title": "Web browser out of date",
+    "cvss": 6.1,
+    "exploit_known": true,
+    "patch_available": true
+  },
+  {
+    "id": "SCAN-0006",
+    "host": "fd-pc02.ckd.test",
+    "finding_id": "CKD-VULN-0005",
+    "title": "Missing operating system security update: privilege escalation",
+    "cvss": 7.8,
+    "exploit_known": true,
+    "patch_available": true
+  },
+  {
+    "id": "SCAN-0007",
+    "host": "fd-pc02.ckd.test",
+    "finding_id": "CKD-VULN-0016",
+    "title": "Web browser out of date",
+    "cvss": 6.1,
+    "exploit_known": true,
+    "patch_available": true
+  },
+  {
+    "id": "SCAN-0008",
+    "host": "fd-pc03.ckd.test",
+    "finding_id": "CKD-VULN-0005",
+    "title": "Missing operating system security update: privilege escalation",
+    "cvss": 7.8,
+    "exploit_known": true,
+    "patch_available": true
+  },
+  {
+    "id": "SCAN-0009",
+    "host": "fd-pc03.ckd.test",
+    "finding_id": "CKD-VULN-0016",
+    "title": "Web browser out of date",
+    "cvss": 6.1,
+    "exploit_known": true,
+    "patch_available": true
+  },
+  {
+    "id": "SCAN-0010",
+    "host": "files01.ckd.test",
+    "finding_id": "CKD-VULN-0006",
+    "title": "File sharing does not require message signing",
+    "cvss": 5.9,
+    "exploit_known": false,
+    "patch_available": true
+  },
+  {
+    "id": "SCAN-0011",
+    "host": "fw01.ckd.test",
+    "finding_id": "CKD-VULN-0015",
+    "title": "Firewall admin page reachable from the internet",
+    "cvss": 8.6,
+    "exploit_known": true,
+    "patch_available": true
+  },
+  {
+    "id": "SCAN-0012",
+    "host": "itlaptop02.ckd.test",
+    "finding_id": "CKD-VULN-0016",
+    "title": "Web browser out of date",
+    "cvss": 6.1,
+    "exploit_known": true,
+    "patch_available": true
+  },
+  {
+    "id": "SCAN-0013",
+    "host": "mailgw01.ckd.test",
+    "finding_id": "CKD-VULN-0008",
+    "title": "Old TLS versions 1.0 and 1.1 still enabled",
+    "cvss": 5.3,
+    "exploit_known": false,
+    "patch_available": true
+  },
+  {
+    "id": "SCAN-0014",
+    "host": "nas02.ckd.test",
+    "finding_id": "CKD-VULN-0018",
+    "title": "Unknown storage device with open file shares (not in asset list)",
+    "cvss": 7.2,
+    "exploit_known": false,
+    "patch_available": true
+  },
+  {
+    "id": "SCAN-0015",
+    "host": "phone01.ckd.test",
+    "finding_id": "CKD-VULN-0012",
+    "title": "Phone system admin page uses plain HTTP (no encryption)",
+    "cvss": 4.3,
+    "exploit_known": false,
+    "patch_available": false
+  },
+  {
+    "id": "SCAN-0016",
+    "host": "pms01.ckd.test",
+    "finding_id": "CKD-VULN-0005",
+    "title": "Missing operating system security update: privilege escalation",
+    "cvss": 7.8,
+    "exploit_known": true,
+    "patch_available": true
+  },
+  {
+    "id": "SCAN-0017",
+    "host": "pms01.ckd.test",
+    "finding_id": "CKD-VULN-0006",
+    "title": "File sharing does not require message signing",
+    "cvss": 5.9,
+    "exploit_known": false,
+    "patch_available": true
+  },
+  {
+    "id": "SCAN-0018",
+    "host": "pms01.ckd.test",
+    "finding_id": "CKD-VULN-0008",
+    "title": "Old TLS versions 1.0 and 1.1 still enabled",
+    "cvss": 5.3,
+    "exploit_known": false,
+    "patch_available": true
+  },
+  {
+    "id": "SCAN-0019",
+    "host": "pms01.ckd.test",
+    "finding_id": "CKD-VULN-0011",
+    "title": "Remote desktop open to the office network without pre-login check",
+    "cvss": 7.5,
+    "exploit_known": true,
+    "patch_available": true
+  },
+  {
+    "id": "SCAN-0020",
+    "host": "portal01.ckd.test",
+    "finding_id": "CKD-VULN-0002",
+    "title": "SSH server allows password logins from the internet",
+    "cvss": 5.3,
+    "exploit_known": false,
+    "patch_available": true
+  },
+  {
+    "id": "SCAN-0021",
+    "host": "portal01.ckd.test",
+    "finding_id": "CKD-VULN-0003",
+    "title": "Web server software out of date: remote code execution",
+    "cvss": 8.1,
+    "exploit_known": true,
+    "patch_available": true
+  },
+  {
+    "id": "SCAN-0022",
+    "host": "portal01.ckd.test",
+    "finding_id": "CKD-VULN-0008",
+    "title": "Old TLS versions 1.0 and 1.1 still enabled",
+    "cvss": 5.3,
+    "exploit_known": false,
+    "patch_available": true
+  },
+  {
+    "id": "SCAN-0023",
+    "host": "print01.ckd.test",
+    "finding_id": "CKD-VULN-0004",
+    "title": "Printer uses factory default admin password",
+    "cvss": 9.1,
+    "exploit_known": false,
+    "patch_available": true
+  },
+  {
+    "id": "SCAN-0024",
+    "host": "vpn01.ckd.test",
+    "finding_id": "CKD-VULN-0001",
+    "title": "VPN gateway software out of date: login bypass",
+    "cvss": 9.8,
+    "exploit_known": true,
+    "patch_available": true
+  },
+  {
+    "id": "SCAN-0025",
+    "host": "vpn01.ckd.test",
+    "finding_id": "CKD-VULN-0002",
+    "title": "SSH server allows password logins from the internet",
+    "cvss": 5.3,
+    "exploit_known": false,
+    "patch_available": true
+  },
+  {
+    "id": "SCAN-0026",
+    "host": "vpn01.ckd.test",
+    "finding_id": "CKD-VULN-0017",
+    "title": "SSH server banner shows its version (information only)",
+    "cvss": 0.0,
+    "exploit_known": false,
+    "patch_available": true
+  },
+  {
+    "id": "SCAN-0027",
+    "host": "web01.ckd.test",
+    "finding_id": "CKD-VULN-0002",
+    "title": "SSH server allows password logins from the internet",
+    "cvss": 5.3,
+    "exploit_known": false,
+    "patch_available": true
+  },
+  {
+    "id": "SCAN-0028",
+    "host": "web01.ckd.test",
+    "finding_id": "CKD-VULN-0003",
+    "title": "Web server software out of date: remote code execution",
+    "cvss": 8.1,
+    "exploit_known": true,
+    "patch_available": true
+  },
+  {
+    "id": "SCAN-0029",
+    "host": "web01.ckd.test",
+    "finding_id": "CKD-VULN-0007",
+    "title": "TLS certificate expires within 30 days",
+    "cvss": 3.7,
+    "exploit_known": false,
+    "patch_available": true
+  },
+  {
+    "id": "SCAN-0030",
+    "host": "web01.ckd.test",
+    "finding_id": "CKD-VULN-0017",
+    "title": "SSH server banner shows its version (information only)",
+    "cvss": 0.0,
+    "exploit_known": false,
+    "patch_available": true
+  },
+  {
+    "id": "SCAN-0031",
+    "host": "wifi01.ckd.test",
+    "finding_id": "CKD-VULN-0014",
+    "title": "Guest Wi-Fi is not separated from the office network",
+    "cvss": 6.8,
+    "exploit_known": false,
+    "patch_available": true
+  },
+  {
+    "id": "SCAN-0032",
+    "host": "xray01.ckd.test",
+    "finding_id": "CKD-VULN-0005",
+    "title": "Missing operating system security update: privilege escalation",
+    "cvss": 7.8,
+    "exploit_known": true,
+    "patch_available": true
+  },
+  {
+    "id": "SCAN-0033",
+    "host": "xray01.ckd.test",
+    "finding_id": "CKD-VULN-0009",
+    "title": "Imaging software uses an end-of-life component (no fix from vendor)",
+    "cvss": 8.8,
+    "exploit_known": false,
+    "patch_available": false
+  }
+]

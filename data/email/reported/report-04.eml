@@ -1,0 +1,23 @@
+Return-Path: <dr.elena.marsh.office@example.com>
+Received: from smtp.example.com (smtp.example.com [192.0.2.147])
+	by mailgw01.ckd.test; Fri, 6 Mar 2026 09:23:58 -0600
+Authentication-Results: mailgw01.ckd.test;
+	spf=pass smtp.mailfrom=example.com; dkim=pass header.d=example.com; dmarc=pass
+From: "Dr. Elena Marsh" <dr.elena.marsh.office@example.com>
+To: "Tyler Banks" <tbanks@ckdental.test>
+Subject: Quick favor - are you at your desk?
+Date: Fri, 6 Mar 2026 09:24:04 -0600
+Message-ID: <20260306092404.15226483@example.com>
+X-CKD-Reported-By: tbanks@ckdental.test
+X-CKD-Training-Data: FICTIONAL - Copper Kettle Dental course data, harmless
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Tyler,
+
+Are you at your desk? I need you to buy 5 store gift cards ($100 each) for a
+staff thank-you. Keep it quiet, it is a surprise. Scratch the backs and send
+me photos of the codes. I am in meetings all day, so just email.
+
+Dr. Marsh

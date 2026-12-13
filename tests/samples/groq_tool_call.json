@@ -1,0 +1,23 @@
+{
+  "id": "chatcmpl-sample-groq-1",
+  "object": "chat.completion",
+  "created": 1772554522,
+  "model": "example-model",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "tool_calls": [
+          {
+            "id": "call_d5wg",
+            "type": "function",
+            "function": {"name": "lookup_ip", "arguments": "{\"ip\": \"203.0.113.45\"}"}
+          }
+        ]
+      },
+      "finish_reason": "tool_calls"
+    }
+  ],
+  "usage": {"prompt_tokens": 410, "completion_tokens": 21, "total_tokens": 431}
+}

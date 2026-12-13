@@ -1,0 +1,154 @@
+[
+  {
+    "hostname": "fw01.ckd.test",
+    "ip": "10.20.0.1",
+    "role": "Firewall and internet router",
+    "os": "Firewall appliance firmware",
+    "owner": "dkowalski",
+    "criticality": "high"
+  },
+  {
+    "hostname": "vpn01.ckd.test",
+    "ip": "10.20.0.5",
+    "role": "VPN and SSH gateway for remote staff (internet-facing)",
+    "os": "Linux server",
+    "owner": "dkowalski",
+    "criticality": "high"
+  },
+  {
+    "hostname": "dc01.ckd.test",
+    "ip": "10.20.0.10",
+    "role": "Directory and sign-in server (staff accounts)",
+    "os": "Windows Server",
+    "owner": "dkowalski",
+    "criticality": "high"
+  },
+  {
+    "hostname": "files01.ckd.test",
+    "ip": "10.20.0.15",
+    "role": "File server (office documents)",
+    "os": "Linux server",
+    "owner": "dkowalski",
+    "criticality": "high"
+  },
+  {
+    "hostname": "pms01.ckd.test",
+    "ip": "10.20.0.20",
+    "role": "Practice management server (schedule and billing app)",
+    "os": "Windows Server",
+    "owner": "jwhitfield",
+    "criticality": "high"
+  },
+  {
+    "hostname": "mon01.ckd.test",
+    "ip": "10.20.0.25",
+    "role": "Monitoring server (uptime checks)",
+    "os": "Linux server",
+    "owner": "dkowalski",
+    "criticality": "low"
+  },
+  {
+    "hostname": "web01.ckd.test",
+    "ip": "10.20.0.30",
+    "role": "Public website (internet-facing)",
+    "os": "Linux server",
+    "owner": "dkowalski",
+    "criticality": "medium"
+  },
+  {
+    "hostname": "portal01.ckd.test",
+    "ip": "10.20.0.31",
+    "role": "Online booking portal (internet-facing)",
+    "os": "Linux server",
+    "owner": "dkowalski",
+    "criticality": "high"
+  },
+  {
+    "hostname": "mailgw01.ckd.test",
+    "ip": "10.20.0.35",
+    "role": "Email filter gateway",
+    "os": "Mail filter appliance firmware",
+    "owner": "dkowalski",
+    "criticality": "medium"
+  },
+  {
+    "hostname": "backup01.ckd.test",
+    "ip": "10.20.0.40",
+    "role": "Backup server",
+    "os": "Linux server",
+    "owner": "dkowalski",
+    "criticality": "high"
+  },
+  {
+    "hostname": "xray01.ckd.test",
+    "ip": "10.20.0.50",
+    "role": "Dental imaging workstation",
+    "os": "Windows desktop",
+    "owner": "rokafor",
+    "criticality": "medium"
+  },
+  {
+    "hostname": "print01.ckd.test",
+    "ip": "10.20.0.60",
+    "role": "Front office printer and scanner",
+    "os": "Printer firmware",
+    "owner": "fdelgado",
+    "criticality": "low"
+  },
+  {
+    "hostname": "phone01.ckd.test",
+    "ip": "10.20.0.70",
+    "role": "Office phone system",
+    "os": "Phone system firmware",
+    "owner": "jwhitfield",
+    "criticality": "medium"
+  },
+  {
+    "hostname": "wifi01.ckd.test",
+    "ip": "10.20.0.80",
+    "role": "Wi-Fi controller (staff and guest Wi-Fi)",
+    "os": "Wi-Fi controller firmware",
+    "owner": "dkowalski",
+    "criticality": "low"
+  },
+  {
+    "hostname": "fd-pc01.ckd.test",
+    "ip": "10.20.0.101",
+    "role": "Front desk PC 1",
+    "os": "Windows desktop",
+    "owner": "creyes",
+    "criticality": "medium"
+  },
+  {
+    "hostname": "fd-pc02.ckd.test",
+    "ip": "10.20.0.102",
+    "role": "Front desk PC 2",
+    "os": "Windows desktop",
+    "owner": "gnolan",
+    "criticality": "medium"
+  },
+  {
+    "hostname": "fd-pc03.ckd.test",
+    "ip": "10.20.0.103",
+    "role": "Front desk PC 3",
+    "os": "Windows desktop",
+    "owner": "osiddiqui",
+    "criticality": "medium"
+  },
+  {
+    "hostname": "itadmin01.ckd.test",
+    "ip": "10.20.0.120",
+    "role": "IT lead's admin laptop",
+    "os": "Linux desktop",
+    "owner": "dkowalski",
+    "criticality": "high"
+  },
+  {
+    "hostname": "itlaptop02.ckd.test",
+    "ip": "10.20.0.121",
+    "role": "IT helper's laptop",
+    "os": "Windows laptop",
+    "owner": "mlee",
+    "criticality": "medium"
+  }
+]

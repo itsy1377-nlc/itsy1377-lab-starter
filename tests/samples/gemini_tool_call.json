@@ -1,0 +1,22 @@
+{
+  "choices": [
+    {
+      "finish_reason": "tool_calls",
+      "index": 0,
+      "message": {
+        "content": null,
+        "role": "assistant",
+        "tool_calls": [
+          {
+            "function": {"arguments": "{\"status\":\"open\",\"limit\":5}", "name": "read_alerts"},
+            "id": "function-call-sample-1",
+            "type": "function"
+          }
+        ]
+      }
+    }
+  ],
+  "created": 1772554522,
+  "model": "example-gemini-model",
+  "object": "chat.completion"
+}

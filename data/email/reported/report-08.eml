@@ -1,0 +1,25 @@
+Return-Path: <it-support@ckdental-help.test>
+Received: from mx.ckdental-help.test (mx.ckdental-help.test [192.0.2.41])
+	by mailgw01.ckd.test; Tue, 10 Mar 2026 08:52:19 -0500
+Authentication-Results: mailgw01.ckd.test;
+	spf=fail smtp.mailfrom=ckdental-help.test; dkim=none; dmarc=fail
+From: "CKD IT Support" <it-support@ckdental-help.test>
+To: "Grace Nolan" <gnolan@ckdental.test>
+Subject: Mailbox full - verify your account today
+Date: Tue, 10 Mar 2026 08:52:23 -0500
+Message-ID: <20260310085223.ead39200@ckdental-help.test>
+X-CKD-Reported-By: gnolan@ckdental.test
+X-CKD-Training-Data: FICTIONAL - Copper Kettle Dental course data, harmless
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Hello,
+
+Your mailbox is 98% full. New mail will be held after 5:00 PM today.
+
+To keep your mail, verify your account here:
+http://ckdental-login.test/verify?u=gnolan
+
+Thank you,
+IT Support Team

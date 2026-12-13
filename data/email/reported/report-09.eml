@@ -1,0 +1,22 @@
+Return-Path: <orders@prairiesmilelab.test>
+Received: from mail.prairiesmilelab.test (mail.prairiesmilelab.test [203.0.113.242])
+	by mailgw01.ckd.test; Wed, 11 Mar 2026 10:36:29 -0500
+Authentication-Results: mailgw01.ckd.test;
+	spf=pass smtp.mailfrom=prairiesmilelab.test; dkim=pass header.d=prairiesmilelab.test; dmarc=pass
+From: "Prairie Smile Lab" <orders@prairiesmilelab.test>
+To: "Brianna Cole" <bcole@ckdental.test>
+Subject: Case CS-20318 shipped
+Date: Wed, 11 Mar 2026 10:36:34 -0500
+Message-ID: <20260311103634.390e56d7@prairiesmilelab.test>
+X-CKD-Reported-By: bcole@ckdental.test
+X-CKD-Training-Data: FICTIONAL - Copper Kettle Dental course data, harmless
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Case CS-20318 for Dr. Okafor shipped today.
+Expected delivery: Thursday.
+
+Track it: https://prairiesmilelab.test/track/CS-20318
+
+Prairie Smile Lab

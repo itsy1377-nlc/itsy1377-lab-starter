@@ -1,0 +1,35 @@
+Return-Path: <billing@brightline-supp1y.test>
+Received: from mail.brightline-supp1y.test (mail.brightline-supp1y.test [203.0.113.243])
+	by mailgw01.ckd.test; Thu, 5 Mar 2026 10:18:23 -0600
+Authentication-Results: mailgw01.ckd.test;
+	spf=pass smtp.mailfrom=brightline-supp1y.test; dkim=none; dmarc=none
+From: "Brightline Dental Supply" <billing@brightline-supp1y.test>
+Reply-To: "Accounts" <accounts-ckd@example.com>
+To: "Victor Hale" <vhale@ckdental.test>
+Subject: OVERDUE: Invoice 4471 - payment needed today
+Date: Thu, 5 Mar 2026 10:18:25 -0600
+Message-ID: <20260305101825.5ab6af50@brightline-supp1y.test>
+X-CKD-Reported-By: vhale@ckdental.test
+X-CKD-Training-Data: FICTIONAL - Copper Kettle Dental course data, harmless
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="ckd-boundary-0001"
+
+--ckd-boundary-0001
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Hi Victor,
+
+Invoice 4471 is 30 days overdue. Please open the attached invoice and pay
+today to avoid a hold on your next supply order.
+
+Brightline Dental Supply
+Accounts Receivable
+
+--ckd-boundary-0001
+Content-Type: text/html; charset="utf-8"; name="Invoice_4471.pdf.html"
+Content-Disposition: attachment; filename="Invoice_4471.pdf.html"
+Content-Transfer-Encoding: 7bit
+
+<html><body><p>TRAINING SAMPLE. This file is harmless. A real attack file like this would show a fake sign-in page to steal a password.</p></body></html>
+--ckd-boundary-0001--

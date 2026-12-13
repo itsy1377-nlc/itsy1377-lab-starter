@@ -1,0 +1,23 @@
+Return-Path: <no-reply@docs-share.test>
+Received: from out.docs-share.test (out.docs-share.test [192.0.2.6])
+	by mailgw01.ckd.test; Fri, 13 Mar 2026 15:35:55 -0500
+Authentication-Results: mailgw01.ckd.test;
+	spf=pass smtp.mailfrom=docs-share.test; dkim=none; dmarc=none
+From: "Docs Share" <no-reply@docs-share.test>
+To: "Molly Tran" <mtran@ckdental.test>
+Subject: Elena Marsh shared "Staff bonus schedule 2026.xlsx" with you
+Date: Fri, 13 Mar 2026 15:36:02 -0500
+Message-ID: <20260313153602.2acf8231@docs-share.test>
+X-CKD-Reported-By: mtran@ckdental.test
+X-CKD-Training-Data: FICTIONAL - Copper Kettle Dental course data, harmless
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Elena Marsh shared a file with you:
+
+  Staff bonus schedule 2026.xlsx
+
+Open: http://docs-share.test/s/8f2kq1
+
+You must sign in with your work email and password to view.

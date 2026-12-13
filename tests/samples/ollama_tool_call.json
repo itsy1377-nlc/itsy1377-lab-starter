@@ -1,0 +1,25 @@
+{
+  "id": "chatcmpl-123",
+  "object": "chat.completion",
+  "created": 1772554522,
+  "model": "qwen3:4b",
+  "system_fingerprint": "fp_ollama",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "",
+        "tool_calls": [
+          {
+            "id": "call_x1y2z3",
+            "index": 0,
+            "type": "function",
+            "function": {"name": "open_ticket", "arguments": "{\"title\":\"Port scan\",\"details\":\"192.0.2.77 scanned fw01\",\"severity\":\"medium\"}"}
+          }
+        ]
+      },
+      "finish_reason": "tool_calls"
+    }
+  ]
+}

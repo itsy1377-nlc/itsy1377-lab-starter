@@ -1,0 +1,34 @@
+// Lab workspace for ITSY-1377 (GitHub Codespaces backup path).
+// Copper Kettle Dental is a made-up company. All data in this repo is fake.
+// This file is JSON with comments, which dev containers allow.
+{
+  "name": "ITSY-1377 lab (Copper Kettle Dental, fictional)",
+
+  // Official Python dev container image from Microsoft.
+  // "3.14-trixie" pins Python 3.14 on Debian 13 (trixie), so every student gets the same setup.
+  // Tag list: https://github.com/devcontainers/images/tree/main/src/python
+  "image": "mcr.microsoft.com/devcontainers/python:3.14-trixie",
+
+  // The smallest machine (2 cores) is all the labs need, and it uses your free hours the slowest.
+  // This is a minimum: GitHub picks the smallest machine that meets it by default.
+  "hostRequirements": {
+    "cpus": 2
+  },
+
+  // Runs once, when the codespace is first made: installs the one library the labs use.
+  "postCreateCommand": "pip install --user -r requirements.txt",
+
+  "customizations": {
+    "vscode": {
+      // The VS Code Python extension (run, debug, and test Python files).
+      "extensions": ["ms-python.python"]
+    },
+    "codespaces": {
+      // Open the README first, so students see the "stop your codespace" steps.
+      "openFiles": ["README.md"]
+    }
+  }
+
+  // Note: the idle timeout (how fast a codespace stops when you walk away) cannot be set here.
+  // It is a personal GitHub setting. The README shows how to set it to 10 minutes.
+}
