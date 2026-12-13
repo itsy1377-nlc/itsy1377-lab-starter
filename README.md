@@ -118,6 +118,7 @@ python -m unittest                         # run the tests
 |---|---|
 | `ckagent/` | The agent: `loop.py` (look → decide → act → check), `brains.py`, `tools.py`, `safeguards.py`, `env.py` |
 | `run_agent.py` | Starts the agent |
+| `unlock.py`, `locked/` | A locked copy of the Lab 3 answer, for starting Lab 4. The password is on the Lab 3 answer page in Canvas. |
 | `weeks/` | One folder per lab, with setup steps and the files for that week. Full steps are in Canvas. |
 | `data/` | Fake data for Copper Kettle Dental: logs, alerts and user lists |
 | `docs/PROVIDERS.md` | Settings for Groq, OpenRouter, Gemini and Ollama |
