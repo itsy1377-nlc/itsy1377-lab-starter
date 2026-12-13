@@ -53,10 +53,11 @@ A codespace is a computer in the cloud that you use in your browser. It comes re
    **Use this template**, then **Open in a codespace**.
 3. Wait a minute or two. Python and `requests` install by themselves.
 4. Check that it works. In the terminal at the bottom, type `python -m unittest`. You should see `OK`.
-5. Save your codespace to a repo of your own, so your work is kept. Go to https://github.com/codespaces,
-   click **...** next to your codespace, then **Publish to a new repository**. Keep it **Private** and click
-   **Create repository**. If you skip this, GitHub deletes a codespace you leave unused for a few weeks,
-   and your work goes with it.
+5. Save your codespace to a repo of your own, so your work is kept. In VS Code, click **Source Control**
+   in the Activity Bar. Click **Publish Branch**, then pick **Publish to GitHub private repository**.
+   If you skip this, GitHub deletes a codespace you leave unused for a few weeks, and your work goes with it.
+6. Save your work after each session. In **Source Control**, click **+** next to **Changes**.
+   Type a short note. Click the arrow on **Commit**. Pick **Commit & Push**.
 
 #### Save your free hours: stop your codespace
 
@@ -77,8 +78,9 @@ about **60 hours**. A codespace keeps using hours while it runs, even if you wal
 
 **The course gives you no AI model and no API key.** From Week 6 on, you pick your own:
 a free online service, a model on your own computer (Ollama), or a paid one you already have.
-See the course's free tools list: [Free AI tools list](https://example.test/itsy-1377/free-ai-tools) <!-- TODO: replace with the Canvas page link -->
-and [docs/PROVIDERS.md](docs/PROVIDERS.md) for the settings each one needs.
+
+For a list of free ones, open the **Free AI tools** page in Canvas. It's in the Week 1 module.
+For the settings each one needs, see [docs/PROVIDERS.md](docs/PROVIDERS.md).
 
 Until Week 6, and **always for grading**, the agent uses the **stand-in brain**. It's a fake brain
 that reads canned decisions from a file. It needs no key and no internet. Your instructor grades your
