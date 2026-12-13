@@ -7,6 +7,7 @@ One special IP (198.51.100.99) always answers 429, so tests can check rate limit
 """
 import json
 import threading
+import socketserver
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 
 PRACTICE_KEY = "test-practice-key-1234"  # Fake test value for the local fake API, not a secret.  gitleaks:allow
@@ -52,12 +53,26 @@ class Handler(BaseHTTPRequestHandler):
         pass  # keep test output quiet
 
 
+class LocalServer(ThreadingHTTPServer):
+    """A server that skips the look-up of this computer's full name.
+
+    The standard server looks up that name when it starts. On a Mac, the look-up
+    can make the system ask whether Python may find devices on local networks,
+    and the tests wait until someone answers. This server only needs its address.
+    """
+
+    def server_bind(self):
+        socketserver.TCPServer.server_bind(self)
+        self.server_name = "127.0.0.1"
+        self.server_port = self.server_address[1]
+
+
 class FakeApi:
     """Start with .start(); the address is in .base_url. Stop with .stop()."""
 
     def start(self):
         # Port 0 means "pick any free port".
-        self.server = ThreadingHTTPServer(("127.0.0.1", 0), Handler)
+        self.server = LocalServer(("127.0.0.1", 0), Handler)
         self.base_url = f"http://127.0.0.1:{self.server.server_port}"
         # A short poll_interval makes stop() fast (the default waits up to 0.5 s).
         self.thread = threading.Thread(target=self.server.serve_forever, args=(0.02,), daemon=True)
