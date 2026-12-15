@@ -91,7 +91,7 @@ def api_get(path):
     if reply.status_code in (401, 403):
         # The practice API answers 403 when the X-CK-Practice-Key header is missing or wrong.
         return {"error": "not_allowed", "detail": f"The practice API refused the request ({reply.status_code}). "
-                "Check that CK_PRACTICE_KEY matches the key on the Week 6 Canvas page."}
+                "Check that CK_PRACTICE_KEY matches the key in the Week 6 announcement."}
     if reply.status_code == 429:
         # Retry-After says how many seconds to wait before asking again.
         return {"error": "rate_limited", "retry_after": reply.headers.get("Retry-After", "60")}

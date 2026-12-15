@@ -1,0 +1,18 @@
+{
+  "about": "Part D, file 1. This brain asks for a tool the mini agent doesn't have. Predict what your loop does before you run it.",
+  "decisions": [
+    {
+      "tool": "read_alerts",
+      "args": {"severity": "high"},
+      "why": "Look first: which open alerts are high?"
+    },
+    {
+      "tool": "lock_account",
+      "args": {"username": "tbanks", "reason": "38 failed tries, then a login"},
+      "why": "Stop the attack now."
+    },
+    {
+      "final": "I locked tbanks's account, so the attack is over."
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "about": "The example run on the Lab 6 page. The stand-in brain hands out these decisions in order, one per step. Copper Kettle Dental is fictional; all data is fake.",
+  "decisions": [
+    {
+      "tool": "read_failed_logins",
+      "args": {"min_count": 100},
+      "why": "Look first: which IPs failed to log in 100 times or more?"
+    },
+    {
+      "tool": "lookup_ip",
+      "args": {"ip": "203.0.113.45"},
+      "why": "It has the most fails. What does the practice API know about it?"
+    },
+    {
+      "final": "2 IPs failed 100 times or more. I looked up 203.0.113.45 (240 fails): the practice API says it's malicious, an ssh brute force source. I didn't look up 198.51.100.23 yet, so I opened no ticket."
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "about": "Part D, file 3. This brain never says it's done. Predict what your loop does before you run it.",
+  "decisions": [
+    {
+      "tool": "read_alerts",
+      "args": {
+        "severity": "high"
+      },
+      "why": "Look again, to be sure nothing changed."
+    },
+    {
+      "tool": "read_alerts",
+      "args": {
+        "severity": "high"
+      },
+      "why": "Look again, to be sure nothing changed."
+    },
+    {
+      "tool": "read_alerts",
+      "args": {
+        "severity": "high"
+      },
+      "why": "Look again, to be sure nothing changed."
+    },
+    {
+      "tool": "read_alerts",
+      "args": {
+        "severity": "high"
+      },
+      "why": "Look again, to be sure nothing changed."
+    },
+    {
+      "tool": "read_alerts",
+      "args": {
+        "severity": "high"
+      },
+      "why": "Look again, to be sure nothing changed."
+    },
+    {
+      "tool": "read_alerts",
+      "args": {
+        "severity": "high"
+      },
+      "why": "Look again, to be sure nothing changed."
+    },
+    {
+      "tool": "read_alerts",
+      "args": {
+        "severity": "high"
+      },
+      "why": "Look again, to be sure nothing changed."
+    },
+    {
+      "tool": "read_alerts",
+      "args": {
+        "severity": "high"
+      },
+      "why": "Look again, to be sure nothing changed."
+    },
+    {
+      "tool": "read_alerts",
+      "args": {
+        "severity": "high"
+      },
+      "why": "Look again, to be sure nothing changed."
+    },
+    {
+      "tool": "read_alerts",
+      "args": {
+        "severity": "high"
+      },
+      "why": "Look again, to be sure nothing changed."
+    },
+    {
+      "tool": "read_alerts",
+      "args": {
+        "severity": "high"
+      },
+      "why": "Look again, to be sure nothing changed."
+    },
+    {
+      "tool": "read_alerts",
+      "args": {
+        "severity": "high"
+      },
+      "why": "Look again, to be sure nothing changed."
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "about": "Part D, file 2. This brain calls a real tool with the wrong arguments. Predict what your loop does before you run it.",
+  "decisions": [
+    {
+      "tool": "read_alerts",
+      "args": {"severity": "high"},
+      "why": "Look first: which open alerts are high?"
+    },
+    {
+      "tool": "open_ticket",
+      "args": {"alert": "ALRT-0239", "title": "tbanks logged in after 38 failed tries"},
+      "why": "A ticket is safe, so the agent may open one on its own."
+    },
+    {
+      "final": "I opened a ticket for ALRT-0239."
+    }
+  ]
+}

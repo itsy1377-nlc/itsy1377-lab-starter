@@ -1,11 +1,17 @@
-# Your secrets. Never upload or turn in this file.
+# Your secrets. Never upload or turn in these files: .env, .ENV, .env.local, .env.bak, .env~ and the like.
 .env
+.[eE][nN][vV]*
+# .env.example holds only fake values, so it stays.
+!.env.example
 
 # Files the agent writes when it runs
 out/
 
 # The kill switch file (Week 7). Make it when you need it; do not save it in git.
 STOP
+
+# Your capstone hand-in (Week 7 on). weeks/week7/pack_capstone.py makes it.
+capstone.zip
 
 # Python's own files
 __pycache__/

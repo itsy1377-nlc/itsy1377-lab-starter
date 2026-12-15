@@ -1,0 +1,8 @@
+{
+  "about": "Part C: you are the brain. Write Dana's job as canned decisions, in the same shape as example_decisions.json. Replace the one step below.",
+  "decisions": [
+    {
+      "final": "Not done yet."
+    }
+  ]
+}

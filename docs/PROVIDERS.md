@@ -24,6 +24,15 @@ to see your settings with the key hidden.
 | **Google Gemini** (OpenAI compatibility) | `https://generativelanguage.googleapis.com/v1beta/openai/` | Yes (`Authorization: Bearer`) | Yes | Google calls this layer **beta**. Keep the `/openai/` at the end of the address. |
 | **Ollama** (your own computer) | `http://localhost:11434/v1` | No: leave `LLM_API_KEY` empty | Yes | Runs on your own computer, so there's no account and no limit. `tool_choice` isn't supported, and our agent doesn't send it. Use a small model that can call tools (the course plan suggests `qwen3:4b`). **Not practical in a 2-core Codespace.** |
 
+## No model works for you? A fake one for testing (Lab 6)
+
+`weeks/week6/fake_model.py` is a **fake model** on your own computer (127.0.0.1), for testing only.
+It isn't an AI: it picks tools by fixed rules. It answers in the same format as the services above,
+so your agent's whole real path runs with no account, no internet and no cost. Its settings:
+`LLM_BASE_URL=http://127.0.0.1:8765/v1`, any made-up `LLM_API_KEY` (never a real key) and
+`LLM_MODEL=fake-model`. It's a last resort. A run with it isn't a real model's run.
+`weeks/week6/README.md` shows how to use it.
+
 ## What our agent sends (so you can check any other service)
 
 `ckagent/brains.py` sends one `POST {LLM_BASE_URL}/chat/completions` with only three fields:

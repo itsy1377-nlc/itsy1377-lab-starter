@@ -1,0 +1,23 @@
+{
+  "about": "Canned decisions for the Lab 5 mini agent. The stand-in brain hands them out in order, one per step. Each step is a tool call (tool, args and why) or the end (final). Copper Kettle Dental is made up. All data is fake.",
+  "decisions": [
+    {
+      "tool": "read_alerts",
+      "args": {"severity": "high"},
+      "why": "Look first: which open alerts are high?"
+    },
+    {
+      "tool": "open_ticket",
+      "args": {"alert_id": "ALRT-0239", "title": "tbanks logged in to vpn01 after 38 failed tries", "severity": "high"},
+      "why": "A ticket is safe and easy to undo, so the agent may open one on its own."
+    },
+    {
+      "tool": "open_ticket",
+      "args": {"alert_id": "ALRT-0240", "title": "tbanks copied 2.4 GB from files01 at night", "severity": "high"},
+      "why": "Same account, same night. It may be the same attack, so Dana should see both."
+    },
+    {
+      "final": "2 high alerts are open. I opened a ticket for each: ALRT-0239 and ALRT-0240. Both are about tbanks, so they may be one attack. Locking the account is a one-way door, so that's Dana's call."
+    }
+  ]
+}
