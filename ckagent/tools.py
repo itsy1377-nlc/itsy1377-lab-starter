@@ -185,10 +185,11 @@ def tool_spec(name, description, properties, required):
 
 TEXT = {"type": "string"}
 TOOL_SPECS = [
-    tool_spec("read_alerts", "List alerts from the alert file.",
+    tool_spec("read_alerts", "List alerts from the alert file. Read only.",
               {"status": {"type": "string", "enum": ["open", "closed"]}, "limit": {"type": "integer"}}, []),
-    tool_spec("lookup_ip", "Get reputation facts about one IP address.", {"ip": TEXT}, ["ip"]),
-    tool_spec("get_asset", "Get facts about one office computer by hostname.", {"hostname": TEXT}, ["hostname"]),
+    tool_spec("lookup_ip", "Get reputation facts about one IP address. Read only.", {"ip": TEXT}, ["ip"]),
+    tool_spec("get_asset", "Get facts about one office computer by hostname. Read only.", {"hostname": TEXT},
+              ["hostname"]),
     tool_spec("open_ticket", "Open a ticket for the IT lead.",
               {"title": TEXT, "details": TEXT, "severity": {"type": "string", "enum": ["low", "medium", "high"]}},
               ["title", "details"]),

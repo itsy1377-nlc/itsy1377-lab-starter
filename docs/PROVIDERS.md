@@ -31,7 +31,7 @@ It isn't an AI: it picks tools by fixed rules. It answers in the same format as 
 so your agent's whole real path runs with no account, no internet and no cost. Its settings:
 `LLM_BASE_URL=http://127.0.0.1:8765/v1`, any made-up `LLM_API_KEY` (never a real key) and
 `LLM_MODEL=fake-model`. It's a last resort. A run with it isn't a real model's run.
-`weeks/week6/README.md` shows how to use it.
+`weeks/week6/README.md` shows how to use it, for Lab 6 and for your capstone demo.
 
 ## What our agent sends (so you can check any other service)
 

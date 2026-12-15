@@ -10,12 +10,23 @@ the tool calls and the loop's memory. It picks tools by simple fixed rules, not 
     4. a short report that starts "FAKE MODEL"
 A run with it shows your tools and agent work. It doesn't count as a real model's run in your notes.
 
+Your capstone mission (Week 8) may have no read_failed_logins tool. Then it uses other fixed rules:
+    1. each read tool that needs no input, once, in the order your tool list gives them
+    2. each read tool that needs one input. It fills in a value that came back before, like an
+       ip, a hostname or a username. It does this up to 3 times for each tool.
+    3. a short report that starts "FAKE MODEL". It stops after 8 tool calls in all.
+A read tool's name starts with a word like read, get, list, lookup, find or check. Its name
+has no action word, like lock, send or delete. Its description ends with "Read only." and
+doesn't say "action" or "one-way". The fake model never calls any other tool, so it never takes an
+action. A person decides those.
+
 How to use it (2 terminals, both in your helper-agent folder, virtual environment on):
     Terminal 1:  python weeks/week6/fake_model.py
     .env:        LLM_BASE_URL=http://127.0.0.1:8765/v1
                  LLM_API_KEY=made-up-key           (any made-up text; never a real key)
                  LLM_MODEL=fake-model
     Terminal 2:  python weeks/week6/lab6_agent.py --brain real
+                 (capstone: your mission's own command, with --brain real)
 Stop it with Ctrl+C. It uses only Python's standard library.
 """
 import argparse
@@ -79,17 +90,17 @@ def goal_number(messages):
     return 20
 
 
-def next_step(messages, tool_names):
-    """Pick the next step by the fixed rules. Returns ("tool", name, args) or ("final", text)."""
+def next_step(messages, tool_names, specs=None):
+    """Pick the next step by the fixed rules. Returns ("tool", name, args) or ("final", text).
+    specs maps each tool's name to its spec's "function" part. The mission rules need it."""
     # Get input: what the agent did so far
     done = past_calls(messages)
     read = [result for name, _, result in done if name == "read_failed_logins"]
     looked_up = {str(args.get("ip")): result for name, args, result in done if name == "lookup_ip"}
     ticketed = {str(args.get("title")) for name, args, _ in done if name == "open_ticket"}
-    # Rule 1: read the analyzer's list first
+    # Rule 1: read the analyzer's list first. No read_failed_logins: the mission rules instead.
     if "read_failed_logins" not in tool_names:
-        return ("final", "The agent offered no tool named read_failed_logins, so I stopped. "
-                         "Check TOOL_SPECS in lab6_tools.py (Part E, Step 4).")
+        return mission_step(done, tool_names, specs or {})
     if not read:
         return ("tool", "read_failed_logins", {"min_count": goal_number(messages)})
     flagged = read[-1]
@@ -129,20 +140,168 @@ def report(ips, looked_up, ticketed):
     return " ".join(lines)
 
 
+# ---------- The mission rules (no read_failed_logins) ----------
+
+NO_READ_TOOL = ("The agent offered no tool named read_failed_logins, so I stopped. "
+                "Check TOOL_SPECS in lab6_tools.py (Part E, Step 4).")
+NO_MISSION_TOOL = (" For a capstone mission, give the agent a read tool that needs no input. Its name starts "
+                   "with a word like read, get or list, and its description ends with \"Read only.\"")
+READ_WORDS = {"read", "get", "list", "lookup", "look", "find", "search", "check", "count", "show", "load",
+              "fetch", "parse", "compare", "rank", "sort", "score", "match", "view", "query", "summarize",
+              "inspect", "review", "examine", "describe", "analyze", "tally"}
+# A word like these anywhere in a tool's name or description makes it an action, even after a read word.
+# A word like these anywhere in a tool's name makes it an action, even after a read word (like check_and_lock).
+ACTION_NAME_WORDS = {"lock", "unlock", "disable", "enable", "delete", "remove", "rid", "send", "notify", "block",
+                     "ban", "quarantine", "isolate", "accept", "approve", "deny", "reset", "kill", "write", "create",
+                     "mark", "restart", "archive", "revoke", "grant", "forward", "reply", "save", "change",
+                     "install", "shutdown", "execute", "exec", "warn", "upload", "pay", "transfer", "launch",
+                     "purge", "wipe", "erase", "assign", "escalate", "submit", "publish", "share", "post"}
+# The description must end with this sentence, like the course's tool lines (Week 5: "Read tools only look").
+# Only a last sentence of its own counts, so "This tool is not read only; it emails." never does.
+READ_ONLY = re.compile(r"(?:^|[.!?]\s+)read[- ]only\.?\s*$", re.IGNORECASE)
+ACTION_WORDS = re.compile(r"\baction\b|one[- ]way|can'?t be undone|cannot be undone", re.IGNORECASE)
+SAME_FACT = [{"ip", "src_ip", "source_ip", "ip_address"}, {"hostname", "host"}, {"username", "user"}]
+CALLS_PER_TOOL = 3  # a read tool that needs one input runs for the first 3 values only
+MAX_CALLS = 8  # all the tool calls in one run. The course loop stops at 10 steps.
+MAX_VALUE = 200  # characters. A longer value that came back is never passed on as an input.
+
+
+def is_read_tool(name, spec):
+    """A read tool: its name starts with a read word and has no action word, and its description ends with the
+    sentence "Read only." and doesn't say "action" or "one-way". It fails closed: anything else counts as an
+    action, so the fake model never calls it. A tool with no description, or with no "Read only." at its end,
+    is never called."""
+    if not isinstance(name, str) or not isinstance(spec, dict) or not isinstance(spec.get("description"), str):
+        return False
+    words = [word.lower() for word in re.findall(r"[A-Za-z][a-z]*", name)]  # read_alerts, readAlerts: read, alerts
+    if not words or words[0] not in READ_WORDS or ACTION_NAME_WORDS.intersection(words):
+        return False
+    return bool(READ_ONLY.search(spec["description"])) and not ACTION_WORDS.search(spec["description"])
+
+
+def needed_inputs(spec):
+    """The names of the inputs a tool must get (its spec's "required" list)."""
+    parameters = spec.get("parameters")
+    required = parameters.get("required") if isinstance(parameters, dict) else None
+    if not isinstance(required, list):
+        return []
+    return [item for item in required if isinstance(item, str)]
+
+
+def same_value(value):
+    """A value as text, to tell if 2 values are the same: "17" and 17 are, and true and "true" are."""
+    return value.strip() if isinstance(value, str) else json.dumps(value)
+
+
+def is_plain_value(value):
+    """Text, a whole number, a number like 9.8, or true/false: a value the fake model may pass on."""
+    if isinstance(value, float):
+        return value == value and value not in (float("inf"), float("-inf"))  # not NaN, not infinite
+    return isinstance(value, (str, int, bool))
+
+
+def found_values(results, wanted):
+    """Every value that came back under a key named like `wanted` (ip, host, user...), in order, once each."""
+    keys = {wanted}
+    for group in SAME_FACT:
+        if wanted in group:
+            keys = group
+    values = []
+    seen = set()
+
+    def walk(item, depth):
+        if depth > 3:
+            return
+        if isinstance(item, list):
+            for part in item:
+                walk(part, depth + 1)
+        elif isinstance(item, dict):
+            for key, value in item.items():
+                if key in keys and is_plain_value(value):
+                    text = same_value(value)
+                    if text and len(text) <= MAX_VALUE and text not in seen:
+                        seen.add(text)
+                        values.append(value.strip() if isinstance(value, str) else value)  # a number stays one
+                else:
+                    walk(value, depth + 1)
+
+    for result in results:
+        walk(result, 0)
+    return values
+
+
+def mission_step(done, tool_names, specs):
+    """The mission rules: each read tool with no input, then each read tool with one input. Never an action."""
+    # Set up: the read tools the agent offers, in its order
+    names = []
+    for name in tool_names:
+        if isinstance(name, str) and name not in names:
+            names.append(name)
+    readers = [name for name in names if is_read_tool(name, specs.get(name))]
+    if not done and not any(not needed_inputs(specs[name]) for name in readers):
+        return ("final", NO_READ_TOOL + (NO_MISSION_TOOL if names else ""))
+    if len(done) < MAX_CALLS:
+        called = {name for name, _, _ in done}
+        # Rule 1: each read tool that needs no input, once
+        for name in readers:
+            if not needed_inputs(specs[name]) and name not in called:
+                return ("tool", name, {})
+        # Rule 2: each read tool that needs one input, with values that came back before
+        results = [result for _, _, result in done]
+        for name in readers:
+            inputs = needed_inputs(specs[name])
+            if len(inputs) != 1:
+                continue
+            used = [same_value(args.get(inputs[0])) for tool, args, _ in done if tool == name]
+            for value in found_values(results, inputs[0]):
+                if len(used) >= CALLS_PER_TOOL:
+                    break
+                if same_value(value) not in used:
+                    return ("tool", name, {inputs[0]: value})
+    # Rule 3: the report
+    called = {name for name, _, _ in done}
+    return ("final", mission_report(done, [name for name in names if name not in called]))
+
+
+def mission_report(done, not_called):
+    """Build the short report: what each read tool gave back, and the tools it didn't call."""
+    lines = [f"I made {len(done)} read tool call(s) by fixed rules."]
+    for name, args, result in done:
+        what = name + (" (" + ", ".join(f"{key} {value}" for key, value in args.items()) + ")" if args else "")
+        if isinstance(result, list):
+            lines.append(f"{what} gave back {len(result)} item(s).")
+        elif isinstance(result, dict) and "blocked" in result:
+            lines.append(f"{what} was blocked: {str(result['blocked'])[:120]}.")
+        elif isinstance(result, dict) and "error" in result:
+            lines.append(f"{what} gave back an error: {str(result['error'])[:60]}.")
+        elif isinstance(result, dict):
+            lines.append(f"{what} gave back {len(result)} fact(s).")
+        else:
+            lines.append(f"{what} gave back: {json.dumps(result)[:80]}.")
+    if len(done) >= MAX_CALLS:
+        lines.append(f"I stopped after {MAX_CALLS} tool calls.")
+    if not_called:
+        lines.append(f"I called no other tool ({', '.join(not_called)}). A person decides on any action.")
+    return " ".join(lines)
+
+
 def chat_reply(request, number):
     """Turn a chat/completions request into a reply in the OpenAI-compatible format."""
     # Get input: the tool names the agent offers
     tool_names = []
+    specs = {}
     tools = request.get("tools")
     for spec in tools if isinstance(tools, list) else []:
         # A spec that isn't in the tool_spec shape is skipped, as if the tool weren't offered.
         if isinstance(spec, dict) and isinstance(spec.get("function"), dict):
             tool_names.append(spec["function"].get("name"))
+            if isinstance(spec["function"].get("name"), str):
+                specs.setdefault(spec["function"]["name"], spec["function"])
     messages = request.get("messages")
     if not isinstance(messages, list):
         messages = []
     # Decide
-    step = next_step(messages, tool_names)
+    step = next_step(messages, tool_names, specs)
     if step[0] == "tool":
         _, name, args = step
         message = {"role": "assistant", "content": f"{NOTICE} Calling {name}.",

@@ -39,6 +39,13 @@ replace your written answers.
 3. Terminal 2: `python weeks/week6/lab6_agent.py --brain real`. Its report starts "FAKE MODEL".
 4. Stop the fake model with Ctrl+C. Put your own model's settings back when you have one.
 
+**Your capstone (Week 8).** The steps are the same. In Terminal 2, run your mission's own command with
+`--brain real`, like `python run_agent.py --brain real`. With no `read_failed_logins` tool, the fake model calls
+your read tools by fixed rules, then writes a report. A read tool's name starts with a word like `read`, `get` or
+`list`, with no action word like `lock` or `send`. Its description ends with "Read only." Add those 2 words to
+the end of each read tool's description. The fake model never calls any other tool. Your Part 5 says you used
+the fake model.
+
 ## Files
 | File | Who makes it |
 |---|---|
@@ -51,7 +58,7 @@ replace your written answers.
 | `weeks/week6/check_goals.py` | Given. It starts its own stand-in API, so it needs no key |
 | `weeks/week6/lab6-notes.md` | Given: the parts of your Lab 6 notes, as plain text. The Word template has the same parts |
 | `ckagent/brains.py` | Given: `OpenAICompatBrain` talks to your model in Part F |
-| `weeks/week6/fake_model.py` | Given: a fake AI model for testing, on your own computer. A last resort for Part F. Not a real AI |
+| `weeks/week6/fake_model.py` | Given: a fake AI model for testing, on your own computer. A last resort for Part F and the capstone demo. Not a real AI |
 | `docs/PROVIDERS.md` | Given: settings for each AI service |
 | `out/failed_logins.json` | Your Lab 4 analyzer writes this |
 | `out/actions.jsonl` | The agent writes this when it opens a ticket |
